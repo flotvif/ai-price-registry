@@ -188,6 +188,7 @@ aws-bedrock:amazon-ergo-1-0#price_cache_read@batch-inference--region-me-central-
 aws-bedrock:amazon-ergo-1-0#price_cache_read@batch-inference--region-me-south-1,batch inference; region me-south-1,0.033,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@batch-inference--region-mx-central-1,batch inference; region mx-central-1,0.033,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@batch-inference--region-sa-east-1,batch inference; region sa-east-1,0.033,USD per 1M tokens
+aws-bedrock:amazon-ergo-1-0#price_cache_read@batch-inference--region-sa-west-1,batch inference; region sa-west-1,0.033,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@batch-inference--region-us-east-2,batch inference; region us-east-2,0.033,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@batch-inference--region-us-west-1,batch inference; region us-west-1,0.033,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@batch-inference--region-us-west-2,batch inference; region us-west-2,0.033,USD per 1M tokens
@@ -221,6 +222,7 @@ aws-bedrock:amazon-ergo-1-0#price_cache_read@flex-tier--region-me-central-1,flex
 aws-bedrock:amazon-ergo-1-0#price_cache_read@flex-tier--region-me-south-1,flex tier; region me-south-1,0.033,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@flex-tier--region-mx-central-1,flex tier; region mx-central-1,0.033,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@flex-tier--region-sa-east-1,flex tier; region sa-east-1,0.033,USD per 1M tokens
+aws-bedrock:amazon-ergo-1-0#price_cache_read@flex-tier--region-sa-west-1,flex tier; region sa-west-1,0.033,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@flex-tier--region-us-east-2,flex tier; region us-east-2,0.033,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@flex-tier--region-us-west-1,flex tier; region us-west-1,0.033,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@flex-tier--region-us-west-2,flex tier; region us-west-2,0.033,USD per 1M tokens
@@ -241,6 +243,7 @@ aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--batch
 aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--batch-inference--region-me-sou,global cross-region endpoint; batch inference; region me-south-1,0.03,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--batch-inference--region-mx-cen,global cross-region endpoint; batch inference; region mx-central-1,0.03,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--batch-inference--region-sa-eas,global cross-region endpoint; batch inference; region sa-east-1,0.03,USD per 1M tokens
+aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--batch-inference--region-sa-wes,global cross-region endpoint; batch inference; region sa-west-1,0.03,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--batch-inference--region-us-eas,global cross-region endpoint; batch inference; region us-east-2,0.03,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--batch-inference--region-us-wes,global cross-region endpoint; batch inference; region us-west-1,0.03,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--flex-tier,global cross-region endpoint; flex tier,0.03,USD per 1M tokens
@@ -265,6 +268,7 @@ aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--flex-
 aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--flex-tier--region-me-south-1,global cross-region endpoint; flex tier; region me-south-1,0.03,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--flex-tier--region-mx-central-1,global cross-region endpoint; flex tier; region mx-central-1,0.03,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--flex-tier--region-sa-east-1,global cross-region endpoint; flex tier; region sa-east-1,0.03,USD per 1M tokens
+aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--flex-tier--region-sa-west-1,global cross-region endpoint; flex tier; region sa-west-1,0.03,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--flex-tier--region-us-east-2,global cross-region endpoint; flex tier; region us-east-2,0.03,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--flex-tier--region-us-west-1,global cross-region endpoint; flex tier; region us-west-1,0.03,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--flex-tier--region-us-west-2,global cross-region endpoint; flex tier; region us-west-2,0.03,USD per 1M tokens
@@ -297,6 +301,7 @@ aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--regio
 aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--region-me-south-1,global cross-region endpoint; region me-south-1,0.03,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--region-mx-central-1,global cross-region endpoint; region mx-central-1,0.03,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--region-sa-east-1,global cross-region endpoint; region sa-east-1,0.03,USD per 1M tokens
+aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--region-sa-west-1,global cross-region endpoint; region sa-west-1,0.03,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--region-us-east-2,global cross-region endpoint; region us-east-2,0.03,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--region-us-west-1,global cross-region endpoint; region us-west-1,0.03,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@global-cross-region-endpoint--region-us-west-2,global cross-region endpoint; region us-west-2,0.03,USD per 1M tokens
@@ -329,6 +334,7 @@ aws-bedrock:amazon-ergo-1-0#price_cache_read@region-me-central-1,region me-centr
 aws-bedrock:amazon-ergo-1-0#price_cache_read@region-me-south-1,region me-south-1,0.033,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@region-mx-central-1,region mx-central-1,0.033,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@region-sa-east-1,region sa-east-1,0.033,USD per 1M tokens
+aws-bedrock:amazon-ergo-1-0#price_cache_read@region-sa-west-1,region sa-west-1,0.033,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@region-us-east-2,region us-east-2,0.033,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@region-us-west-1,region us-west-1,0.033,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_cache_read@region-us-west-2,region us-west-2,0.033,USD per 1M tokens
@@ -363,6 +369,7 @@ aws-bedrock:amazon-ergo-1-0#price_input@batch-inference--region-me-central-1,bat
 aws-bedrock:amazon-ergo-1-0#price_input@batch-inference--region-me-south-1,batch inference; region me-south-1,1.1,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@batch-inference--region-mx-central-1,batch inference; region mx-central-1,1.1,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@batch-inference--region-sa-east-1,batch inference; region sa-east-1,1.1,USD per 1M tokens
+aws-bedrock:amazon-ergo-1-0#price_input@batch-inference--region-sa-west-1,batch inference; region sa-west-1,1.1,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@batch-inference--region-us-east-2,batch inference; region us-east-2,1.1,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@batch-inference--region-us-west-1,batch inference; region us-west-1,1.1,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@batch-inference--region-us-west-2,batch inference; region us-west-2,1.1,USD per 1M tokens
@@ -396,6 +403,7 @@ aws-bedrock:amazon-ergo-1-0#price_input@flex-tier--region-me-central-1,flex tier
 aws-bedrock:amazon-ergo-1-0#price_input@flex-tier--region-me-south-1,flex tier; region me-south-1,1.1,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@flex-tier--region-mx-central-1,flex tier; region mx-central-1,1.1,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@flex-tier--region-sa-east-1,flex tier; region sa-east-1,1.1,USD per 1M tokens
+aws-bedrock:amazon-ergo-1-0#price_input@flex-tier--region-sa-west-1,flex tier; region sa-west-1,1.1,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@flex-tier--region-us-east-2,flex tier; region us-east-2,1.1,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@flex-tier--region-us-west-1,flex tier; region us-west-1,1.1,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@flex-tier--region-us-west-2,flex tier; region us-west-2,1.1,USD per 1M tokens
@@ -416,6 +424,7 @@ aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--batch-infe
 aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--batch-inference--region-me-sou,global cross-region endpoint; batch inference; region me-south-1,1.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--batch-inference--region-mx-cen,global cross-region endpoint; batch inference; region mx-central-1,1.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--batch-inference--region-sa-eas,global cross-region endpoint; batch inference; region sa-east-1,1.0,USD per 1M tokens
+aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--batch-inference--region-sa-wes,global cross-region endpoint; batch inference; region sa-west-1,1.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--batch-inference--region-us-eas,global cross-region endpoint; batch inference; region us-east-2,1.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--batch-inference--region-us-wes,global cross-region endpoint; batch inference; region us-west-2,1.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--flex-tier,global cross-region endpoint; flex tier,1.0,USD per 1M tokens
@@ -440,6 +449,7 @@ aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--flex-tier-
 aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--flex-tier--region-me-south-1,global cross-region endpoint; flex tier; region me-south-1,1.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--flex-tier--region-mx-central-1,global cross-region endpoint; flex tier; region mx-central-1,1.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--flex-tier--region-sa-east-1,global cross-region endpoint; flex tier; region sa-east-1,1.0,USD per 1M tokens
+aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--flex-tier--region-sa-west-1,global cross-region endpoint; flex tier; region sa-west-1,1.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--flex-tier--region-us-east-2,global cross-region endpoint; flex tier; region us-east-2,1.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--flex-tier--region-us-west-1,global cross-region endpoint; flex tier; region us-west-1,1.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--flex-tier--region-us-west-2,global cross-region endpoint; flex tier; region us-west-2,1.0,USD per 1M tokens
@@ -472,6 +482,7 @@ aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--region-me-
 aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--region-me-south-1,global cross-region endpoint; region me-south-1,1.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--region-mx-central-1,global cross-region endpoint; region mx-central-1,1.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--region-sa-east-1,global cross-region endpoint; region sa-east-1,1.0,USD per 1M tokens
+aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--region-sa-west-1,global cross-region endpoint; region sa-west-1,1.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--region-us-east-2,global cross-region endpoint; region us-east-2,1.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--region-us-west-1,global cross-region endpoint; region us-west-1,1.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@global-cross-region-endpoint--region-us-west-2,global cross-region endpoint; region us-west-2,1.0,USD per 1M tokens
@@ -504,6 +515,7 @@ aws-bedrock:amazon-ergo-1-0#price_input@region-me-central-1,region me-central-1,
 aws-bedrock:amazon-ergo-1-0#price_input@region-me-south-1,region me-south-1,1.1,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@region-mx-central-1,region mx-central-1,1.1,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@region-sa-east-1,region sa-east-1,1.1,USD per 1M tokens
+aws-bedrock:amazon-ergo-1-0#price_input@region-sa-west-1,region sa-west-1,1.1,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@region-us-east-2,region us-east-2,1.1,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@region-us-west-1,region us-west-1,1.1,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_input@region-us-west-2,region us-west-2,1.1,USD per 1M tokens
@@ -538,6 +550,7 @@ aws-bedrock:amazon-ergo-1-0#price_output@batch-inference--region-me-central-1,ba
 aws-bedrock:amazon-ergo-1-0#price_output@batch-inference--region-me-south-1,batch inference; region me-south-1,3.3,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@batch-inference--region-mx-central-1,batch inference; region mx-central-1,3.3,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@batch-inference--region-sa-east-1,batch inference; region sa-east-1,3.3,USD per 1M tokens
+aws-bedrock:amazon-ergo-1-0#price_output@batch-inference--region-sa-west-1,batch inference; region sa-west-1,3.3,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@batch-inference--region-us-east-2,batch inference; region us-east-2,3.3,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@batch-inference--region-us-west-1,batch inference; region us-west-1,3.3,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@batch-inference--region-us-west-2,batch inference; region us-west-2,3.3,USD per 1M tokens
@@ -571,6 +584,7 @@ aws-bedrock:amazon-ergo-1-0#price_output@flex-tier--region-me-central-1,flex tie
 aws-bedrock:amazon-ergo-1-0#price_output@flex-tier--region-me-south-1,flex tier; region me-south-1,3.3,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@flex-tier--region-mx-central-1,flex tier; region mx-central-1,3.3,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@flex-tier--region-sa-east-1,flex tier; region sa-east-1,3.3,USD per 1M tokens
+aws-bedrock:amazon-ergo-1-0#price_output@flex-tier--region-sa-west-1,flex tier; region sa-west-1,3.3,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@flex-tier--region-us-east-2,flex tier; region us-east-2,3.3,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@flex-tier--region-us-west-1,flex tier; region us-west-1,3.3,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@flex-tier--region-us-west-2,flex tier; region us-west-2,3.3,USD per 1M tokens
@@ -591,6 +605,7 @@ aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--batch-inf
 aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--batch-inference--region-me-sou,global cross-region endpoint; batch inference; region me-south-1,3.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--batch-inference--region-mx-cen,global cross-region endpoint; batch inference; region mx-central-1,3.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--batch-inference--region-sa-eas,global cross-region endpoint; batch inference; region sa-east-1,3.0,USD per 1M tokens
+aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--batch-inference--region-sa-wes,global cross-region endpoint; batch inference; region sa-west-1,3.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--batch-inference--region-us-eas,global cross-region endpoint; batch inference; region us-east-2,3.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--batch-inference--region-us-wes,global cross-region endpoint; batch inference; region us-west-2,3.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--flex-tier,global cross-region endpoint; flex tier,3.0,USD per 1M tokens
@@ -615,6 +630,7 @@ aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--flex-tier
 aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--flex-tier--region-me-south-1,global cross-region endpoint; flex tier; region me-south-1,3.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--flex-tier--region-mx-central-1,global cross-region endpoint; flex tier; region mx-central-1,3.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--flex-tier--region-sa-east-1,global cross-region endpoint; flex tier; region sa-east-1,3.0,USD per 1M tokens
+aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--flex-tier--region-sa-west-1,global cross-region endpoint; flex tier; region sa-west-1,3.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--flex-tier--region-us-east-2,global cross-region endpoint; flex tier; region us-east-2,3.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--flex-tier--region-us-west-1,global cross-region endpoint; flex tier; region us-west-1,3.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--flex-tier--region-us-west-2,global cross-region endpoint; flex tier; region us-west-2,3.0,USD per 1M tokens
@@ -647,6 +663,7 @@ aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--region-me
 aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--region-me-south-1,global cross-region endpoint; region me-south-1,3.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--region-mx-central-1,global cross-region endpoint; region mx-central-1,3.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--region-sa-east-1,global cross-region endpoint; region sa-east-1,3.0,USD per 1M tokens
+aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--region-sa-west-1,global cross-region endpoint; region sa-west-1,3.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--region-us-east-2,global cross-region endpoint; region us-east-2,3.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--region-us-west-1,global cross-region endpoint; region us-west-1,3.0,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@global-cross-region-endpoint--region-us-west-2,global cross-region endpoint; region us-west-2,3.0,USD per 1M tokens
@@ -679,6 +696,7 @@ aws-bedrock:amazon-ergo-1-0#price_output@region-me-central-1,region me-central-1
 aws-bedrock:amazon-ergo-1-0#price_output@region-me-south-1,region me-south-1,3.3,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@region-mx-central-1,region mx-central-1,3.3,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@region-sa-east-1,region sa-east-1,3.3,USD per 1M tokens
+aws-bedrock:amazon-ergo-1-0#price_output@region-sa-west-1,region sa-west-1,3.3,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@region-us-east-2,region us-east-2,3.3,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@region-us-west-1,region us-west-1,3.3,USD per 1M tokens
 aws-bedrock:amazon-ergo-1-0#price_output@region-us-west-2,region us-west-2,3.3,USD per 1M tokens
@@ -2024,6 +2042,7 @@ aws-bedrock:grok-4-7#price_cache_read@flex-tier--region-me-central-1,flex tier; 
 aws-bedrock:grok-4-7#price_cache_read@flex-tier--region-me-south-1,flex tier; region me-south-1,0.275,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@flex-tier--region-mx-central-1,flex tier; region mx-central-1,0.275,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@flex-tier--region-sa-east-1,flex tier; region sa-east-1,0.275,USD per 1M tokens
+aws-bedrock:grok-4-7#price_cache_read@flex-tier--region-sa-west-1,flex tier; region sa-west-1,0.275,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@flex-tier--region-us-east-2,flex tier; region us-east-2,0.275,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@flex-tier--region-us-gov-east-1,flex tier; region us-gov-east-1,0.33,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@flex-tier--region-us-gov-west-1,flex tier; region us-gov-west-1,0.33,USD per 1M tokens
@@ -2052,6 +2071,7 @@ aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--flex-tier--r
 aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--flex-tier--region-me-south-1,global cross-region endpoint; flex tier; region me-south-1,0.25,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--flex-tier--region-mx-central-1,global cross-region endpoint; flex tier; region mx-central-1,0.25,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--flex-tier--region-sa-east-1,global cross-region endpoint; flex tier; region sa-east-1,0.25,USD per 1M tokens
+aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--flex-tier--region-sa-west-1,global cross-region endpoint; flex tier; region sa-west-1,0.25,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--flex-tier--region-us-east-2,global cross-region endpoint; flex tier; region us-east-2,0.25,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--flex-tier--region-us-gov-east-,global cross-region endpoint; flex tier; region us-gov-east-1,0.3,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--flex-tier--region-us-gov-west-,global cross-region endpoint; flex tier; region us-gov-west-1,0.3,USD per 1M tokens
@@ -2073,6 +2093,7 @@ aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--priority-tie
 aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--priority-tier--region-me-south,global cross-region endpoint; priority tier; region me-south-1,0.875,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--priority-tier--region-mx-centr,global cross-region endpoint; priority tier; region mx-central-1,0.875,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--priority-tier--region-sa-east-,global cross-region endpoint; priority tier; region sa-east-1,0.875,USD per 1M tokens
+aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--priority-tier--region-sa-west-,global cross-region endpoint; priority tier; region sa-west-1,0.875,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--priority-tier--region-us-east-,global cross-region endpoint; priority tier; region us-east-2,0.875,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--priority-tier--region-us-gov-e,global cross-region endpoint; priority tier; region us-gov-east-1,1.05,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--priority-tier--region-us-gov-w,global cross-region endpoint; priority tier; region us-gov-west-1,1.05,USD per 1M tokens
@@ -2106,6 +2127,7 @@ aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--region-me-ce
 aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--region-me-south-1,global cross-region endpoint; region me-south-1,0.5,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--region-mx-central-1,global cross-region endpoint; region mx-central-1,0.5,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--region-sa-east-1,global cross-region endpoint; region sa-east-1,0.5,USD per 1M tokens
+aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--region-sa-west-1,global cross-region endpoint; region sa-west-1,0.5,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--region-us-east-2,global cross-region endpoint; region us-east-2,0.5,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--region-us-gov-east-1,global cross-region endpoint; region us-gov-east-1,0.6,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@global-cross-region-endpoint--region-us-gov-west-1,global cross-region endpoint; region us-gov-west-1,0.6,USD per 1M tokens
@@ -2141,6 +2163,7 @@ aws-bedrock:grok-4-7#price_cache_read@priority-tier--region-me-central-1,priorit
 aws-bedrock:grok-4-7#price_cache_read@priority-tier--region-me-south-1,priority tier; region me-south-1,0.9625,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@priority-tier--region-mx-central-1,priority tier; region mx-central-1,0.9625,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@priority-tier--region-sa-east-1,priority tier; region sa-east-1,0.9625,USD per 1M tokens
+aws-bedrock:grok-4-7#price_cache_read@priority-tier--region-sa-west-1,priority tier; region sa-west-1,0.9625,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@priority-tier--region-us-east-2,priority tier; region us-east-2,0.9625,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@priority-tier--region-us-gov-east-1,priority tier; region us-gov-east-1,1.155,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@priority-tier--region-us-gov-west-1,priority tier; region us-gov-west-1,1.155,USD per 1M tokens
@@ -2175,6 +2198,7 @@ aws-bedrock:grok-4-7#price_cache_read@region-me-central-1,region me-central-1,0.
 aws-bedrock:grok-4-7#price_cache_read@region-me-south-1,region me-south-1,0.55,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@region-mx-central-1,region mx-central-1,0.55,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@region-sa-east-1,region sa-east-1,0.55,USD per 1M tokens
+aws-bedrock:grok-4-7#price_cache_read@region-sa-west-1,region sa-west-1,0.55,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@region-us-east-2,region us-east-2,0.55,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@region-us-gov-east-1,region us-gov-east-1,0.66,USD per 1M tokens
 aws-bedrock:grok-4-7#price_cache_read@region-us-gov-west-1,region us-gov-west-1,0.66,USD per 1M tokens
@@ -2211,6 +2235,7 @@ aws-bedrock:grok-4-7#price_input@batch-inference--region-me-central-1,batch infe
 aws-bedrock:grok-4-7#price_input@batch-inference--region-me-south-1,batch inference; region me-south-1,1.1,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@batch-inference--region-mx-central-1,batch inference; region mx-central-1,1.1,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@batch-inference--region-sa-east-1,batch inference; region sa-east-1,1.1,USD per 1M tokens
+aws-bedrock:grok-4-7#price_input@batch-inference--region-sa-west-1,batch inference; region sa-west-1,1.1,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@batch-inference--region-us-east-2,batch inference; region us-east-2,1.1,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@batch-inference--region-us-gov-east-1,batch inference; region us-gov-east-1,1.32,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@batch-inference--region-us-gov-west-1,batch inference; region us-gov-west-1,1.32,USD per 1M tokens
@@ -2246,6 +2271,7 @@ aws-bedrock:grok-4-7#price_input@flex-tier--region-me-central-1,flex tier; regio
 aws-bedrock:grok-4-7#price_input@flex-tier--region-me-south-1,flex tier; region me-south-1,1.1,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@flex-tier--region-mx-central-1,flex tier; region mx-central-1,1.1,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@flex-tier--region-sa-east-1,flex tier; region sa-east-1,1.1,USD per 1M tokens
+aws-bedrock:grok-4-7#price_input@flex-tier--region-sa-west-1,flex tier; region sa-west-1,1.1,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@flex-tier--region-us-east-2,flex tier; region us-east-2,1.1,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@flex-tier--region-us-gov-east-1,flex tier; region us-gov-east-1,1.32,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@flex-tier--region-us-gov-west-1,flex tier; region us-gov-west-1,1.32,USD per 1M tokens
@@ -2274,6 +2300,7 @@ aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--flex-tier--region
 aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--flex-tier--region-me-south-1,global cross-region endpoint; flex tier; region me-south-1,1.0,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--flex-tier--region-mx-central-1,global cross-region endpoint; flex tier; region mx-central-1,1.0,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--flex-tier--region-sa-east-1,global cross-region endpoint; flex tier; region sa-east-1,1.0,USD per 1M tokens
+aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--flex-tier--region-sa-west-1,global cross-region endpoint; flex tier; region sa-west-1,1.0,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--flex-tier--region-us-east-2,global cross-region endpoint; flex tier; region us-east-2,1.0,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--flex-tier--region-us-gov-east-,global cross-region endpoint; flex tier; region us-gov-east-1,1.2,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--flex-tier--region-us-gov-west-,global cross-region endpoint; flex tier; region us-gov-west-1,1.2,USD per 1M tokens
@@ -2295,6 +2322,7 @@ aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--priority-tier--re
 aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--priority-tier--region-me-south,global cross-region endpoint; priority tier; region me-south-1,3.5,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--priority-tier--region-mx-centr,global cross-region endpoint; priority tier; region mx-central-1,3.5,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--priority-tier--region-sa-east-,global cross-region endpoint; priority tier; region sa-east-1,3.5,USD per 1M tokens
+aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--priority-tier--region-sa-west-,global cross-region endpoint; priority tier; region sa-west-1,3.5,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--priority-tier--region-us-east-,global cross-region endpoint; priority tier; region us-east-2,3.5,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--priority-tier--region-us-gov-e,global cross-region endpoint; priority tier; region us-gov-east-1,4.2,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--priority-tier--region-us-gov-w,global cross-region endpoint; priority tier; region us-gov-west-1,4.2,USD per 1M tokens
@@ -2328,6 +2356,7 @@ aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--region-me-central
 aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--region-me-south-1,global cross-region endpoint; region me-south-1,2.0,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--region-mx-central-1,global cross-region endpoint; region mx-central-1,2.0,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--region-sa-east-1,global cross-region endpoint; region sa-east-1,2.0,USD per 1M tokens
+aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--region-sa-west-1,global cross-region endpoint; region sa-west-1,2.0,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--region-us-east-2,global cross-region endpoint; region us-east-2,2.0,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--region-us-gov-east-1,global cross-region endpoint; region us-gov-east-1,2.4,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@global-cross-region-endpoint--region-us-gov-west-1,global cross-region endpoint; region us-gov-west-1,2.4,USD per 1M tokens
@@ -2363,6 +2392,7 @@ aws-bedrock:grok-4-7#price_input@priority-tier--region-me-central-1,priority tie
 aws-bedrock:grok-4-7#price_input@priority-tier--region-me-south-1,priority tier; region me-south-1,3.85,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@priority-tier--region-mx-central-1,priority tier; region mx-central-1,3.85,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@priority-tier--region-sa-east-1,priority tier; region sa-east-1,3.85,USD per 1M tokens
+aws-bedrock:grok-4-7#price_input@priority-tier--region-sa-west-1,priority tier; region sa-west-1,3.85,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@priority-tier--region-us-east-2,priority tier; region us-east-2,3.85,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@priority-tier--region-us-gov-east-1,priority tier; region us-gov-east-1,4.62,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@priority-tier--region-us-gov-west-1,priority tier; region us-gov-west-1,4.62,USD per 1M tokens
@@ -2397,6 +2427,7 @@ aws-bedrock:grok-4-7#price_input@region-me-central-1,region me-central-1,2.2,USD
 aws-bedrock:grok-4-7#price_input@region-me-south-1,region me-south-1,2.2,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@region-mx-central-1,region mx-central-1,2.2,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@region-sa-east-1,region sa-east-1,2.2,USD per 1M tokens
+aws-bedrock:grok-4-7#price_input@region-sa-west-1,region sa-west-1,2.2,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@region-us-east-2,region us-east-2,2.2,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@region-us-gov-east-1,region us-gov-east-1,2.64,USD per 1M tokens
 aws-bedrock:grok-4-7#price_input@region-us-gov-west-1,region us-gov-west-1,2.64,USD per 1M tokens
@@ -2433,6 +2464,7 @@ aws-bedrock:grok-4-7#price_output@batch-inference--region-me-central-1,batch inf
 aws-bedrock:grok-4-7#price_output@batch-inference--region-me-south-1,batch inference; region me-south-1,3.3,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@batch-inference--region-mx-central-1,batch inference; region mx-central-1,3.3,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@batch-inference--region-sa-east-1,batch inference; region sa-east-1,3.3,USD per 1M tokens
+aws-bedrock:grok-4-7#price_output@batch-inference--region-sa-west-1,batch inference; region sa-west-1,3.3,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@batch-inference--region-us-east-2,batch inference; region us-east-2,3.3,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@batch-inference--region-us-gov-east-1,batch inference; region us-gov-east-1,3.96,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@batch-inference--region-us-gov-west-1,batch inference; region us-gov-west-1,3.96,USD per 1M tokens
@@ -2468,6 +2500,7 @@ aws-bedrock:grok-4-7#price_output@flex-tier--region-me-central-1,flex tier; regi
 aws-bedrock:grok-4-7#price_output@flex-tier--region-me-south-1,flex tier; region me-south-1,3.3,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@flex-tier--region-mx-central-1,flex tier; region mx-central-1,3.3,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@flex-tier--region-sa-east-1,flex tier; region sa-east-1,3.3,USD per 1M tokens
+aws-bedrock:grok-4-7#price_output@flex-tier--region-sa-west-1,flex tier; region sa-west-1,3.3,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@flex-tier--region-us-east-2,flex tier; region us-east-2,3.3,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@flex-tier--region-us-gov-east-1,flex tier; region us-gov-east-1,3.96,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@flex-tier--region-us-gov-west-1,flex tier; region us-gov-west-1,3.96,USD per 1M tokens
@@ -2496,6 +2529,7 @@ aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--flex-tier--regio
 aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--flex-tier--region-me-south-1,global cross-region endpoint; flex tier; region me-south-1,3.0,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--flex-tier--region-mx-central-1,global cross-region endpoint; flex tier; region mx-central-1,3.0,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--flex-tier--region-sa-east-1,global cross-region endpoint; flex tier; region sa-east-1,3.0,USD per 1M tokens
+aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--flex-tier--region-sa-west-1,global cross-region endpoint; flex tier; region sa-west-1,3.0,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--flex-tier--region-us-east-2,global cross-region endpoint; flex tier; region us-east-2,3.0,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--flex-tier--region-us-gov-east-,global cross-region endpoint; flex tier; region us-gov-east-1,3.6,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--flex-tier--region-us-gov-west-,global cross-region endpoint; flex tier; region us-gov-west-1,3.6,USD per 1M tokens
@@ -2517,6 +2551,7 @@ aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--priority-tier--r
 aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--priority-tier--region-me-south,global cross-region endpoint; priority tier; region me-south-1,10.5,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--priority-tier--region-mx-centr,global cross-region endpoint; priority tier; region mx-central-1,10.5,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--priority-tier--region-sa-east-,global cross-region endpoint; priority tier; region sa-east-1,10.5,USD per 1M tokens
+aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--priority-tier--region-sa-west-,global cross-region endpoint; priority tier; region sa-west-1,10.5,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--priority-tier--region-us-east-,global cross-region endpoint; priority tier; region us-east-2,10.5,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--priority-tier--region-us-gov-e,global cross-region endpoint; priority tier; region us-gov-east-1,12.6,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--priority-tier--region-us-gov-w,global cross-region endpoint; priority tier; region us-gov-west-1,12.6,USD per 1M tokens
@@ -2550,6 +2585,7 @@ aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--region-me-centra
 aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--region-me-south-1,global cross-region endpoint; region me-south-1,6.0,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--region-mx-central-1,global cross-region endpoint; region mx-central-1,6.0,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--region-sa-east-1,global cross-region endpoint; region sa-east-1,6.0,USD per 1M tokens
+aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--region-sa-west-1,global cross-region endpoint; region sa-west-1,6.0,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--region-us-east-2,global cross-region endpoint; region us-east-2,6.0,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--region-us-gov-east-1,global cross-region endpoint; region us-gov-east-1,7.2,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@global-cross-region-endpoint--region-us-gov-west-1,global cross-region endpoint; region us-gov-west-1,7.2,USD per 1M tokens
@@ -2585,6 +2621,7 @@ aws-bedrock:grok-4-7#price_output@priority-tier--region-me-central-1,priority ti
 aws-bedrock:grok-4-7#price_output@priority-tier--region-me-south-1,priority tier; region me-south-1,11.55,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@priority-tier--region-mx-central-1,priority tier; region mx-central-1,11.55,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@priority-tier--region-sa-east-1,priority tier; region sa-east-1,11.55,USD per 1M tokens
+aws-bedrock:grok-4-7#price_output@priority-tier--region-sa-west-1,priority tier; region sa-west-1,11.55,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@priority-tier--region-us-east-2,priority tier; region us-east-2,11.55,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@priority-tier--region-us-gov-east-1,priority tier; region us-gov-east-1,13.86,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@priority-tier--region-us-gov-west-1,priority tier; region us-gov-west-1,13.86,USD per 1M tokens
@@ -2619,6 +2656,7 @@ aws-bedrock:grok-4-7#price_output@region-me-central-1,region me-central-1,6.6,US
 aws-bedrock:grok-4-7#price_output@region-me-south-1,region me-south-1,6.6,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@region-mx-central-1,region mx-central-1,6.6,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@region-sa-east-1,region sa-east-1,6.6,USD per 1M tokens
+aws-bedrock:grok-4-7#price_output@region-sa-west-1,region sa-west-1,6.6,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@region-us-east-2,region us-east-2,6.6,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@region-us-gov-east-1,region us-gov-east-1,7.92,USD per 1M tokens
 aws-bedrock:grok-4-7#price_output@region-us-gov-west-1,region us-gov-west-1,7.92,USD per 1M tokens
@@ -6057,6 +6095,10 @@ cerebras:gpt-oss-120b#max_output_tokens,,40960.0,tokens
 cerebras:gpt-oss-120b#price_input,,0.35,USD per 1M tokens
 cerebras:gpt-oss-120b#price_output,,0.75,USD per 1M tokens
 cerebras:gpt-oss-120b#supported_parameters,,"frequency_penalty, logit_bias, max_completion_tokens, presence_penalty, seed, stop, temperature, top_p",list
+cerebras:inkling-2-small#capabilities,,"function_calling, json_mode, parallel_tool_calls, reasoning, response_format, streaming, structured_outputs, tool_choice, tools, vision",list
+cerebras:inkling-2-small#context_length,,262144.0,tokens
+cerebras:inkling-2-small#max_output_tokens,,40960.0,tokens
+cerebras:inkling-2-small#supported_parameters,,"frequency_penalty, logit_bias, logprobs, max_completion_tokens, presence_penalty, seed, stop, temperature, top_logprobs, top_p",list
 cerebras:moonshotai-kimi-k3#capabilities,,streaming,list
 cerebras:moonshotai-kimi-k3#context_length,,8192.0,tokens
 cerebras:moonshotai-kimi-k3#max_output_tokens,,4096.0,tokens
@@ -6089,6 +6131,7 @@ cloudflare:cf--cloudflare--clairic#price_input,,0.24,USD per M input tokens
 cloudflare:cf--cloudflare--clairic#price_input@announced-from-december-1--2026,"announced from December 1, 2026",0.24,USD per M input tokens
 cloudflare:cf--cloudflare--clairic-flash#price_input,,0.1,USD per M input tokens
 cloudflare:cf--cloudflare--clef#price_input,,0.24,USD per M input tokens
+cloudflare:cf--cloudflare--clef-2#price_input,,0.24,USD per M input tokens
 cloudflare:cf--cloudflare--clef-flash#price_input,,0.038,USD per M input tokens
 cloudflare:cf--cloudflare--clef-omni#price_input,,0.15,USD per M input tokens
 cloudflare:cf--daily-co--phonellm-mini-alpha-2#price_input,,0.06,USD per M input tokens
@@ -6204,7 +6247,7 @@ cloudflare:cf--zai-org--glm-5.3-flash#price_output,,0.5,USD per M output tokens
 cloudflare:workers-ai#free_allocation_per_day@workers-free-plan,workers free plan,10000.0,Neurons per day
 cloudflare:workers-ai#free_allocation_per_day@workers-paid-plan,workers paid plan,10000.0,Neurons per day
 cloudflare:workers-ai#price_per_1k_neurons@workers-paid-plan,workers paid plan,0.011,"USD per 1,000 Neurons"
-cloudflare:workers-ai#source_last_updated,,2026-12-09,date
+cloudflare:workers-ai#source_last_updated,,2026-12-11,date
 deepinfra:anthropic--claude-fable-5#context_length,,1000000.0,tokens
 deepinfra:anthropic--claude-fable-5#price_input,,10.0,USD per 1M tokens
 deepinfra:anthropic--claude-fable-5#price_output,,50.0,USD per 1M tokens
@@ -6706,6 +6749,10 @@ deepinfra:qwen--qwen3.8-max#context_length,,256000.0,tokens
 deepinfra:qwen--qwen3.8-max#price_input,,1.65,USD per 1M tokens
 deepinfra:qwen--qwen3.8-max#price_output,,4.951,USD per 1M tokens
 deepinfra:qwen--qwen3.8-max#rate_cache_read,,0.12484848,ratio of the input price
+deepinfra:qwen--qwen4-35b-a3b#context_length,,1048576.0,tokens
+deepinfra:qwen--qwen4-35b-a3b#price_input,,0.06,USD per 1M tokens
+deepinfra:qwen--qwen4-35b-a3b#price_output,,0.36,USD per 1M tokens
+deepinfra:qwen--qwen4-35b-a3b#rate_cache_read,,0.05,ratio of the input price
 deepinfra:qwen--qwen4-max#context_length,,1000000.0,tokens
 deepinfra:qwen--qwen4-max#price_input,,1.413,USD per 1M tokens
 deepinfra:qwen--qwen4-max#price_output,,4.24,USD per 1M tokens
@@ -10703,8 +10750,8 @@ openrouter:deepseek--deepseek-v4-pro#input_modalities,,text,list
 openrouter:deepseek--deepseek-v4-pro#max_output_tokens,,393216.0,tokens
 openrouter:deepseek--deepseek-v4-pro#output_modalities,,text,list
 openrouter:deepseek--deepseek-v4-pro#price_cache_read,,0.23,USD per 1M tokens
-openrouter:deepseek--deepseek-v4-pro#price_input,,0.43109,USD per 1M tokens
-openrouter:deepseek--deepseek-v4-pro#price_output,,1.5451,USD per 1M tokens
+openrouter:deepseek--deepseek-v4-pro#price_input,,0.47165,USD per 1M tokens
+openrouter:deepseek--deepseek-v4-pro#price_output,,1.5157,USD per 1M tokens
 openrouter:deepseek--deepseek-v4-pro#released_at,,2026-04-24,date
 openrouter:deepseek--deepseek-v4-pro#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_completion_tokens, max_tokens, min_p, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:deepseek--deepseek-v4-pro-0813#context_length,,1048576.0,tokens
@@ -10733,15 +10780,18 @@ openrouter:deepseek--deepseek-v4-pro-0813:batch#released_at,,2026-08-12,date
 openrouter:deepseek--deepseek-v4-pro-0813:batch#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:deepseek--deepseek-v4.1-flash#context_length,,1048576.0,tokens
 openrouter:deepseek--deepseek-v4.1-flash#input_modalities,,"image, text",list
-openrouter:deepseek--deepseek-v4.1-flash#max_output_tokens,,393216.0,tokens
+openrouter:deepseek--deepseek-v4.1-flash#max_output_tokens,,943718.0,tokens
 openrouter:deepseek--deepseek-v4.1-flash#output_modalities,,text,list
-openrouter:deepseek--deepseek-v4.1-flash#price_cache_read,,0.000996,USD per 1M tokens
+openrouter:deepseek--deepseek-v4.1-flash#price_cache_read,,0.018,USD per 1M tokens
+openrouter:deepseek--deepseek-v4.1-flash#price_cache_read@00-00-to-14-00-utc, 00:00 to 14:00 UTC,0.0036,USD per 1M tokens
 openrouter:deepseek--deepseek-v4.1-flash#price_cache_read@weekdays-00-00-to-01-00-utc--weekdays-04-00-to-06-00-utc--we,"weekdays 00:00 to 01:00 UTC; weekdays 04:00 to 06:00 UTC; weekdays 10:00 to 00:00 UTC; weekends (all day, UTC)",0.003,USD per 1M tokens
 openrouter:deepseek--deepseek-v4.1-flash#price_cache_read@weekdays-01-00-to-04-00-utc--weekdays-06-00-to-10-00-utc,weekdays 01:00 to 04:00 UTC; weekdays 06:00 to 10:00 UTC,0.006,USD per 1M tokens
-openrouter:deepseek--deepseek-v4.1-flash#price_input,,0.0498,USD per 1M tokens
+openrouter:deepseek--deepseek-v4.1-flash#price_input,,0.05,USD per 1M tokens
+openrouter:deepseek--deepseek-v4.1-flash#price_input@00-00-to-14-00-utc, 00:00 to 14:00 UTC,0.18,USD per 1M tokens
 openrouter:deepseek--deepseek-v4.1-flash#price_input@weekdays-00-00-to-01-00-utc--weekdays-04-00-to-06-00-utc--we,"weekdays 00:00 to 01:00 UTC; weekdays 04:00 to 06:00 UTC; weekdays 10:00 to 00:00 UTC; weekends (all day, UTC)",0.15,USD per 1M tokens
 openrouter:deepseek--deepseek-v4.1-flash#price_input@weekdays-01-00-to-04-00-utc--weekdays-06-00-to-10-00-utc,weekdays 01:00 to 04:00 UTC; weekdays 06:00 to 10:00 UTC,0.3,USD per 1M tokens
-openrouter:deepseek--deepseek-v4.1-flash#price_output,,0.1992,USD per 1M tokens
+openrouter:deepseek--deepseek-v4.1-flash#price_output,,0.48,USD per 1M tokens
+openrouter:deepseek--deepseek-v4.1-flash#price_output@00-00-to-14-00-utc, 00:00 to 14:00 UTC,0.72,USD per 1M tokens
 openrouter:deepseek--deepseek-v4.1-flash#price_output@weekdays-00-00-to-01-00-utc--weekdays-04-00-to-06-00-utc--we,"weekdays 00:00 to 01:00 UTC; weekdays 04:00 to 06:00 UTC; weekdays 10:00 to 00:00 UTC; weekends (all day, UTC)",0.6,USD per 1M tokens
 openrouter:deepseek--deepseek-v4.1-flash#price_output@weekdays-01-00-to-04-00-utc--weekdays-06-00-to-10-00-utc,weekdays 01:00 to 04:00 UTC; weekdays 06:00 to 10:00 UTC,1.2,USD per 1M tokens
 openrouter:deepseek--deepseek-v4.1-flash#released_at,,2026-09-10,date
@@ -11190,7 +11240,7 @@ openrouter:google--gemini-4-argon#released_at,,2026-10-13,date
 openrouter:google--gemini-4-argon#supported_parameters,,"include_reasoning, max_tokens, reasoning, reasoning_effort, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_p",list
 openrouter:google--gemini-4-argon:batch#context_length,,1048576.0,tokens
 openrouter:google--gemini-4-argon:batch#input_modalities,,"audio, file, image, text, video",list
-openrouter:google--gemini-4-argon:batch#max_output_tokens,,943718.0,tokens
+openrouter:google--gemini-4-argon:batch#max_output_tokens,,32768.0,tokens
 openrouter:google--gemini-4-argon:batch#output_modalities,,text,list
 openrouter:google--gemini-4-argon:batch#price_cache_read,,0.1,USD per 1M tokens
 openrouter:google--gemini-4-argon:batch#price_cache_write,,0.375,USD per 1M tokens
@@ -11349,9 +11399,9 @@ openrouter:google--gemma-4-26b-a4b-it#context_length,,262144.0,tokens
 openrouter:google--gemma-4-26b-a4b-it#input_modalities,,"image, text, video",list
 openrouter:google--gemma-4-26b-a4b-it#max_output_tokens,,235929.0,tokens
 openrouter:google--gemma-4-26b-a4b-it#output_modalities,,text,list
-openrouter:google--gemma-4-26b-a4b-it#price_cache_read,,0.009225,USD per 1M tokens
-openrouter:google--gemma-4-26b-a4b-it#price_input,,0.032878,USD per 1M tokens
-openrouter:google--gemma-4-26b-a4b-it#price_output,,0.120553,USD per 1M tokens
+openrouter:google--gemma-4-26b-a4b-it#price_cache_read,,0.03375,USD per 1M tokens
+openrouter:google--gemma-4-26b-a4b-it#price_input,,0.0675,USD per 1M tokens
+openrouter:google--gemma-4-26b-a4b-it#price_output,,0.2025,USD per 1M tokens
 openrouter:google--gemma-4-26b-a4b-it#released_at,,2026-04-03,date
 openrouter:google--gemma-4-26b-a4b-it#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_completion_tokens, max_tokens, min_p, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:google--gemma-4-26b-a4b-it:free#context_length,,262144.0,tokens
@@ -11366,9 +11416,9 @@ openrouter:google--gemma-4-26b-a4b-it:tee#context_length,,262144.0,tokens
 openrouter:google--gemma-4-26b-a4b-it:tee#input_modalities,,"image, text, video",list
 openrouter:google--gemma-4-26b-a4b-it:tee#max_output_tokens,,65536.0,tokens
 openrouter:google--gemma-4-26b-a4b-it:tee#output_modalities,,text,list
-openrouter:google--gemma-4-26b-a4b-it:tee#price_cache_read,,0.011691,USD per 1M tokens
-openrouter:google--gemma-4-26b-a4b-it:tee#price_input,,0.0433,USD per 1M tokens
-openrouter:google--gemma-4-26b-a4b-it:tee#price_output,,0.159,USD per 1M tokens
+openrouter:google--gemma-4-26b-a4b-it:tee#price_cache_read,,0.00864,USD per 1M tokens
+openrouter:google--gemma-4-26b-a4b-it:tee#price_input,,0.032,USD per 1M tokens
+openrouter:google--gemma-4-26b-a4b-it:tee#price_output,,0.117,USD per 1M tokens
 openrouter:google--gemma-4-26b-a4b-it:tee#released_at,,2026-04-03,date
 openrouter:google--gemma-4-26b-a4b-it:tee#supported_parameters,,"frequency_penalty, include_reasoning, logprobs, max_tokens, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:google--gemma-4-31b-it#context_length,,262144.0,tokens
@@ -11579,7 +11629,7 @@ openrouter:inclusionai--ling-3.2-air#price_input,,0.5,USD per 1M tokens
 openrouter:inclusionai--ling-3.2-air#price_output,,1.0,USD per 1M tokens
 openrouter:inclusionai--ling-3.2-air#released_at,,2026-11-25,date
 openrouter:inclusionai--ling-3.2-air#supported_parameters,,"frequency_penalty, include_reasoning, max_tokens, min_p, presence_penalty, reasoning, repetition_penalty, seed, stop, temperature, tool_choice, tools, top_k, top_p",list
-openrouter:inclusionai--ling-3.2-flash#context_length,,1048576.0,tokens
+openrouter:inclusionai--ling-3.2-flash#context_length,,262144.0,tokens
 openrouter:inclusionai--ling-3.2-flash#input_modalities,,"image, text",list
 openrouter:inclusionai--ling-3.2-flash#max_output_tokens,,235929.0,tokens
 openrouter:inclusionai--ling-3.2-flash#output_modalities,,text,list
@@ -11587,7 +11637,7 @@ openrouter:inclusionai--ling-3.2-flash#price_cache_read,,0.06,USD per 1M tokens
 openrouter:inclusionai--ling-3.2-flash#price_input,,0.3,USD per 1M tokens
 openrouter:inclusionai--ling-3.2-flash#price_output,,0.9,USD per 1M tokens
 openrouter:inclusionai--ling-3.2-flash#released_at,,2026-11-13,date
-openrouter:inclusionai--ling-3.2-flash#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
+openrouter:inclusionai--ling-3.2-flash#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, max_tokens, min_p, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_p",list
 openrouter:inclusionai--ling-3.2-flash:free#context_length,,1048576.0,tokens
 openrouter:inclusionai--ling-3.2-flash:free#input_modalities,,"image, text",list
 openrouter:inclusionai--ling-3.2-flash:free#max_output_tokens,,262144.0,tokens
@@ -11984,13 +12034,13 @@ openrouter:minimax--minimax-m3.1-flash#context_length,,1048576.0,tokens
 openrouter:minimax--minimax-m3.1-flash#input_modalities,,"image, text, video",list
 openrouter:minimax--minimax-m3.1-flash#max_output_tokens,,524288.0,tokens
 openrouter:minimax--minimax-m3.1-flash#output_modalities,,text,list
-openrouter:minimax--minimax-m3.1-flash#price_cache_read,,0.015,USD per 1M tokens
+openrouter:minimax--minimax-m3.1-flash#price_cache_read,,0.0075,USD per 1M tokens
 openrouter:minimax--minimax-m3.1-flash#price_cache_read@01-00-to-15-00-utc, 01:00 to 15:00 UTC,0.015,USD per 1M tokens
 openrouter:minimax--minimax-m3.1-flash#price_cache_read@15-00-to-01-00-utc, 15:00 to 01:00 UTC,0.0075,USD per 1M tokens
-openrouter:minimax--minimax-m3.1-flash#price_input,,0.15,USD per 1M tokens
+openrouter:minimax--minimax-m3.1-flash#price_input,,0.075,USD per 1M tokens
 openrouter:minimax--minimax-m3.1-flash#price_input@01-00-to-15-00-utc, 01:00 to 15:00 UTC,0.15,USD per 1M tokens
 openrouter:minimax--minimax-m3.1-flash#price_input@15-00-to-01-00-utc, 15:00 to 01:00 UTC,0.075,USD per 1M tokens
-openrouter:minimax--minimax-m3.1-flash#price_output,,0.6,USD per 1M tokens
+openrouter:minimax--minimax-m3.1-flash#price_output,,0.3,USD per 1M tokens
 openrouter:minimax--minimax-m3.1-flash#price_output@01-00-to-15-00-utc, 01:00 to 15:00 UTC,0.6,USD per 1M tokens
 openrouter:minimax--minimax-m3.1-flash#price_output@15-00-to-01-00-utc, 15:00 to 01:00 UTC,0.3,USD per 1M tokens
 openrouter:minimax--minimax-m3.1-flash#released_at,,2026-10-19,date
@@ -12328,9 +12378,9 @@ openrouter:moonshotai--kimi-k2.6#context_length,,262144.0,tokens
 openrouter:moonshotai--kimi-k2.6#input_modalities,,"image, text",list
 openrouter:moonshotai--kimi-k2.6#max_output_tokens,,235929.0,tokens
 openrouter:moonshotai--kimi-k2.6#output_modalities,,text,list
-openrouter:moonshotai--kimi-k2.6#price_cache_read,,0.16,USD per 1M tokens
-openrouter:moonshotai--kimi-k2.6#price_input,,0.95,USD per 1M tokens
-openrouter:moonshotai--kimi-k2.6#price_output,,4.0,USD per 1M tokens
+openrouter:moonshotai--kimi-k2.6#price_cache_read,,0.15,USD per 1M tokens
+openrouter:moonshotai--kimi-k2.6#price_input,,0.65,USD per 1M tokens
+openrouter:moonshotai--kimi-k2.6#price_output,,3.41,USD per 1M tokens
 openrouter:moonshotai--kimi-k2.6#released_at,,2026-04-20,date
 openrouter:moonshotai--kimi-k2.6#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, parallel_tool_calls, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:moonshotai--kimi-k2.7-code#context_length,,262144.0,tokens
@@ -12841,7 +12891,7 @@ openrouter:openai--gpt-5#price_cache_read,,0.125,USD per 1M tokens
 openrouter:openai--gpt-5#price_input,,1.25,USD per 1M tokens
 openrouter:openai--gpt-5#price_output,,10.0,USD per 1M tokens
 openrouter:openai--gpt-5#released_at,,2025-08-07,date
-openrouter:openai--gpt-5#supported_parameters,,"include_reasoning, max_completion_tokens, max_tokens, reasoning, reasoning_effort, response_format, seed, structured_outputs, tool_choice, tools, verbosity",list
+openrouter:openai--gpt-5#supported_parameters,,"include_reasoning, max_completion_tokens, reasoning, reasoning_effort, response_format, seed, structured_outputs, tool_choice, tools, verbosity",list
 openrouter:openai--gpt-5-codex:batch#context_length,,400000.0,tokens
 openrouter:openai--gpt-5-codex:batch#input_modalities,,"image, text",list
 openrouter:openai--gpt-5-codex:batch#max_output_tokens,,128000.0,tokens
@@ -12871,13 +12921,13 @@ openrouter:openai--gpt-5-image-mini#released_at,,2025-10-16,date
 openrouter:openai--gpt-5-image-mini#supported_parameters,,"include_reasoning, logprobs, max_tokens, reasoning, response_format, seed, structured_outputs, temperature, top_logprobs, top_p, verbosity",list
 openrouter:openai--gpt-5-mini#context_length,,400000.0,tokens
 openrouter:openai--gpt-5-mini#input_modalities,,"file, image, text",list
-openrouter:openai--gpt-5-mini#max_output_tokens,,128000.0,tokens
+openrouter:openai--gpt-5-mini#max_output_tokens,,360000.0,tokens
 openrouter:openai--gpt-5-mini#output_modalities,,text,list
-openrouter:openai--gpt-5-mini#price_cache_read,,0.025,USD per 1M tokens
+openrouter:openai--gpt-5-mini#price_cache_read,,0.03,USD per 1M tokens
 openrouter:openai--gpt-5-mini#price_input,,0.25,USD per 1M tokens
 openrouter:openai--gpt-5-mini#price_output,,2.0,USD per 1M tokens
 openrouter:openai--gpt-5-mini#released_at,,2025-08-07,date
-openrouter:openai--gpt-5-mini#supported_parameters,,"include_reasoning, max_completion_tokens, max_tokens, reasoning, reasoning_effort, response_format, seed, structured_outputs, tool_choice, tools, verbosity",list
+openrouter:openai--gpt-5-mini#supported_parameters,,"include_reasoning, max_completion_tokens, reasoning, reasoning_effort, response_format, seed, structured_outputs, tool_choice, tools, verbosity",list
 openrouter:openai--gpt-5-mini:batch#context_length,,400000.0,tokens
 openrouter:openai--gpt-5-mini:batch#input_modalities,,"file, image, text",list
 openrouter:openai--gpt-5-mini:batch#max_output_tokens,,128000.0,tokens
@@ -12889,13 +12939,13 @@ openrouter:openai--gpt-5-mini:batch#released_at,,2025-08-07,date
 openrouter:openai--gpt-5-mini:batch#supported_parameters,,"include_reasoning, max_tokens, reasoning, reasoning_effort, response_format, seed, structured_outputs, tool_choice, tools, verbosity",list
 openrouter:openai--gpt-5-nano#context_length,,400000.0,tokens
 openrouter:openai--gpt-5-nano#input_modalities,,"file, image, text",list
-openrouter:openai--gpt-5-nano#max_output_tokens,,128000.0,tokens
+openrouter:openai--gpt-5-nano#max_output_tokens,,360000.0,tokens
 openrouter:openai--gpt-5-nano#output_modalities,,text,list
-openrouter:openai--gpt-5-nano#price_cache_read,,0.005,USD per 1M tokens
+openrouter:openai--gpt-5-nano#price_cache_read,,0.01,USD per 1M tokens
 openrouter:openai--gpt-5-nano#price_input,,0.05,USD per 1M tokens
 openrouter:openai--gpt-5-nano#price_output,,0.4,USD per 1M tokens
 openrouter:openai--gpt-5-nano#released_at,,2025-08-07,date
-openrouter:openai--gpt-5-nano#supported_parameters,,"include_reasoning, max_completion_tokens, max_tokens, reasoning, reasoning_effort, response_format, seed, structured_outputs, tool_choice, tools, verbosity",list
+openrouter:openai--gpt-5-nano#supported_parameters,,"include_reasoning, max_completion_tokens, reasoning, reasoning_effort, response_format, seed, structured_outputs, tool_choice, tools, verbosity",list
 openrouter:openai--gpt-5-nano:batch#context_length,,400000.0,tokens
 openrouter:openai--gpt-5-nano:batch#input_modalities,,"file, image, text",list
 openrouter:openai--gpt-5-nano:batch#max_output_tokens,,128000.0,tokens
@@ -13234,14 +13284,14 @@ openrouter:openai--gpt-5.6-sol#context_length,,1050000.0,tokens
 openrouter:openai--gpt-5.6-sol#input_modalities,,"file, image, text",list
 openrouter:openai--gpt-5.6-sol#max_output_tokens,,128000.0,tokens
 openrouter:openai--gpt-5.6-sol#output_modalities,,text,list
-openrouter:openai--gpt-5.6-sol#price_cache_read,,0.55,USD per 1M tokens
-openrouter:openai--gpt-5.6-sol#price_cache_read@prompts-over-272-000-tokens,prompts over 272 000 tokens,1.1,USD per 1M tokens
-openrouter:openai--gpt-5.6-sol#price_cache_write,,6.875,USD per 1M tokens
-openrouter:openai--gpt-5.6-sol#price_cache_write@prompts-over-272-000-tokens,prompts over 272 000 tokens,13.75,USD per 1M tokens
-openrouter:openai--gpt-5.6-sol#price_input,,5.5,USD per 1M tokens
-openrouter:openai--gpt-5.6-sol#price_input@prompts-over-272-000-tokens,prompts over 272 000 tokens,11.0,USD per 1M tokens
-openrouter:openai--gpt-5.6-sol#price_output,,33.0,USD per 1M tokens
-openrouter:openai--gpt-5.6-sol#price_output@prompts-over-272-000-tokens,prompts over 272 000 tokens,49.5,USD per 1M tokens
+openrouter:openai--gpt-5.6-sol#price_cache_read,,0.5,USD per 1M tokens
+openrouter:openai--gpt-5.6-sol#price_cache_read@prompts-over-272-000-tokens,prompts over 272 000 tokens,1.0,USD per 1M tokens
+openrouter:openai--gpt-5.6-sol#price_cache_write,,6.25,USD per 1M tokens
+openrouter:openai--gpt-5.6-sol#price_cache_write@prompts-over-272-000-tokens,prompts over 272 000 tokens,12.5,USD per 1M tokens
+openrouter:openai--gpt-5.6-sol#price_input,,5.0,USD per 1M tokens
+openrouter:openai--gpt-5.6-sol#price_input@prompts-over-272-000-tokens,prompts over 272 000 tokens,10.0,USD per 1M tokens
+openrouter:openai--gpt-5.6-sol#price_output,,30.0,USD per 1M tokens
+openrouter:openai--gpt-5.6-sol#price_output@prompts-over-272-000-tokens,prompts over 272 000 tokens,45.0,USD per 1M tokens
 openrouter:openai--gpt-5.6-sol#released_at,,2026-07-09,date
 openrouter:openai--gpt-5.6-sol#supported_parameters,,"include_reasoning, max_completion_tokens, max_tokens, reasoning, reasoning_effort, response_format, seed, structured_outputs, tool_choice, tools, verbosity",list
 openrouter:openai--gpt-5.6-sol-pro#context_length,,1050000.0,tokens
@@ -13743,6 +13793,34 @@ openrouter:openai--gpt-6.2-sol:batch#price_output,,5.0,USD per 1M tokens
 openrouter:openai--gpt-6.2-sol:batch#price_output@prompts-over-272-000-tokens,prompts over 272 000 tokens,7.5,USD per 1M tokens
 openrouter:openai--gpt-6.2-sol:batch#released_at,,2026-11-17,date
 openrouter:openai--gpt-6.2-sol:batch#supported_parameters,,"include_reasoning, max_tokens, reasoning, reasoning_effort, response_format, seed, structured_outputs, tool_choice, tools, verbosity",list
+openrouter:openai--gpt-6.3-astra#context_length,,1050000.0,tokens
+openrouter:openai--gpt-6.3-astra#input_modalities,,"audio, file, image, text",list
+openrouter:openai--gpt-6.3-astra#max_output_tokens,,128000.0,tokens
+openrouter:openai--gpt-6.3-astra#output_modalities,,text,list
+openrouter:openai--gpt-6.3-astra#price_cache_read,,0.4,USD per 1M tokens
+openrouter:openai--gpt-6.3-astra#price_cache_read@prompts-over-272-000-tokens,prompts over 272 000 tokens,0.8,USD per 1M tokens
+openrouter:openai--gpt-6.3-astra#price_cache_write,,10.0,USD per 1M tokens
+openrouter:openai--gpt-6.3-astra#price_cache_write@prompts-over-272-000-tokens,prompts over 272 000 tokens,20.0,USD per 1M tokens
+openrouter:openai--gpt-6.3-astra#price_input,,8.0,USD per 1M tokens
+openrouter:openai--gpt-6.3-astra#price_input@prompts-over-272-000-tokens,prompts over 272 000 tokens,16.0,USD per 1M tokens
+openrouter:openai--gpt-6.3-astra#price_output,,40.0,USD per 1M tokens
+openrouter:openai--gpt-6.3-astra#price_output@prompts-over-272-000-tokens,prompts over 272 000 tokens,60.0,USD per 1M tokens
+openrouter:openai--gpt-6.3-astra#released_at,,2026-12-11,date
+openrouter:openai--gpt-6.3-astra#supported_parameters,,"include_reasoning, max_tokens, reasoning, reasoning_effort, response_format, seed, structured_outputs, tool_choice, tools, verbosity",list
+openrouter:openai--gpt-6.3-astra:batch#context_length,,1050000.0,tokens
+openrouter:openai--gpt-6.3-astra:batch#input_modalities,,"audio, file, image, text",list
+openrouter:openai--gpt-6.3-astra:batch#max_output_tokens,,128000.0,tokens
+openrouter:openai--gpt-6.3-astra:batch#output_modalities,,text,list
+openrouter:openai--gpt-6.3-astra:batch#price_cache_read,,0.2,USD per 1M tokens
+openrouter:openai--gpt-6.3-astra:batch#price_cache_read@prompts-over-272-000-tokens,prompts over 272 000 tokens,0.4,USD per 1M tokens
+openrouter:openai--gpt-6.3-astra:batch#price_cache_write,,5.0,USD per 1M tokens
+openrouter:openai--gpt-6.3-astra:batch#price_cache_write@prompts-over-272-000-tokens,prompts over 272 000 tokens,10.0,USD per 1M tokens
+openrouter:openai--gpt-6.3-astra:batch#price_input,,4.0,USD per 1M tokens
+openrouter:openai--gpt-6.3-astra:batch#price_input@prompts-over-272-000-tokens,prompts over 272 000 tokens,8.0,USD per 1M tokens
+openrouter:openai--gpt-6.3-astra:batch#price_output,,20.0,USD per 1M tokens
+openrouter:openai--gpt-6.3-astra:batch#price_output@prompts-over-272-000-tokens,prompts over 272 000 tokens,30.0,USD per 1M tokens
+openrouter:openai--gpt-6.3-astra:batch#released_at,,2026-12-11,date
+openrouter:openai--gpt-6.3-astra:batch#supported_parameters,,"include_reasoning, max_tokens, reasoning, reasoning_effort, response_format, seed, structured_outputs, tool_choice, tools, verbosity",list
 openrouter:openai--gpt-audio#context_length,,128000.0,tokens
 openrouter:openai--gpt-audio#input_modalities,,"audio, text",list
 openrouter:openai--gpt-audio#max_output_tokens,,16384.0,tokens
@@ -13953,9 +14031,10 @@ openrouter:openai--o4-mini:batch#released_at,,2025-04-16,date
 openrouter:openai--o4-mini:batch#supported_parameters,,"include_reasoning, max_tokens, reasoning, response_format, seed, structured_outputs, tool_choice, tools",list
 openrouter:openrouter--auto#context_length,,2000000.0,tokens
 openrouter:openrouter--auto#input_modalities,,"audio, file, image, text, video",list
+openrouter:openrouter--auto#max_output_tokens,,128000.0,tokens
 openrouter:openrouter--auto#output_modalities,,"image, text",list
 openrouter:openrouter--auto#released_at,,2026-11-05,date
-openrouter:openrouter--auto#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, prediction, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_a, top_k, top_logprobs, top_p, web_search_options",list
+openrouter:openrouter--auto#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_completion_tokens, max_tokens, min_p, parallel_tool_calls, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, strict_tool_schemas, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p, verbosity",list
 openrouter:openrouter--auto-beta#context_length,,2000000.0,tokens
 openrouter:openrouter--auto-beta#input_modalities,,"audio, file, image, text, video",list
 openrouter:openrouter--auto-beta#max_output_tokens,,128000.0,tokens
@@ -14437,7 +14516,7 @@ openrouter:qwen--qwen3.5-27b:tee#context_length,,262144.0,tokens
 openrouter:qwen--qwen3.5-27b:tee#input_modalities,,"image, text, video",list
 openrouter:qwen--qwen3.5-27b:tee#max_output_tokens,,235929.0,tokens
 openrouter:qwen--qwen3.5-27b:tee#output_modalities,,text,list
-openrouter:qwen--qwen3.5-27b:tee#price_cache_read,,0.018,USD per 1M tokens
+openrouter:qwen--qwen3.5-27b:tee#price_cache_read,,0.045,USD per 1M tokens
 openrouter:qwen--qwen3.5-27b:tee#price_input,,0.18,USD per 1M tokens
 openrouter:qwen--qwen3.5-27b:tee#price_output,,1.5,USD per 1M tokens
 openrouter:qwen--qwen3.5-27b:tee#released_at,,2026-02-25,date
@@ -14529,9 +14608,9 @@ openrouter:qwen--qwen3.6-35b-a3b#context_length,,262144.0,tokens
 openrouter:qwen--qwen3.6-35b-a3b#input_modalities,,"image, text, video",list
 openrouter:qwen--qwen3.6-35b-a3b#max_output_tokens,,65536.0,tokens
 openrouter:qwen--qwen3.6-35b-a3b#output_modalities,,text,list
-openrouter:qwen--qwen3.6-35b-a3b#price_cache_read,,0.108,USD per 1M tokens
-openrouter:qwen--qwen3.6-35b-a3b#price_input,,0.12,USD per 1M tokens
-openrouter:qwen--qwen3.6-35b-a3b#price_output,,0.9,USD per 1M tokens
+openrouter:qwen--qwen3.6-35b-a3b#price_cache_read,,0.105,USD per 1M tokens
+openrouter:qwen--qwen3.6-35b-a3b#price_input,,0.116,USD per 1M tokens
+openrouter:qwen--qwen3.6-35b-a3b#price_output,,0.872,USD per 1M tokens
 openrouter:qwen--qwen3.6-35b-a3b#released_at,,2026-04-27,date
 openrouter:qwen--qwen3.6-35b-a3b#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_completion_tokens, max_tokens, min_p, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:qwen--qwen3.6-flash#context_length,,1000000.0,tokens
@@ -14670,7 +14749,7 @@ openrouter:qwen--qwen3.8-27b:tee#input_modalities,,"image, text, video",list
 openrouter:qwen--qwen3.8-27b:tee#max_output_tokens,,65536.0,tokens
 openrouter:qwen--qwen3.8-27b:tee#output_modalities,,text,list
 openrouter:qwen--qwen3.8-27b:tee#price_cache_read,,0.01632,USD per 1M tokens
-openrouter:qwen--qwen3.8-27b:tee#price_input,,0.034,USD per 1M tokens
+openrouter:qwen--qwen3.8-27b:tee#price_input,,0.06,USD per 1M tokens
 openrouter:qwen--qwen3.8-27b:tee#price_output,,1.25,USD per 1M tokens
 openrouter:qwen--qwen3.8-27b:tee#released_at,,2026-08-14,date
 openrouter:qwen--qwen3.8-27b:tee#supported_parameters,,"frequency_penalty, include_reasoning, logprobs, max_tokens, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, strict_tool_schemas, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
@@ -15141,7 +15220,7 @@ openrouter:thinkingmachines--inkling-2-mini:tee#context_length,,262144.0,tokens
 openrouter:thinkingmachines--inkling-2-mini:tee#input_modalities,,"image, text",list
 openrouter:thinkingmachines--inkling-2-mini:tee#max_output_tokens,,65536.0,tokens
 openrouter:thinkingmachines--inkling-2-mini:tee#output_modalities,,text,list
-openrouter:thinkingmachines--inkling-2-mini:tee#price_cache_read,,0.006989,USD per 1M tokens
+openrouter:thinkingmachines--inkling-2-mini:tee#price_cache_read,,0.011399,USD per 1M tokens
 openrouter:thinkingmachines--inkling-2-mini:tee#price_input,,0.0241,USD per 1M tokens
 openrouter:thinkingmachines--inkling-2-mini:tee#price_output,,0.0965,USD per 1M tokens
 openrouter:thinkingmachines--inkling-2-mini:tee#released_at,,2026-11-21,date
@@ -15151,8 +15230,8 @@ openrouter:thinkingmachines--inkling-2-small#input_modalities,,"image, text",lis
 openrouter:thinkingmachines--inkling-2-small#max_output_tokens,,943718.0,tokens
 openrouter:thinkingmachines--inkling-2-small#output_modalities,,text,list
 openrouter:thinkingmachines--inkling-2-small#price_cache_read,,0.03,USD per 1M tokens
-openrouter:thinkingmachines--inkling-2-small#price_input,,0.15,USD per 1M tokens
-openrouter:thinkingmachines--inkling-2-small#price_output,,0.5,USD per 1M tokens
+openrouter:thinkingmachines--inkling-2-small#price_input,,0.3,USD per 1M tokens
+openrouter:thinkingmachines--inkling-2-small#price_output,,1.0,USD per 1M tokens
 openrouter:thinkingmachines--inkling-2-small#released_at,,2026-11-09,date
 openrouter:thinkingmachines--inkling-2-small#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:thinkingmachines--inkling-2-small:free#context_length,,1048576.0,tokens
@@ -15595,7 +15674,7 @@ openrouter:z-ai--glm-5.1:tee#context_length,,202752.0,tokens
 openrouter:z-ai--glm-5.1:tee#input_modalities,,text,list
 openrouter:z-ai--glm-5.1:tee#max_output_tokens,,65535.0,tokens
 openrouter:z-ai--glm-5.1:tee#output_modalities,,text,list
-openrouter:z-ai--glm-5.1:tee#price_cache_read,,0.141,USD per 1M tokens
+openrouter:z-ai--glm-5.1:tee#price_cache_read,,0.17014,USD per 1M tokens
 openrouter:z-ai--glm-5.1:tee#price_input,,0.94,USD per 1M tokens
 openrouter:z-ai--glm-5.1:tee#price_output,,2.95,USD per 1M tokens
 openrouter:z-ai--glm-5.1:tee#released_at,,2026-04-07,date
@@ -15797,13 +15876,13 @@ openrouter:~deepseek--deepseek-pro-latest#context_length,,1048576.0,tokens
 openrouter:~deepseek--deepseek-pro-latest#input_modalities,,text,list
 openrouter:~deepseek--deepseek-pro-latest#max_output_tokens,,393216.0,tokens
 openrouter:~deepseek--deepseek-pro-latest#output_modalities,,text,list
-openrouter:~deepseek--deepseek-pro-latest#price_cache_read,,0.00441,USD per 1M tokens
+openrouter:~deepseek--deepseek-pro-latest#price_cache_read,,0.017472,USD per 1M tokens
 openrouter:~deepseek--deepseek-pro-latest#price_cache_read@00-00-to-14-00-utc, 00:00 to 14:00 UTC,0.1122,USD per 1M tokens
 openrouter:~deepseek--deepseek-pro-latest#price_cache_read@weekdays-01-00-to-04-00-utc--weekdays-06-00-to-10-00-utc,weekdays 01:00 to 04:00 UTC; weekdays 06:00 to 10:00 UTC,0.044,USD per 1M tokens
-openrouter:~deepseek--deepseek-pro-latest#price_input,,0.1386,USD per 1M tokens
+openrouter:~deepseek--deepseek-pro-latest#price_input,,0.54912,USD per 1M tokens
 openrouter:~deepseek--deepseek-pro-latest#price_input@00-00-to-14-00-utc, 00:00 to 14:00 UTC,1.122,USD per 1M tokens
 openrouter:~deepseek--deepseek-pro-latest#price_input@weekdays-01-00-to-04-00-utc--weekdays-06-00-to-10-00-utc,weekdays 01:00 to 04:00 UTC; weekdays 06:00 to 10:00 UTC,1.32,USD per 1M tokens
-openrouter:~deepseek--deepseek-pro-latest#price_output,,0.4158,USD per 1M tokens
+openrouter:~deepseek--deepseek-pro-latest#price_output,,1.64736,USD per 1M tokens
 openrouter:~deepseek--deepseek-pro-latest#price_output@00-00-to-14-00-utc, 00:00 to 14:00 UTC,3.366,USD per 1M tokens
 openrouter:~deepseek--deepseek-pro-latest#price_output@weekdays-01-00-to-04-00-utc--weekdays-06-00-to-10-00-utc,weekdays 01:00 to 04:00 UTC; weekdays 06:00 to 10:00 UTC,3.96,USD per 1M tokens
 openrouter:~deepseek--deepseek-pro-latest#released_at,,2026-09-14,date
@@ -15886,15 +15965,15 @@ openrouter:~moonshotai--kimi-latest#released_at,,2026-04-27,date
 openrouter:~moonshotai--kimi-latest#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:~moonshotai--kimi-pro-latest#context_length,,1048576.0,tokens
 openrouter:~moonshotai--kimi-pro-latest#input_modalities,,"image, text, video",list
-openrouter:~moonshotai--kimi-pro-latest#max_output_tokens,,693000.0,tokens
+openrouter:~moonshotai--kimi-pro-latest#max_output_tokens,,943718.0,tokens
 openrouter:~moonshotai--kimi-pro-latest#output_modalities,,text,list
-openrouter:~moonshotai--kimi-pro-latest#price_cache_read,,0.18,USD per 1M tokens
-openrouter:~moonshotai--kimi-pro-latest#price_input,,0.253,USD per 1M tokens
-openrouter:~moonshotai--kimi-pro-latest#price_output,,8.1,USD per 1M tokens
+openrouter:~moonshotai--kimi-pro-latest#price_cache_read,,0.2,USD per 1M tokens
+openrouter:~moonshotai--kimi-pro-latest#price_input,,0.2403,USD per 1M tokens
+openrouter:~moonshotai--kimi-pro-latest#price_output,,8.1523,USD per 1M tokens
 openrouter:~moonshotai--kimi-pro-latest#released_at,,2026-11-30,date
 openrouter:~moonshotai--kimi-pro-latest#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, parallel_tool_calls, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:~openai--gpt-astra-latest#context_length,,1050000.0,tokens
-openrouter:~openai--gpt-astra-latest#input_modalities,,"file, image, text",list
+openrouter:~openai--gpt-astra-latest#input_modalities,,"audio, file, image, text",list
 openrouter:~openai--gpt-astra-latest#max_output_tokens,,128000.0,tokens
 openrouter:~openai--gpt-astra-latest#output_modalities,,text,list
 openrouter:~openai--gpt-astra-latest#price_cache_read,,0.4,USD per 1M tokens
@@ -15906,7 +15985,7 @@ openrouter:~openai--gpt-astra-latest#price_input@prompts-over-272-000-tokens,pro
 openrouter:~openai--gpt-astra-latest#price_output,,40.0,USD per 1M tokens
 openrouter:~openai--gpt-astra-latest#price_output@prompts-over-272-000-tokens,prompts over 272 000 tokens,60.0,USD per 1M tokens
 openrouter:~openai--gpt-astra-latest#released_at,,2026-09-11,date
-openrouter:~openai--gpt-astra-latest#supported_parameters,,"include_reasoning, max_completion_tokens, max_tokens, reasoning, reasoning_effort, response_format, seed, structured_outputs, tool_choice, tools, verbosity",list
+openrouter:~openai--gpt-astra-latest#supported_parameters,,"include_reasoning, max_tokens, reasoning, reasoning_effort, response_format, seed, structured_outputs, tool_choice, tools, verbosity",list
 openrouter:~openai--gpt-latest#context_length,,1050000.0,tokens
 openrouter:~openai--gpt-latest#input_modalities,,"file, image, text",list
 openrouter:~openai--gpt-latest#max_output_tokens,,128000.0,tokens
