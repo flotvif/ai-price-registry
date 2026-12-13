@@ -6573,6 +6573,10 @@ deepinfra:nace-ai--drex-max-finance#price_input,,0.12,USD per 1M tokens
 deepinfra:nace-ai--drex-max-finance#price_output,,0.0,USD per 1M tokens
 deepinfra:nace-ai--drex-max-finance#rate_cache_read,,1.0,ratio of the input price
 deepinfra:nace-ai--drex-max-finance#rate_discount,,0.5,ratio of the standard price
+deepinfra:nace-ai--drex-max-v2#context_length,,262144.0,tokens
+deepinfra:nace-ai--drex-max-v2#price_input,,0.06,USD per 1M tokens
+deepinfra:nace-ai--drex-max-v2#price_output,,0.0,USD per 1M tokens
+deepinfra:nace-ai--drex-max-v2#rate_cache_read,,1.0,ratio of the input price
 deepinfra:nace-ai--drex-v1.5#context_length,,131072.0,tokens
 deepinfra:nace-ai--drex-v1.5#price_input,,0.04,USD per 1M tokens
 deepinfra:nace-ai--drex-v1.5#price_output,,0.0,USD per 1M tokens
@@ -9706,6 +9710,36 @@ openai:gpt-6-2-sol#price_output@batch-tier--long-context,batch tier; long contex
 openai:gpt-6-2-sol#price_output@fast-tier,fast tier,20.0,USD per 1M tokens
 openai:gpt-6-2-sol#price_output@fast-tier--long-context,fast tier; long context,30.0,USD per 1M tokens
 openai:gpt-6-2-sol#price_output@long-context,long context,15.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_cache_read,,0.4,USD per 1M tokens
+openai:gpt-6-3-astra#price_cache_read@batch-tier,batch tier,0.2,USD per 1M tokens
+openai:gpt-6-3-astra#price_cache_read@batch-tier--long-context,batch tier; long context,0.4,USD per 1M tokens
+openai:gpt-6-3-astra#price_cache_read@fast-tier,fast tier,0.8,USD per 1M tokens
+openai:gpt-6-3-astra#price_cache_read@fast-tier--long-context,fast tier; long context,1.6,USD per 1M tokens
+openai:gpt-6-3-astra#price_cache_read@long-context,long context,0.8,USD per 1M tokens
+openai:gpt-6-3-astra#price_cache_write@batch-tier--cache-written-with-a-12-hour-ttl,batch tier; cache written with a 12 hour TTL,10.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_cache_write@batch-tier--cache-written-with-a-30-minute-ttl,batch tier; cache written with a 30 minute TTL,5.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_cache_write@batch-tier--long-context--cache-written-with-a-12-hour-ttl,batch tier; long context; cache written with a 12 hour TTL,20.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_cache_write@batch-tier--long-context--cache-written-with-a-30-minute-ttl,batch tier; long context; cache written with a 30 minute TTL,10.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_cache_write@cache-written-with-a-12-hour-ttl,cache written with a 12 hour TTL,20.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_cache_write@cache-written-with-a-30-minute-ttl,cache written with a 30 minute TTL,10.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_cache_write@fast-tier--cache-written-with-a-12-hour-ttl,fast tier; cache written with a 12 hour TTL,40.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_cache_write@fast-tier--cache-written-with-a-30-minute-ttl,fast tier; cache written with a 30 minute TTL,20.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_cache_write@fast-tier--long-context--cache-written-with-a-12-hour-ttl,fast tier; long context; cache written with a 12 hour TTL,80.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_cache_write@fast-tier--long-context--cache-written-with-a-30-minute-ttl,fast tier; long context; cache written with a 30 minute TTL,40.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_cache_write@long-context--cache-written-with-a-12-hour-ttl,long context; cache written with a 12 hour TTL,40.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_cache_write@long-context--cache-written-with-a-30-minute-ttl,long context; cache written with a 30 minute TTL,20.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_input,,8.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_input@batch-tier,batch tier,4.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_input@batch-tier--long-context,batch tier; long context,8.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_input@fast-tier,fast tier,16.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_input@fast-tier--long-context,fast tier; long context,32.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_input@long-context,long context,16.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_output,,40.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_output@batch-tier,batch tier,20.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_output@batch-tier--long-context,batch tier; long context,30.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_output@fast-tier,fast tier,80.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_output@fast-tier--long-context,fast tier; long context,120.0,USD per 1M tokens
+openai:gpt-6-3-astra#price_output@long-context,long context,60.0,USD per 1M tokens
 openai:gpt-6-astra#price_cache_read,,1.0,USD per 1M tokens
 openai:gpt-6-astra#price_cache_read@batch-tier,batch tier,0.5,USD per 1M tokens
 openai:gpt-6-astra#price_cache_read@batch-tier--long-context,batch tier; long context,1.0,USD per 1M tokens
@@ -9940,9 +9974,9 @@ openrouter:amazon--ergo-1.0:tee#context_length,,1048576.0,tokens
 openrouter:amazon--ergo-1.0:tee#input_modalities,,text,list
 openrouter:amazon--ergo-1.0:tee#max_output_tokens,,131072.0,tokens
 openrouter:amazon--ergo-1.0:tee#output_modalities,,text,list
-openrouter:amazon--ergo-1.0:tee#price_cache_read,,0.025627,USD per 1M tokens
-openrouter:amazon--ergo-1.0:tee#price_input,,0.765,USD per 1M tokens
-openrouter:amazon--ergo-1.0:tee#price_output,,2.385,USD per 1M tokens
+openrouter:amazon--ergo-1.0:tee#price_cache_read,,0.021356,USD per 1M tokens
+openrouter:amazon--ergo-1.0:tee#price_input,,0.6375,USD per 1M tokens
+openrouter:amazon--ergo-1.0:tee#price_output,,1.9875,USD per 1M tokens
 openrouter:amazon--ergo-1.0:tee#released_at,,2026-12-01,date
 openrouter:amazon--ergo-1.0:tee#supported_parameters,,"frequency_penalty, include_reasoning, logprobs, max_tokens, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:amazon--nova-2-lite-v1#context_length,,1000000.0,tokens
@@ -10749,9 +10783,9 @@ openrouter:deepseek--deepseek-v4-pro#context_length,,1048576.0,tokens
 openrouter:deepseek--deepseek-v4-pro#input_modalities,,text,list
 openrouter:deepseek--deepseek-v4-pro#max_output_tokens,,393216.0,tokens
 openrouter:deepseek--deepseek-v4-pro#output_modalities,,text,list
-openrouter:deepseek--deepseek-v4-pro#price_cache_read,,0.23,USD per 1M tokens
-openrouter:deepseek--deepseek-v4-pro#price_input,,0.47165,USD per 1M tokens
-openrouter:deepseek--deepseek-v4-pro#price_output,,1.5157,USD per 1M tokens
+openrouter:deepseek--deepseek-v4-pro#price_cache_read,,0.2,USD per 1M tokens
+openrouter:deepseek--deepseek-v4-pro#price_input,,0.89,USD per 1M tokens
+openrouter:deepseek--deepseek-v4-pro#price_output,,1.5069,USD per 1M tokens
 openrouter:deepseek--deepseek-v4-pro#released_at,,2026-04-24,date
 openrouter:deepseek--deepseek-v4-pro#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_completion_tokens, max_tokens, min_p, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:deepseek--deepseek-v4-pro-0813#context_length,,1048576.0,tokens
@@ -10798,15 +10832,15 @@ openrouter:deepseek--deepseek-v4.1-flash#released_at,,2026-09-10,date
 openrouter:deepseek--deepseek-v4.1-flash#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, parallel_tool_calls, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:deepseek--deepseek-v4.1-flash-1017#context_length,,1048576.0,tokens
 openrouter:deepseek--deepseek-v4.1-flash-1017#input_modalities,,"image, text",list
-openrouter:deepseek--deepseek-v4.1-flash-1017#max_output_tokens,,943718.0,tokens
+openrouter:deepseek--deepseek-v4.1-flash-1017#max_output_tokens,,393216.0,tokens
 openrouter:deepseek--deepseek-v4.1-flash-1017#output_modalities,,text,list
-openrouter:deepseek--deepseek-v4.1-flash-1017#price_cache_read,,0.0025,USD per 1M tokens
+openrouter:deepseek--deepseek-v4.1-flash-1017#price_cache_read,,0.003,USD per 1M tokens
 openrouter:deepseek--deepseek-v4.1-flash-1017#price_cache_read@weekdays-00-00-to-01-00-utc--weekdays-04-00-to-06-00-utc--we,"weekdays 00:00 to 01:00 UTC; weekdays 04:00 to 06:00 UTC; weekdays 10:00 to 00:00 UTC; weekends (all day, UTC)",0.003,USD per 1M tokens
 openrouter:deepseek--deepseek-v4.1-flash-1017#price_cache_read@weekdays-01-00-to-04-00-utc--weekdays-06-00-to-10-00-utc,weekdays 01:00 to 04:00 UTC; weekdays 06:00 to 10:00 UTC,0.006,USD per 1M tokens
-openrouter:deepseek--deepseek-v4.1-flash-1017#price_input,,0.045,USD per 1M tokens
+openrouter:deepseek--deepseek-v4.1-flash-1017#price_input,,0.15,USD per 1M tokens
 openrouter:deepseek--deepseek-v4.1-flash-1017#price_input@weekdays-00-00-to-01-00-utc--weekdays-04-00-to-06-00-utc--we,"weekdays 00:00 to 01:00 UTC; weekdays 04:00 to 06:00 UTC; weekdays 10:00 to 00:00 UTC; weekends (all day, UTC)",0.15,USD per 1M tokens
 openrouter:deepseek--deepseek-v4.1-flash-1017#price_input@weekdays-01-00-to-04-00-utc--weekdays-06-00-to-10-00-utc,weekdays 01:00 to 04:00 UTC; weekdays 06:00 to 10:00 UTC,0.3,USD per 1M tokens
-openrouter:deepseek--deepseek-v4.1-flash-1017#price_output,,0.25,USD per 1M tokens
+openrouter:deepseek--deepseek-v4.1-flash-1017#price_output,,0.6,USD per 1M tokens
 openrouter:deepseek--deepseek-v4.1-flash-1017#price_output@weekdays-00-00-to-01-00-utc--weekdays-04-00-to-06-00-utc--we,"weekdays 00:00 to 01:00 UTC; weekdays 04:00 to 06:00 UTC; weekdays 10:00 to 00:00 UTC; weekends (all day, UTC)",0.6,USD per 1M tokens
 openrouter:deepseek--deepseek-v4.1-flash-1017#price_output@weekdays-01-00-to-04-00-utc--weekdays-06-00-to-10-00-utc,weekdays 01:00 to 04:00 UTC; weekdays 06:00 to 10:00 UTC,1.2,USD per 1M tokens
 openrouter:deepseek--deepseek-v4.1-flash-1017#released_at,,2026-10-17,date
@@ -12034,13 +12068,13 @@ openrouter:minimax--minimax-m3.1-flash#context_length,,1048576.0,tokens
 openrouter:minimax--minimax-m3.1-flash#input_modalities,,"image, text, video",list
 openrouter:minimax--minimax-m3.1-flash#max_output_tokens,,524288.0,tokens
 openrouter:minimax--minimax-m3.1-flash#output_modalities,,text,list
-openrouter:minimax--minimax-m3.1-flash#price_cache_read,,0.0075,USD per 1M tokens
+openrouter:minimax--minimax-m3.1-flash#price_cache_read,,0.015,USD per 1M tokens
 openrouter:minimax--minimax-m3.1-flash#price_cache_read@01-00-to-15-00-utc, 01:00 to 15:00 UTC,0.015,USD per 1M tokens
 openrouter:minimax--minimax-m3.1-flash#price_cache_read@15-00-to-01-00-utc, 15:00 to 01:00 UTC,0.0075,USD per 1M tokens
-openrouter:minimax--minimax-m3.1-flash#price_input,,0.075,USD per 1M tokens
+openrouter:minimax--minimax-m3.1-flash#price_input,,0.15,USD per 1M tokens
 openrouter:minimax--minimax-m3.1-flash#price_input@01-00-to-15-00-utc, 01:00 to 15:00 UTC,0.15,USD per 1M tokens
 openrouter:minimax--minimax-m3.1-flash#price_input@15-00-to-01-00-utc, 15:00 to 01:00 UTC,0.075,USD per 1M tokens
-openrouter:minimax--minimax-m3.1-flash#price_output,,0.3,USD per 1M tokens
+openrouter:minimax--minimax-m3.1-flash#price_output,,0.6,USD per 1M tokens
 openrouter:minimax--minimax-m3.1-flash#price_output@01-00-to-15-00-utc, 01:00 to 15:00 UTC,0.6,USD per 1M tokens
 openrouter:minimax--minimax-m3.1-flash#price_output@15-00-to-01-00-utc, 15:00 to 01:00 UTC,0.3,USD per 1M tokens
 openrouter:minimax--minimax-m3.1-flash#released_at,,2026-10-19,date
@@ -12405,9 +12439,9 @@ openrouter:moonshotai--kimi-k3#context_length,,1048576.0,tokens
 openrouter:moonshotai--kimi-k3#input_modalities,,"image, text, video",list
 openrouter:moonshotai--kimi-k3#max_output_tokens,,943718.0,tokens
 openrouter:moonshotai--kimi-k3#output_modalities,,text,list
-openrouter:moonshotai--kimi-k3#price_cache_read,,0.182,USD per 1M tokens
-openrouter:moonshotai--kimi-k3#price_input,,0.192,USD per 1M tokens
-openrouter:moonshotai--kimi-k3#price_output,,15.9,USD per 1M tokens
+openrouter:moonshotai--kimi-k3#price_cache_read,,0.15,USD per 1M tokens
+openrouter:moonshotai--kimi-k3#price_input,,1.5,USD per 1M tokens
+openrouter:moonshotai--kimi-k3#price_output,,7.5,USD per 1M tokens
 openrouter:moonshotai--kimi-k3#released_at,,2026-07-16,date
 openrouter:moonshotai--kimi-k3#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:moonshotai--kimi-k3.1-pro#context_length,,1048576.0,tokens
@@ -13284,14 +13318,14 @@ openrouter:openai--gpt-5.6-sol#context_length,,1050000.0,tokens
 openrouter:openai--gpt-5.6-sol#input_modalities,,"file, image, text",list
 openrouter:openai--gpt-5.6-sol#max_output_tokens,,128000.0,tokens
 openrouter:openai--gpt-5.6-sol#output_modalities,,text,list
-openrouter:openai--gpt-5.6-sol#price_cache_read,,0.5,USD per 1M tokens
-openrouter:openai--gpt-5.6-sol#price_cache_read@prompts-over-272-000-tokens,prompts over 272 000 tokens,1.0,USD per 1M tokens
-openrouter:openai--gpt-5.6-sol#price_cache_write,,6.25,USD per 1M tokens
-openrouter:openai--gpt-5.6-sol#price_cache_write@prompts-over-272-000-tokens,prompts over 272 000 tokens,12.5,USD per 1M tokens
-openrouter:openai--gpt-5.6-sol#price_input,,5.0,USD per 1M tokens
-openrouter:openai--gpt-5.6-sol#price_input@prompts-over-272-000-tokens,prompts over 272 000 tokens,10.0,USD per 1M tokens
-openrouter:openai--gpt-5.6-sol#price_output,,30.0,USD per 1M tokens
-openrouter:openai--gpt-5.6-sol#price_output@prompts-over-272-000-tokens,prompts over 272 000 tokens,45.0,USD per 1M tokens
+openrouter:openai--gpt-5.6-sol#price_cache_read,,0.55,USD per 1M tokens
+openrouter:openai--gpt-5.6-sol#price_cache_read@prompts-over-272-000-tokens,prompts over 272 000 tokens,1.1,USD per 1M tokens
+openrouter:openai--gpt-5.6-sol#price_cache_write,,6.875,USD per 1M tokens
+openrouter:openai--gpt-5.6-sol#price_cache_write@prompts-over-272-000-tokens,prompts over 272 000 tokens,13.75,USD per 1M tokens
+openrouter:openai--gpt-5.6-sol#price_input,,5.5,USD per 1M tokens
+openrouter:openai--gpt-5.6-sol#price_input@prompts-over-272-000-tokens,prompts over 272 000 tokens,11.0,USD per 1M tokens
+openrouter:openai--gpt-5.6-sol#price_output,,33.0,USD per 1M tokens
+openrouter:openai--gpt-5.6-sol#price_output@prompts-over-272-000-tokens,prompts over 272 000 tokens,49.5,USD per 1M tokens
 openrouter:openai--gpt-5.6-sol#released_at,,2026-07-09,date
 openrouter:openai--gpt-5.6-sol#supported_parameters,,"include_reasoning, max_completion_tokens, max_tokens, reasoning, reasoning_effort, response_format, seed, structured_outputs, tool_choice, tools, verbosity",list
 openrouter:openai--gpt-5.6-sol-pro#context_length,,1050000.0,tokens
@@ -14439,11 +14473,11 @@ openrouter:qwen--qwen3-next-80b-a3b-thinking#released_at,,2025-09-11,date
 openrouter:qwen--qwen3-next-80b-a3b-thinking#supported_parameters,,"frequency_penalty, include_reasoning, logprobs, max_tokens, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:qwen--qwen3-vl-235b-a22b-instruct#context_length,,262144.0,tokens
 openrouter:qwen--qwen3-vl-235b-a22b-instruct#input_modalities,,"image, text",list
-openrouter:qwen--qwen3-vl-235b-a22b-instruct#max_output_tokens,,32768.0,tokens
+openrouter:qwen--qwen3-vl-235b-a22b-instruct#max_output_tokens,,16384.0,tokens
 openrouter:qwen--qwen3-vl-235b-a22b-instruct#output_modalities,,text,list
-openrouter:qwen--qwen3-vl-235b-a22b-instruct#price_cache_read,,0.1,USD per 1M tokens
-openrouter:qwen--qwen3-vl-235b-a22b-instruct#price_input,,0.21,USD per 1M tokens
-openrouter:qwen--qwen3-vl-235b-a22b-instruct#price_output,,1.9,USD per 1M tokens
+openrouter:qwen--qwen3-vl-235b-a22b-instruct#price_cache_read,,0.11,USD per 1M tokens
+openrouter:qwen--qwen3-vl-235b-a22b-instruct#price_input,,0.2,USD per 1M tokens
+openrouter:qwen--qwen3-vl-235b-a22b-instruct#price_output,,0.88,USD per 1M tokens
 openrouter:qwen--qwen3-vl-235b-a22b-instruct#released_at,,2025-09-23,date
 openrouter:qwen--qwen3-vl-235b-a22b-instruct#supported_parameters,,"frequency_penalty, logit_bias, logprobs, max_tokens, min_p, presence_penalty, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:qwen--qwen3-vl-235b-a22b-thinking#context_length,,131072.0,tokens
@@ -14543,9 +14577,9 @@ openrouter:qwen--qwen3.5-9b#context_length,,262144.0,tokens
 openrouter:qwen--qwen3.5-9b#input_modalities,,"image, text, video",list
 openrouter:qwen--qwen3.5-9b#max_output_tokens,,40960.0,tokens
 openrouter:qwen--qwen3.5-9b#output_modalities,,text,list
-openrouter:qwen--qwen3.5-9b#price_cache_read,,0.0765,USD per 1M tokens
-openrouter:qwen--qwen3.5-9b#price_input,,0.085,USD per 1M tokens
-openrouter:qwen--qwen3.5-9b#price_output,,0.125,USD per 1M tokens
+openrouter:qwen--qwen3.5-9b#price_cache_read,,0.075,USD per 1M tokens
+openrouter:qwen--qwen3.5-9b#price_input,,0.083,USD per 1M tokens
+openrouter:qwen--qwen3.5-9b#price_output,,0.122,USD per 1M tokens
 openrouter:qwen--qwen3.5-9b#released_at,,2026-03-10,date
 openrouter:qwen--qwen3.5-9b#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_completion_tokens, max_tokens, min_p, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:qwen--qwen3.5-9b:batch#context_length,,262144.0,tokens
@@ -14608,9 +14642,9 @@ openrouter:qwen--qwen3.6-35b-a3b#context_length,,262144.0,tokens
 openrouter:qwen--qwen3.6-35b-a3b#input_modalities,,"image, text, video",list
 openrouter:qwen--qwen3.6-35b-a3b#max_output_tokens,,65536.0,tokens
 openrouter:qwen--qwen3.6-35b-a3b#output_modalities,,text,list
-openrouter:qwen--qwen3.6-35b-a3b#price_cache_read,,0.105,USD per 1M tokens
-openrouter:qwen--qwen3.6-35b-a3b#price_input,,0.116,USD per 1M tokens
-openrouter:qwen--qwen3.6-35b-a3b#price_output,,0.872,USD per 1M tokens
+openrouter:qwen--qwen3.6-35b-a3b#price_cache_read,,0.108,USD per 1M tokens
+openrouter:qwen--qwen3.6-35b-a3b#price_input,,0.12,USD per 1M tokens
+openrouter:qwen--qwen3.6-35b-a3b#price_output,,0.9,USD per 1M tokens
 openrouter:qwen--qwen3.6-35b-a3b#released_at,,2026-04-27,date
 openrouter:qwen--qwen3.6-35b-a3b#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_completion_tokens, max_tokens, min_p, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:qwen--qwen3.6-flash#context_length,,1000000.0,tokens
@@ -14757,10 +14791,10 @@ openrouter:qwen--qwen3.8-flash#context_length,,1000000.0,tokens
 openrouter:qwen--qwen3.8-flash#input_modalities,,"image, text, video",list
 openrouter:qwen--qwen3.8-flash#max_output_tokens,,131072.0,tokens
 openrouter:qwen--qwen3.8-flash#output_modalities,,text,list
-openrouter:qwen--qwen3.8-flash#price_cache_read,,0.014,USD per 1M tokens
-openrouter:qwen--qwen3.8-flash#price_cache_write,,0.177,USD per 1M tokens
-openrouter:qwen--qwen3.8-flash#price_input,,0.113,USD per 1M tokens
-openrouter:qwen--qwen3.8-flash#price_output,,0.382,USD per 1M tokens
+openrouter:qwen--qwen3.8-flash#price_cache_read,,0.016,USD per 1M tokens
+openrouter:qwen--qwen3.8-flash#price_cache_write,,0.2,USD per 1M tokens
+openrouter:qwen--qwen3.8-flash#price_input,,0.15,USD per 1M tokens
+openrouter:qwen--qwen3.8-flash#price_output,,0.47,USD per 1M tokens
 openrouter:qwen--qwen3.8-flash#released_at,,2026-08-26,date
 openrouter:qwen--qwen3.8-flash#supported_parameters,,"frequency_penalty, include_reasoning, logprobs, max_tokens, min_p, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:qwen--qwen3.8-max#context_length,,1000000.0,tokens
@@ -14822,9 +14856,9 @@ openrouter:qwen--qwen4-35b-a3b:tee#context_length,,1048576.0,tokens
 openrouter:qwen--qwen4-35b-a3b:tee#input_modalities,,"image, text, video",list
 openrouter:qwen--qwen4-35b-a3b:tee#max_output_tokens,,65536.0,tokens
 openrouter:qwen--qwen4-35b-a3b:tee#output_modalities,,text,list
-openrouter:qwen--qwen4-35b-a3b:tee#price_cache_read,,0.002925,USD per 1M tokens
-openrouter:qwen--qwen4-35b-a3b:tee#price_input,,0.039,USD per 1M tokens
-openrouter:qwen--qwen4-35b-a3b:tee#price_output,,0.29,USD per 1M tokens
+openrouter:qwen--qwen4-35b-a3b:tee#price_cache_read,,0.00145,USD per 1M tokens
+openrouter:qwen--qwen4-35b-a3b:tee#price_input,,0.029,USD per 1M tokens
+openrouter:qwen--qwen4-35b-a3b:tee#price_output,,0.175,USD per 1M tokens
 openrouter:qwen--qwen4-35b-a3b:tee#released_at,,2026-12-04,date
 openrouter:qwen--qwen4-35b-a3b:tee#supported_parameters,,"frequency_penalty, include_reasoning, logprobs, max_tokens, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:qwen--qwen4-max#context_length,,1000000.0,tokens
@@ -15200,11 +15234,11 @@ openrouter:thedrummer--unslopnemo-12b#released_at,,2024-11-08,date
 openrouter:thedrummer--unslopnemo-12b#supported_parameters,,"frequency_penalty, logit_bias, logprobs, max_tokens, presence_penalty, repetition_penalty, seed, stop, structured_outputs, temperature, top_k, top_logprobs, top_p",list
 openrouter:thinkingmachines--inkling#context_length,,1048576.0,tokens
 openrouter:thinkingmachines--inkling#input_modalities,,"audio, image, text",list
-openrouter:thinkingmachines--inkling#max_output_tokens,,471859.0,tokens
+openrouter:thinkingmachines--inkling#max_output_tokens,,262144.0,tokens
 openrouter:thinkingmachines--inkling#output_modalities,,text,list
-openrouter:thinkingmachines--inkling#price_cache_read,,0.2125,USD per 1M tokens
-openrouter:thinkingmachines--inkling#price_input,,1.25,USD per 1M tokens
-openrouter:thinkingmachines--inkling#price_output,,5.0625,USD per 1M tokens
+openrouter:thinkingmachines--inkling#price_cache_read,,0.27,USD per 1M tokens
+openrouter:thinkingmachines--inkling#price_input,,1.2,USD per 1M tokens
+openrouter:thinkingmachines--inkling#price_output,,5.0,USD per 1M tokens
 openrouter:thinkingmachines--inkling#released_at,,2026-07-17,date
 openrouter:thinkingmachines--inkling#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, presence_penalty, reasoning, reasoning_effort, repetition_penalty, stop, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:thinkingmachines--inkling-2-mini#context_length,,1048576.0,tokens
@@ -15629,9 +15663,9 @@ openrouter:z-ai--glm-4.7#context_length,,202752.0,tokens
 openrouter:z-ai--glm-4.7#input_modalities,,text,list
 openrouter:z-ai--glm-4.7#max_output_tokens,,131072.0,tokens
 openrouter:z-ai--glm-4.7#output_modalities,,text,list
-openrouter:z-ai--glm-4.7#price_cache_read,,0.08,USD per 1M tokens
-openrouter:z-ai--glm-4.7#price_input,,0.4,USD per 1M tokens
-openrouter:z-ai--glm-4.7#price_output,,1.75,USD per 1M tokens
+openrouter:z-ai--glm-4.7#price_cache_read,,0.11,USD per 1M tokens
+openrouter:z-ai--glm-4.7#price_input,,0.6,USD per 1M tokens
+openrouter:z-ai--glm-4.7#price_output,,2.2,USD per 1M tokens
 openrouter:z-ai--glm-4.7#released_at,,2025-12-22,date
 openrouter:z-ai--glm-4.7#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, max_tokens, min_p, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_p",list
 openrouter:z-ai--glm-4.7-flash#context_length,,131072.0,tokens
@@ -15683,9 +15717,9 @@ openrouter:z-ai--glm-5.2#context_length,,1048576.0,tokens
 openrouter:z-ai--glm-5.2#input_modalities,,text,list
 openrouter:z-ai--glm-5.2#max_output_tokens,,943718.0,tokens
 openrouter:z-ai--glm-5.2#output_modalities,,text,list
-openrouter:z-ai--glm-5.2#price_cache_read,,0.006,USD per 1M tokens
-openrouter:z-ai--glm-5.2#price_input,,0.007,USD per 1M tokens
-openrouter:z-ai--glm-5.2#price_output,,5.8,USD per 1M tokens
+openrouter:z-ai--glm-5.2#price_cache_read,,0.14,USD per 1M tokens
+openrouter:z-ai--glm-5.2#price_input,,0.62,USD per 1M tokens
+openrouter:z-ai--glm-5.2#price_output,,2.42,USD per 1M tokens
 openrouter:z-ai--glm-5.2#released_at,,2026-06-16,date
 openrouter:z-ai--glm-5.2#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:z-ai--glm-5.2:batch#context_length,,1048576.0,tokens
@@ -15728,8 +15762,8 @@ openrouter:z-ai--glm-5.3-flash#input_modalities,,"image, text, video",list
 openrouter:z-ai--glm-5.3-flash#max_output_tokens,,131072.0,tokens
 openrouter:z-ai--glm-5.3-flash#output_modalities,,text,list
 openrouter:z-ai--glm-5.3-flash#price_cache_read,,0.02,USD per 1M tokens
-openrouter:z-ai--glm-5.3-flash#price_input,,0.105,USD per 1M tokens
-openrouter:z-ai--glm-5.3-flash#price_output,,0.34,USD per 1M tokens
+openrouter:z-ai--glm-5.3-flash#price_input,,0.074,USD per 1M tokens
+openrouter:z-ai--glm-5.3-flash#price_output,,0.24,USD per 1M tokens
 openrouter:z-ai--glm-5.3-flash#released_at,,2026-08-26,date
 openrouter:z-ai--glm-5.3-flash#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, parallel_tool_calls, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:z-ai--glm-5.3-flash:batch#context_length,,1048576.0,tokens
@@ -16271,6 +16305,7 @@ replicate:google--gemini-3.1-pro#price_output@input-token-up-to-200000,input tok
 replicate:google--gemini-3.8-flash-tts#price_input,,0.5,per million input tokens
 replicate:google--gemini-3.8-flash-tts#price_output,,9.0,per million output tokens
 replicate:google--imagen-4-ultra#price_per_output_image,,0.06,per output image
+replicate:google--lyria-3.5#price_per_output_audio_file,,0.08,per output audio file
 replicate:google--nano-banana-2#price_per_output_image@target-resolution-1k,target resolution 1K,0.067,per output image
 replicate:google--nano-banana-2#price_per_output_image@target-resolution-2k,target resolution 2K,0.101,per output image
 replicate:google--nano-banana-2#price_per_output_image@target-resolution-4k,target resolution 4K,0.151,per output image
@@ -16329,6 +16364,21 @@ replicate:gpu-t4#price_per_hour,,0.81,/hr
 replicate:gpu-t4#price_per_second,,0.000225,/sec
 replicate:humbleworth--price-predict-v1#hardware,,CPU,text
 replicate:humbleworth--price-predict-v1#price_per_second,,0.0001,per second
+replicate:ideogram-ai--ideogram-4-6#billing_note,,Billed per generated image by quality and resolution (2K or 4K). Source-image requests have separate rates.,text
+replicate:ideogram-ai--ideogram-4-6#price_per_output_image@model-variant-high-2k,model variant high-2k,0.1,per output image
+replicate:ideogram-ai--ideogram-4-6#price_per_output_image@model-variant-high-2k-with-source-images,model variant high-2k-with-source-images,0.22,per output image
+replicate:ideogram-ai--ideogram-4-6#price_per_output_image@model-variant-high-4k,model variant high-4k,0.2,per output image
+replicate:ideogram-ai--ideogram-4-6#price_per_output_image@model-variant-high-4k-with-source-images,model variant high-4k-with-source-images,0.6,per output image
+replicate:ideogram-ai--ideogram-4-6#price_per_output_image@model-variant-low-2k,model variant low-2k,0.03,per output image
+replicate:ideogram-ai--ideogram-4-6#price_per_output_image@model-variant-low-2k-with-source-images,model variant low-2k-with-source-images,0.03,per output image
+replicate:ideogram-ai--ideogram-4-6#price_per_output_image@model-variant-low-4k,model variant low-4k,0.06,per output image
+replicate:ideogram-ai--ideogram-4-6#price_per_output_image@model-variant-low-4k-with-source-images,model variant low-4k-with-source-images,0.06,per output image
+replicate:ideogram-ai--ideogram-4-6#price_per_output_image@model-variant-medium-2k,model variant medium-2k,0.06,per output image
+replicate:ideogram-ai--ideogram-4-6#price_per_output_image@model-variant-medium-2k-with-source-images,model variant medium-2k-with-source-images,0.06,per output image
+replicate:ideogram-ai--ideogram-4-6#price_per_output_image@model-variant-medium-4k,model variant medium-4k,0.12,per output image
+replicate:ideogram-ai--ideogram-4-6#price_per_output_image@model-variant-medium-4k-with-source-images,model variant medium-4k-with-source-images,0.2,per output image
+replicate:ideogram-ai--ideogram-4-6#price_per_thousand_output_images@model-variant-very-low-2k,model variant very_low-2k,8.0,per thousand output images
+replicate:ideogram-ai--ideogram-4-6#price_per_thousand_output_images@model-variant-very-low-2k-with-source-images,model variant very_low-2k-with-source-images,8.0,per thousand output images
 replicate:ideogram-ai--ideogram-character#price_per_output_image@model-variant-default,model variant DEFAULT,0.15,per output image
 replicate:ideogram-ai--ideogram-character#price_per_output_image@model-variant-quality,model variant QUALITY,0.2,per output image
 replicate:ideogram-ai--ideogram-character#price_per_output_image@model-variant-turbo,model variant TURBO,0.1,per output image
@@ -16350,6 +16400,8 @@ replicate:kwaivgi--kling-v3-omni-video#price_per_second_of_output_video@with-aud
 replicate:kwaivgi--kling-v3-omni-video#price_per_second_of_output_video@with-audio-yes--model-variant-4k,"with audio yes, model variant 4k",0.42,per second of output video
 replicate:kwaivgi--kling-v3-omni-video#price_per_second_of_output_video@with-audio-yes--model-variant-pro,"with audio yes, model variant pro",0.28,per second of output video
 replicate:kwaivgi--kling-v3-omni-video#price_per_second_of_output_video@with-audio-yes--model-variant-standard,"with audio yes, model variant standard",0.224,per second of output video
+replicate:kwaivgi--kling-v4-flash#price_per_second_of_output_video@model-variant-no-video-input--target-resolution-720p,"model variant no-video-input, target resolution 720p",0.094,per second of output video
+replicate:kwaivgi--kling-v4-flash#price_per_second_of_output_video@model-variant-video-input--target-resolution-720p,"model variant video-input, target resolution 720p",0.063,per second of output video
 replicate:littletry--compress-image#hardware,,CPU,text
 replicate:littletry--compress-image#price_per_second,,0.0001,per second
 replicate:lucataco--moondream2#hardware,,L40S,text
@@ -16484,7 +16536,8 @@ snowflake:arctic-tilt-entity#price_tokens@ai-extract--table-6-a,"ai_extract, tab
 snowflake:arctic-tilt-table#price_tokens@ai-extract--table-6-a,"ai_extract, table 6(a)",28.4,AI Credits per one million Tokens
 snowflake:claude-4-sonnet#price_cache_read@ai-complete--table-6-a,"ai_complete, table 6(a)",0.18,AI Credits per one million Tokens
 snowflake:claude-4-sonnet#price_cache_read@table-6-b,table 6(b),0.15,AI Credits per one million Tokens
-snowflake:claude-4-sonnet#price_cache_write@table-6-b,table 6(b),1.875,AI Credits per one million Tokens
+snowflake:claude-4-sonnet#price_cache_write@5-minute-cache-write--table-6-b,"5-minute cache write, table 6(b)",1.875,AI Credits per one million Tokens
+snowflake:claude-4-sonnet#price_cache_write@60-minute-cache-write--table-6-b,"60-minute cache write, table 6(b)",3.0,AI Credits per one million Tokens
 snowflake:claude-4-sonnet#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",1.8,AI Credits per one million Tokens
 snowflake:claude-4-sonnet#price_input@table-6-b,table 6(b),1.5,AI Credits per one million Tokens
 snowflake:claude-4-sonnet#price_output@ai-complete--table-6-a,"ai_complete, table 6(a)",9.0,AI Credits per one million Tokens
@@ -16493,9 +16546,10 @@ snowflake:claude-fable-5#price_cache_read@ai-complete--table-6-a,"ai_complete, t
 snowflake:claude-fable-5#price_cache_read@table-6-b,table 6(b),0.5,AI Credits per one million Tokens
 snowflake:claude-fable-5#price_cache_read@table-6-d,table 6(d),0.65,AI Credits per one million Tokens
 snowflake:claude-fable-5#price_cache_read@table-6-e,table 6(e),0.55,AI Credits per one million Tokens
-snowflake:claude-fable-5#price_cache_write@table-6-b,table 6(b),6.25,AI Credits per one million Tokens
-snowflake:claude-fable-5#price_cache_write@table-6-d,table 6(d),8.13,AI Credits per one million Tokens
-snowflake:claude-fable-5#price_cache_write@table-6-e,table 6(e),6.88,AI Credits per one million Tokens
+snowflake:claude-fable-5#price_cache_write@5-minute-cache-write--table-6-b,"5-minute cache write, table 6(b)",6.25,AI Credits per one million Tokens
+snowflake:claude-fable-5#price_cache_write@5-minute-cache-write--table-6-d,"5-minute cache write, table 6(d)",8.13,AI Credits per one million Tokens
+snowflake:claude-fable-5#price_cache_write@5-minute-cache-write--table-6-e,"5-minute cache write, table 6(e)",6.88,AI Credits per one million Tokens
+snowflake:claude-fable-5#price_cache_write@60-minute-cache-write--table-6-b,"60-minute cache write, table 6(b)",10.0,AI Credits per one million Tokens
 snowflake:claude-fable-5#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",6.0,AI Credits per one million Tokens
 snowflake:claude-fable-5#price_input@table-6-b,table 6(b),5.0,AI Credits per one million Tokens
 snowflake:claude-fable-5#price_input@table-6-d,table 6(d),6.5,AI Credits per one million Tokens
@@ -16508,9 +16562,10 @@ snowflake:claude-fable-5-1#price_cache_read@ai-complete--table-6-a,"ai_complete,
 snowflake:claude-fable-5-1#price_cache_read@table-6-b,table 6(b),0.125,AI Credits per one million Tokens
 snowflake:claude-fable-5-1#price_cache_read@table-6-d,table 6(d),0.163,AI Credits per one million Tokens
 snowflake:claude-fable-5-1#price_cache_read@table-6-e,table 6(e),0.138,AI Credits per one million Tokens
-snowflake:claude-fable-5-1#price_cache_write@table-6-b,table 6(b),6.25,AI Credits per one million Tokens
-snowflake:claude-fable-5-1#price_cache_write@table-6-d,table 6(d),8.125,AI Credits per one million Tokens
-snowflake:claude-fable-5-1#price_cache_write@table-6-e,table 6(e),6.875,AI Credits per one million Tokens
+snowflake:claude-fable-5-1#price_cache_write@5-minute-cache-write--table-6-b,"5-minute cache write, table 6(b)",6.25,AI Credits per one million Tokens
+snowflake:claude-fable-5-1#price_cache_write@5-minute-cache-write--table-6-d,"5-minute cache write, table 6(d)",8.125,AI Credits per one million Tokens
+snowflake:claude-fable-5-1#price_cache_write@5-minute-cache-write--table-6-e,"5-minute cache write, table 6(e)",6.875,AI Credits per one million Tokens
+snowflake:claude-fable-5-1#price_cache_write@60-minute-cache-write--table-6-b,"60-minute cache write, table 6(b)",10.0,AI Credits per one million Tokens
 snowflake:claude-fable-5-1#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",6.0,AI Credits per one million Tokens
 snowflake:claude-fable-5-1#price_input@table-6-b,table 6(b),5.0,AI Credits per one million Tokens
 snowflake:claude-fable-5-1#price_input@table-6-d,table 6(d),6.5,AI Credits per one million Tokens
@@ -16523,9 +16578,10 @@ snowflake:claude-fable-5-2#price_cache_read@ai-complete--table-6-a,"ai_complete,
 snowflake:claude-fable-5-2#price_cache_read@table-6-b,table 6(b),0.1,AI Credits per one million Tokens
 snowflake:claude-fable-5-2#price_cache_read@table-6-d,table 6(d),0.13,AI Credits per one million Tokens
 snowflake:claude-fable-5-2#price_cache_read@table-6-e,table 6(e),0.11,AI Credits per one million Tokens
-snowflake:claude-fable-5-2#price_cache_write@table-6-b,table 6(b),5.0,AI Credits per one million Tokens
-snowflake:claude-fable-5-2#price_cache_write@table-6-d,table 6(d),6.5,AI Credits per one million Tokens
-snowflake:claude-fable-5-2#price_cache_write@table-6-e,table 6(e),5.5,AI Credits per one million Tokens
+snowflake:claude-fable-5-2#price_cache_write@5-minute-cache-write--table-6-b,"5-minute cache write, table 6(b)",5.0,AI Credits per one million Tokens
+snowflake:claude-fable-5-2#price_cache_write@5-minute-cache-write--table-6-d,"5-minute cache write, table 6(d)",6.5,AI Credits per one million Tokens
+snowflake:claude-fable-5-2#price_cache_write@5-minute-cache-write--table-6-e,"5-minute cache write, table 6(e)",5.5,AI Credits per one million Tokens
+snowflake:claude-fable-5-2#price_cache_write@60-minute-cache-write--table-6-b,"60-minute cache write, table 6(b)",8.0,AI Credits per one million Tokens
 snowflake:claude-fable-5-2#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",4.8,AI Credits per one million Tokens
 snowflake:claude-fable-5-2#price_input@table-6-b,table 6(b),4.0,AI Credits per one million Tokens
 snowflake:claude-fable-5-2#price_input@table-6-d,table 6(d),5.2,AI Credits per one million Tokens
@@ -16553,14 +16609,17 @@ snowflake:claude-haiku-4-5#price_cache_read@ai-complete--table-6-a,"ai_complete,
 snowflake:claude-haiku-4-5#price_cache_read@table-6-b,table 6(b),0.05,AI Credits per one million Tokens
 snowflake:claude-haiku-4-5#price_cache_read@table-6-d,table 6(d),0.06,AI Credits per one million Tokens
 snowflake:claude-haiku-4-5#price_cache_read@table-6-e,table 6(e),0.055,AI Credits per one million Tokens
-snowflake:claude-haiku-4-5#price_cache_write@table-6-b,table 6(b),0.625,AI Credits per one million Tokens
-snowflake:claude-haiku-4-5#price_cache_write@table-6-d,table 6(d),0.81,AI Credits per one million Tokens
-snowflake:claude-haiku-4-5#price_cache_write@table-6-e,table 6(e),0.688,AI Credits per one million Tokens
+snowflake:claude-haiku-4-5#price_cache_write@5-minute-cache-write--table-6-b,"5-minute cache write, table 6(b)",0.625,AI Credits per one million Tokens
+snowflake:claude-haiku-4-5#price_cache_write@5-minute-cache-write--table-6-d,"5-minute cache write, table 6(d)",0.81,AI Credits per one million Tokens
+snowflake:claude-haiku-4-5#price_cache_write@5-minute-cache-write--table-6-e,"5-minute cache write, table 6(e)",0.688,AI Credits per one million Tokens
+snowflake:claude-haiku-4-5#price_cache_write@60-minute-cache-write--table-6-b,"60-minute cache write, table 6(b)",1.0,AI Credits per one million Tokens
 snowflake:claude-haiku-4-5#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",0.6,AI Credits per one million Tokens
+snowflake:claude-haiku-4-5#price_input@ai-flex-inference--table-6-a,"ai_flex_inference, table 6(a)",0.3,AI Credits per one million Tokens
 snowflake:claude-haiku-4-5#price_input@table-6-b,table 6(b),0.5,AI Credits per one million Tokens
 snowflake:claude-haiku-4-5#price_input@table-6-d,table 6(d),0.65,AI Credits per one million Tokens
 snowflake:claude-haiku-4-5#price_input@table-6-e,table 6(e),0.55,AI Credits per one million Tokens
 snowflake:claude-haiku-4-5#price_output@ai-complete--table-6-a,"ai_complete, table 6(a)",3.0,AI Credits per one million Tokens
+snowflake:claude-haiku-4-5#price_output@ai-flex-inference--table-6-a,"ai_flex_inference, table 6(a)",1.5,AI Credits per one million Tokens
 snowflake:claude-haiku-4-5#price_output@table-6-b,table 6(b),2.5,AI Credits per one million Tokens
 snowflake:claude-haiku-4-5#price_output@table-6-d,table 6(d),3.25,AI Credits per one million Tokens
 snowflake:claude-haiku-4-5#price_output@table-6-e,table 6(e),2.75,AI Credits per one million Tokens
@@ -16568,9 +16627,10 @@ snowflake:claude-haiku-5-5#price_cache_read@ai-complete--table-6-a,"ai_complete,
 snowflake:claude-haiku-5-5#price_cache_read@table-6-b,table 6(b),0.005,AI Credits per one million Tokens
 snowflake:claude-haiku-5-5#price_cache_read@table-6-d,table 6(d),0.007,AI Credits per one million Tokens
 snowflake:claude-haiku-5-5#price_cache_read@table-6-e,table 6(e),0.006,AI Credits per one million Tokens
-snowflake:claude-haiku-5-5#price_cache_write@table-6-b,table 6(b),0.063,AI Credits per one million Tokens
-snowflake:claude-haiku-5-5#price_cache_write@table-6-d,table 6(d),0.082,AI Credits per one million Tokens
-snowflake:claude-haiku-5-5#price_cache_write@table-6-e,table 6(e),0.069,AI Credits per one million Tokens
+snowflake:claude-haiku-5-5#price_cache_write@5-minute-cache-write--table-6-b,"5-minute cache write, table 6(b)",0.063,AI Credits per one million Tokens
+snowflake:claude-haiku-5-5#price_cache_write@5-minute-cache-write--table-6-d,"5-minute cache write, table 6(d)",0.082,AI Credits per one million Tokens
+snowflake:claude-haiku-5-5#price_cache_write@5-minute-cache-write--table-6-e,"5-minute cache write, table 6(e)",0.069,AI Credits per one million Tokens
+snowflake:claude-haiku-5-5#price_cache_write@60-minute-cache-write--table-6-b,"60-minute cache write, table 6(b)",0.1,AI Credits per one million Tokens
 snowflake:claude-haiku-5-5#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",0.06,AI Credits per one million Tokens
 snowflake:claude-haiku-5-5#price_input@table-6-b,table 6(b),0.05,AI Credits per one million Tokens
 snowflake:claude-haiku-5-5#price_input@table-6-d,table 6(d),0.065,AI Credits per one million Tokens
@@ -16583,9 +16643,10 @@ snowflake:claude-haiku-5-5-long-context#price_cache_read@ai-complete--table-6-a,
 snowflake:claude-haiku-5-5-long-context#price_cache_read@table-6-b,table 6(b),0.025,AI Credits per one million Tokens
 snowflake:claude-haiku-5-5-long-context#price_cache_read@table-6-d,table 6(d),0.033,AI Credits per one million Tokens
 snowflake:claude-haiku-5-5-long-context#price_cache_read@table-6-e,table 6(e),0.028,AI Credits per one million Tokens
-snowflake:claude-haiku-5-5-long-context#price_cache_write@table-6-b,table 6(b),0.313,AI Credits per one million Tokens
-snowflake:claude-haiku-5-5-long-context#price_cache_write@table-6-d,table 6(d),0.407,AI Credits per one million Tokens
-snowflake:claude-haiku-5-5-long-context#price_cache_write@table-6-e,table 6(e),0.344,AI Credits per one million Tokens
+snowflake:claude-haiku-5-5-long-context#price_cache_write@5-minute-cache-write--table-6-b,"5-minute cache write, table 6(b)",0.313,AI Credits per one million Tokens
+snowflake:claude-haiku-5-5-long-context#price_cache_write@5-minute-cache-write--table-6-d,"5-minute cache write, table 6(d)",0.407,AI Credits per one million Tokens
+snowflake:claude-haiku-5-5-long-context#price_cache_write@5-minute-cache-write--table-6-e,"5-minute cache write, table 6(e)",0.344,AI Credits per one million Tokens
+snowflake:claude-haiku-5-5-long-context#price_cache_write@60-minute-cache-write--table-6-b,"60-minute cache write, table 6(b)",0.5,AI Credits per one million Tokens
 snowflake:claude-haiku-5-5-long-context#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",0.3,AI Credits per one million Tokens
 snowflake:claude-haiku-5-5-long-context#price_input@table-6-b,table 6(b),0.25,AI Credits per one million Tokens
 snowflake:claude-haiku-5-5-long-context#price_input@table-6-d,table 6(d),0.325,AI Credits per one million Tokens
@@ -16598,9 +16659,10 @@ snowflake:claude-opus-4-5#price_cache_read@ai-complete--table-6-a,"ai_complete, 
 snowflake:claude-opus-4-5#price_cache_read@table-6-b,table 6(b),0.25,AI Credits per one million Tokens
 snowflake:claude-opus-4-5#price_cache_read@table-6-d,table 6(d),0.33,AI Credits per one million Tokens
 snowflake:claude-opus-4-5#price_cache_read@table-6-e,table 6(e),0.28,AI Credits per one million Tokens
-snowflake:claude-opus-4-5#price_cache_write@table-6-b,table 6(b),3.125,AI Credits per one million Tokens
-snowflake:claude-opus-4-5#price_cache_write@table-6-d,table 6(d),4.07,AI Credits per one million Tokens
-snowflake:claude-opus-4-5#price_cache_write@table-6-e,table 6(e),3.44,AI Credits per one million Tokens
+snowflake:claude-opus-4-5#price_cache_write@5-minute-cache-write--table-6-b,"5-minute cache write, table 6(b)",3.125,AI Credits per one million Tokens
+snowflake:claude-opus-4-5#price_cache_write@5-minute-cache-write--table-6-d,"5-minute cache write, table 6(d)",4.07,AI Credits per one million Tokens
+snowflake:claude-opus-4-5#price_cache_write@5-minute-cache-write--table-6-e,"5-minute cache write, table 6(e)",3.44,AI Credits per one million Tokens
+snowflake:claude-opus-4-5#price_cache_write@60-minute-cache-write--table-6-b,"60-minute cache write, table 6(b)",5.0,AI Credits per one million Tokens
 snowflake:claude-opus-4-5#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",3.0,AI Credits per one million Tokens
 snowflake:claude-opus-4-5#price_input@table-6-b,table 6(b),2.5,AI Credits per one million Tokens
 snowflake:claude-opus-4-5#price_input@table-6-d,table 6(d),3.25,AI Credits per one million Tokens
@@ -16613,14 +16675,17 @@ snowflake:claude-opus-4-6#price_cache_read@ai-complete--table-6-a,"ai_complete, 
 snowflake:claude-opus-4-6#price_cache_read@table-6-b,table 6(b),0.25,AI Credits per one million Tokens
 snowflake:claude-opus-4-6#price_cache_read@table-6-d,table 6(d),0.33,AI Credits per one million Tokens
 snowflake:claude-opus-4-6#price_cache_read@table-6-e,table 6(e),0.28,AI Credits per one million Tokens
-snowflake:claude-opus-4-6#price_cache_write@table-6-b,table 6(b),3.125,AI Credits per one million Tokens
-snowflake:claude-opus-4-6#price_cache_write@table-6-d,table 6(d),4.07,AI Credits per one million Tokens
-snowflake:claude-opus-4-6#price_cache_write@table-6-e,table 6(e),3.44,AI Credits per one million Tokens
+snowflake:claude-opus-4-6#price_cache_write@5-minute-cache-write--table-6-b,"5-minute cache write, table 6(b)",3.125,AI Credits per one million Tokens
+snowflake:claude-opus-4-6#price_cache_write@5-minute-cache-write--table-6-d,"5-minute cache write, table 6(d)",4.07,AI Credits per one million Tokens
+snowflake:claude-opus-4-6#price_cache_write@5-minute-cache-write--table-6-e,"5-minute cache write, table 6(e)",3.44,AI Credits per one million Tokens
+snowflake:claude-opus-4-6#price_cache_write@60-minute-cache-write--table-6-b,"60-minute cache write, table 6(b)",5.0,AI Credits per one million Tokens
 snowflake:claude-opus-4-6#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",3.0,AI Credits per one million Tokens
+snowflake:claude-opus-4-6#price_input@ai-flex-inference--table-6-a,"ai_flex_inference, table 6(a)",1.5,AI Credits per one million Tokens
 snowflake:claude-opus-4-6#price_input@table-6-b,table 6(b),2.5,AI Credits per one million Tokens
 snowflake:claude-opus-4-6#price_input@table-6-d,table 6(d),3.25,AI Credits per one million Tokens
 snowflake:claude-opus-4-6#price_input@table-6-e,table 6(e),2.75,AI Credits per one million Tokens
 snowflake:claude-opus-4-6#price_output@ai-complete--table-6-a,"ai_complete, table 6(a)",15.0,AI Credits per one million Tokens
+snowflake:claude-opus-4-6#price_output@ai-flex-inference--table-6-a,"ai_flex_inference, table 6(a)",7.5,AI Credits per one million Tokens
 snowflake:claude-opus-4-6#price_output@table-6-b,table 6(b),12.5,AI Credits per one million Tokens
 snowflake:claude-opus-4-6#price_output@table-6-d,table 6(d),16.26,AI Credits per one million Tokens
 snowflake:claude-opus-4-6#price_output@table-6-e,table 6(e),13.75,AI Credits per one million Tokens
@@ -16628,9 +16693,10 @@ snowflake:claude-opus-4-7#price_cache_read@ai-complete--table-6-a,"ai_complete, 
 snowflake:claude-opus-4-7#price_cache_read@table-6-b,table 6(b),0.25,AI Credits per one million Tokens
 snowflake:claude-opus-4-7#price_cache_read@table-6-d,table 6(d),0.33,AI Credits per one million Tokens
 snowflake:claude-opus-4-7#price_cache_read@table-6-e,table 6(e),0.28,AI Credits per one million Tokens
-snowflake:claude-opus-4-7#price_cache_write@table-6-b,table 6(b),3.125,AI Credits per one million Tokens
-snowflake:claude-opus-4-7#price_cache_write@table-6-d,table 6(d),4.07,AI Credits per one million Tokens
-snowflake:claude-opus-4-7#price_cache_write@table-6-e,table 6(e),3.44,AI Credits per one million Tokens
+snowflake:claude-opus-4-7#price_cache_write@5-minute-cache-write--table-6-b,"5-minute cache write, table 6(b)",3.125,AI Credits per one million Tokens
+snowflake:claude-opus-4-7#price_cache_write@5-minute-cache-write--table-6-d,"5-minute cache write, table 6(d)",4.07,AI Credits per one million Tokens
+snowflake:claude-opus-4-7#price_cache_write@5-minute-cache-write--table-6-e,"5-minute cache write, table 6(e)",3.44,AI Credits per one million Tokens
+snowflake:claude-opus-4-7#price_cache_write@60-minute-cache-write--table-6-b,"60-minute cache write, table 6(b)",5.0,AI Credits per one million Tokens
 snowflake:claude-opus-4-7#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",3.0,AI Credits per one million Tokens
 snowflake:claude-opus-4-7#price_input@table-6-b,table 6(b),2.5,AI Credits per one million Tokens
 snowflake:claude-opus-4-7#price_input@table-6-d,table 6(d),3.25,AI Credits per one million Tokens
@@ -16643,9 +16709,10 @@ snowflake:claude-opus-4-8#price_cache_read@ai-complete--table-6-a,"ai_complete, 
 snowflake:claude-opus-4-8#price_cache_read@table-6-b,table 6(b),0.25,AI Credits per one million Tokens
 snowflake:claude-opus-4-8#price_cache_read@table-6-d,table 6(d),0.33,AI Credits per one million Tokens
 snowflake:claude-opus-4-8#price_cache_read@table-6-e,table 6(e),0.28,AI Credits per one million Tokens
-snowflake:claude-opus-4-8#price_cache_write@table-6-b,table 6(b),3.125,AI Credits per one million Tokens
-snowflake:claude-opus-4-8#price_cache_write@table-6-d,table 6(d),4.07,AI Credits per one million Tokens
-snowflake:claude-opus-4-8#price_cache_write@table-6-e,table 6(e),3.44,AI Credits per one million Tokens
+snowflake:claude-opus-4-8#price_cache_write@5-minute-cache-write--table-6-b,"5-minute cache write, table 6(b)",3.125,AI Credits per one million Tokens
+snowflake:claude-opus-4-8#price_cache_write@5-minute-cache-write--table-6-d,"5-minute cache write, table 6(d)",4.07,AI Credits per one million Tokens
+snowflake:claude-opus-4-8#price_cache_write@5-minute-cache-write--table-6-e,"5-minute cache write, table 6(e)",3.44,AI Credits per one million Tokens
+snowflake:claude-opus-4-8#price_cache_write@60-minute-cache-write--table-6-b,"60-minute cache write, table 6(b)",5.0,AI Credits per one million Tokens
 snowflake:claude-opus-4-8#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",3.0,AI Credits per one million Tokens
 snowflake:claude-opus-4-8#price_input@table-6-b,table 6(b),2.5,AI Credits per one million Tokens
 snowflake:claude-opus-4-8#price_input@table-6-d,table 6(d),3.25,AI Credits per one million Tokens
@@ -16658,14 +16725,17 @@ snowflake:claude-opus-5#price_cache_read@ai-complete--table-6-a,"ai_complete, ta
 snowflake:claude-opus-5#price_cache_read@table-6-b,table 6(b),0.25,AI Credits per one million Tokens
 snowflake:claude-opus-5#price_cache_read@table-6-d,table 6(d),0.325,AI Credits per one million Tokens
 snowflake:claude-opus-5#price_cache_read@table-6-e,table 6(e),0.275,AI Credits per one million Tokens
-snowflake:claude-opus-5#price_cache_write@table-6-b,table 6(b),3.125,AI Credits per one million Tokens
-snowflake:claude-opus-5#price_cache_write@table-6-d,table 6(d),4.063,AI Credits per one million Tokens
-snowflake:claude-opus-5#price_cache_write@table-6-e,table 6(e),3.438,AI Credits per one million Tokens
+snowflake:claude-opus-5#price_cache_write@5-minute-cache-write--table-6-b,"5-minute cache write, table 6(b)",3.125,AI Credits per one million Tokens
+snowflake:claude-opus-5#price_cache_write@5-minute-cache-write--table-6-d,"5-minute cache write, table 6(d)",4.063,AI Credits per one million Tokens
+snowflake:claude-opus-5#price_cache_write@5-minute-cache-write--table-6-e,"5-minute cache write, table 6(e)",3.438,AI Credits per one million Tokens
+snowflake:claude-opus-5#price_cache_write@60-minute-cache-write--table-6-b,"60-minute cache write, table 6(b)",5.0,AI Credits per one million Tokens
 snowflake:claude-opus-5#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",3.0,AI Credits per one million Tokens
+snowflake:claude-opus-5#price_input@ai-flex-inference--table-6-a,"ai_flex_inference, table 6(a)",1.5,AI Credits per one million Tokens
 snowflake:claude-opus-5#price_input@table-6-b,table 6(b),2.5,AI Credits per one million Tokens
 snowflake:claude-opus-5#price_input@table-6-d,table 6(d),3.25,AI Credits per one million Tokens
 snowflake:claude-opus-5#price_input@table-6-e,table 6(e),2.75,AI Credits per one million Tokens
 snowflake:claude-opus-5#price_output@ai-complete--table-6-a,"ai_complete, table 6(a)",15.0,AI Credits per one million Tokens
+snowflake:claude-opus-5#price_output@ai-flex-inference--table-6-a,"ai_flex_inference, table 6(a)",7.5,AI Credits per one million Tokens
 snowflake:claude-opus-5#price_output@table-6-b,table 6(b),12.5,AI Credits per one million Tokens
 snowflake:claude-opus-5#price_output@table-6-d,table 6(d),16.25,AI Credits per one million Tokens
 snowflake:claude-opus-5#price_output@table-6-e,table 6(e),13.75,AI Credits per one million Tokens
@@ -16673,9 +16743,10 @@ snowflake:claude-opus-5-5#price_cache_read@ai-complete--table-6-a,"ai_complete, 
 snowflake:claude-opus-5-5#price_cache_read@table-6-b,table 6(b),0.1,AI Credits per one million Tokens
 snowflake:claude-opus-5-5#price_cache_read@table-6-d,table 6(d),0.13,AI Credits per one million Tokens
 snowflake:claude-opus-5-5#price_cache_read@table-6-e,table 6(e),0.11,AI Credits per one million Tokens
-snowflake:claude-opus-5-5#price_cache_write@table-6-b,table 6(b),2.5,AI Credits per one million Tokens
-snowflake:claude-opus-5-5#price_cache_write@table-6-d,table 6(d),3.25,AI Credits per one million Tokens
-snowflake:claude-opus-5-5#price_cache_write@table-6-e,table 6(e),2.75,AI Credits per one million Tokens
+snowflake:claude-opus-5-5#price_cache_write@5-minute-cache-write--table-6-b,"5-minute cache write, table 6(b)",2.5,AI Credits per one million Tokens
+snowflake:claude-opus-5-5#price_cache_write@5-minute-cache-write--table-6-d,"5-minute cache write, table 6(d)",3.25,AI Credits per one million Tokens
+snowflake:claude-opus-5-5#price_cache_write@5-minute-cache-write--table-6-e,"5-minute cache write, table 6(e)",2.75,AI Credits per one million Tokens
+snowflake:claude-opus-5-5#price_cache_write@60-minute-cache-write--table-6-b,"60-minute cache write, table 6(b)",4.0,AI Credits per one million Tokens
 snowflake:claude-opus-5-5#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",2.4,AI Credits per one million Tokens
 snowflake:claude-opus-5-5#price_input@table-6-b,table 6(b),2.0,AI Credits per one million Tokens
 snowflake:claude-opus-5-5#price_input@table-6-d,table 6(d),2.6,AI Credits per one million Tokens
@@ -16688,9 +16759,10 @@ snowflake:claude-sonnet-4-5#price_cache_read@ai-complete--table-6-a,"ai_complete
 snowflake:claude-sonnet-4-5#price_cache_read@table-6-b,table 6(b),0.15,AI Credits per one million Tokens
 snowflake:claude-sonnet-4-5#price_cache_read@table-6-d,table 6(d),0.2,AI Credits per one million Tokens
 snowflake:claude-sonnet-4-5#price_cache_read@table-6-e,table 6(e),0.17,AI Credits per one million Tokens
-snowflake:claude-sonnet-4-5#price_cache_write@table-6-b,table 6(b),1.875,AI Credits per one million Tokens
-snowflake:claude-sonnet-4-5#price_cache_write@table-6-d,table 6(d),2.44,AI Credits per one million Tokens
-snowflake:claude-sonnet-4-5#price_cache_write@table-6-e,table 6(e),2.07,AI Credits per one million Tokens
+snowflake:claude-sonnet-4-5#price_cache_write@5-minute-cache-write--table-6-b,"5-minute cache write, table 6(b)",1.875,AI Credits per one million Tokens
+snowflake:claude-sonnet-4-5#price_cache_write@5-minute-cache-write--table-6-d,"5-minute cache write, table 6(d)",2.44,AI Credits per one million Tokens
+snowflake:claude-sonnet-4-5#price_cache_write@5-minute-cache-write--table-6-e,"5-minute cache write, table 6(e)",2.07,AI Credits per one million Tokens
+snowflake:claude-sonnet-4-5#price_cache_write@60-minute-cache-write--table-6-b,"60-minute cache write, table 6(b)",3.0,AI Credits per one million Tokens
 snowflake:claude-sonnet-4-5#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",1.8,AI Credits per one million Tokens
 snowflake:claude-sonnet-4-5#price_input@table-6-b,table 6(b),1.5,AI Credits per one million Tokens
 snowflake:claude-sonnet-4-5#price_input@table-6-d,table 6(d),1.95,AI Credits per one million Tokens
@@ -16703,14 +16775,17 @@ snowflake:claude-sonnet-4-6#price_cache_read@ai-complete--table-6-a,"ai_complete
 snowflake:claude-sonnet-4-6#price_cache_read@table-6-b,table 6(b),0.15,AI Credits per one million Tokens
 snowflake:claude-sonnet-4-6#price_cache_read@table-6-d,table 6(d),0.2,AI Credits per one million Tokens
 snowflake:claude-sonnet-4-6#price_cache_read@table-6-e,table 6(e),0.17,AI Credits per one million Tokens
-snowflake:claude-sonnet-4-6#price_cache_write@table-6-b,table 6(b),1.875,AI Credits per one million Tokens
-snowflake:claude-sonnet-4-6#price_cache_write@table-6-d,table 6(d),2.44,AI Credits per one million Tokens
-snowflake:claude-sonnet-4-6#price_cache_write@table-6-e,table 6(e),2.07,AI Credits per one million Tokens
+snowflake:claude-sonnet-4-6#price_cache_write@5-minute-cache-write--table-6-b,"5-minute cache write, table 6(b)",1.875,AI Credits per one million Tokens
+snowflake:claude-sonnet-4-6#price_cache_write@5-minute-cache-write--table-6-d,"5-minute cache write, table 6(d)",2.44,AI Credits per one million Tokens
+snowflake:claude-sonnet-4-6#price_cache_write@5-minute-cache-write--table-6-e,"5-minute cache write, table 6(e)",2.07,AI Credits per one million Tokens
+snowflake:claude-sonnet-4-6#price_cache_write@60-minute-cache-write--table-6-b,"60-minute cache write, table 6(b)",3.0,AI Credits per one million Tokens
 snowflake:claude-sonnet-4-6#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",1.8,AI Credits per one million Tokens
+snowflake:claude-sonnet-4-6#price_input@ai-flex-inference--table-6-a,"ai_flex_inference, table 6(a)",0.9,AI Credits per one million Tokens
 snowflake:claude-sonnet-4-6#price_input@table-6-b,table 6(b),1.5,AI Credits per one million Tokens
 snowflake:claude-sonnet-4-6#price_input@table-6-d,table 6(d),1.95,AI Credits per one million Tokens
 snowflake:claude-sonnet-4-6#price_input@table-6-e,table 6(e),1.65,AI Credits per one million Tokens
 snowflake:claude-sonnet-4-6#price_output@ai-complete--table-6-a,"ai_complete, table 6(a)",9.0,AI Credits per one million Tokens
+snowflake:claude-sonnet-4-6#price_output@ai-flex-inference--table-6-a,"ai_flex_inference, table 6(a)",4.5,AI Credits per one million Tokens
 snowflake:claude-sonnet-4-6#price_output@table-6-b,table 6(b),7.5,AI Credits per one million Tokens
 snowflake:claude-sonnet-4-6#price_output@table-6-d,table 6(d),9.76,AI Credits per one million Tokens
 snowflake:claude-sonnet-4-6#price_output@table-6-e,table 6(e),8.25,AI Credits per one million Tokens
@@ -16718,9 +16793,10 @@ snowflake:claude-sonnet-5#price_cache_read@ai-complete--table-6-a,"ai_complete, 
 snowflake:claude-sonnet-5#price_cache_read@table-6-b,table 6(b),0.1,AI Credits per one million Tokens
 snowflake:claude-sonnet-5#price_cache_read@table-6-d,table 6(d),0.13,AI Credits per one million Tokens
 snowflake:claude-sonnet-5#price_cache_read@table-6-e,table 6(e),0.11,AI Credits per one million Tokens
-snowflake:claude-sonnet-5#price_cache_write@table-6-b,table 6(b),1.25,AI Credits per one million Tokens
-snowflake:claude-sonnet-5#price_cache_write@table-6-d,table 6(d),1.625,AI Credits per one million Tokens
-snowflake:claude-sonnet-5#price_cache_write@table-6-e,table 6(e),1.375,AI Credits per one million Tokens
+snowflake:claude-sonnet-5#price_cache_write@5-minute-cache-write--table-6-b,"5-minute cache write, table 6(b)",1.25,AI Credits per one million Tokens
+snowflake:claude-sonnet-5#price_cache_write@5-minute-cache-write--table-6-d,"5-minute cache write, table 6(d)",1.625,AI Credits per one million Tokens
+snowflake:claude-sonnet-5#price_cache_write@5-minute-cache-write--table-6-e,"5-minute cache write, table 6(e)",1.375,AI Credits per one million Tokens
+snowflake:claude-sonnet-5#price_cache_write@60-minute-cache-write--table-6-b,"60-minute cache write, table 6(b)",2.0,AI Credits per one million Tokens
 snowflake:claude-sonnet-5#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",1.2,AI Credits per one million Tokens
 snowflake:claude-sonnet-5#price_input@table-6-b,table 6(b),1.0,AI Credits per one million Tokens
 snowflake:claude-sonnet-5#price_input@table-6-d,table 6(d),1.3,AI Credits per one million Tokens
@@ -16733,9 +16809,10 @@ snowflake:claude-sonnet-5-5#price_cache_read@ai-complete--table-6-a,"ai_complete
 snowflake:claude-sonnet-5-5#price_cache_read@table-6-b,table 6(b),0.05,AI Credits per one million Tokens
 snowflake:claude-sonnet-5-5#price_cache_read@table-6-d,table 6(d),0.065,AI Credits per one million Tokens
 snowflake:claude-sonnet-5-5#price_cache_read@table-6-e,table 6(e),0.055,AI Credits per one million Tokens
-snowflake:claude-sonnet-5-5#price_cache_write@table-6-b,table 6(b),1.25,AI Credits per one million Tokens
-snowflake:claude-sonnet-5-5#price_cache_write@table-6-d,table 6(d),1.625,AI Credits per one million Tokens
-snowflake:claude-sonnet-5-5#price_cache_write@table-6-e,table 6(e),1.375,AI Credits per one million Tokens
+snowflake:claude-sonnet-5-5#price_cache_write@5-minute-cache-write--table-6-b,"5-minute cache write, table 6(b)",1.25,AI Credits per one million Tokens
+snowflake:claude-sonnet-5-5#price_cache_write@5-minute-cache-write--table-6-d,"5-minute cache write, table 6(d)",1.625,AI Credits per one million Tokens
+snowflake:claude-sonnet-5-5#price_cache_write@5-minute-cache-write--table-6-e,"5-minute cache write, table 6(e)",1.375,AI Credits per one million Tokens
+snowflake:claude-sonnet-5-5#price_cache_write@60-minute-cache-write--table-6-b,"60-minute cache write, table 6(b)",2.0,AI Credits per one million Tokens
 snowflake:claude-sonnet-5-5#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",1.2,AI Credits per one million Tokens
 snowflake:claude-sonnet-5-5#price_input@table-6-b,table 6(b),1.0,AI Credits per one million Tokens
 snowflake:claude-sonnet-5-5#price_input@table-6-d,table 6(d),1.3,AI Credits per one million Tokens
@@ -16862,6 +16939,20 @@ snowflake:glm-5.3#price_output@ai-complete--table-6-a,"ai_complete, table 6(a)",
 snowflake:glm-5.3#price_output@table-6-b,table 6(b),2.64,AI Credits per one million Tokens
 snowflake:glm-5.3#price_output@table-6-d,table 6(d),3.432,AI Credits per one million Tokens
 snowflake:glm-5.3#price_output@table-6-e,table 6(e),2.904,AI Credits per one million Tokens
+snowflake:glm-5.4#price_cache_read@table-6-b,table 6(b),0.13,AI Credits per one million Tokens
+snowflake:glm-5.4#price_cache_read@table-6-d,table 6(d),0.169,AI Credits per one million Tokens
+snowflake:glm-5.4#price_cache_read@table-6-e,table 6(e),0.143,AI Credits per one million Tokens
+snowflake:glm-5.4#price_cache_write@table-6-b,table 6(b),0.875,AI Credits per one million Tokens
+snowflake:glm-5.4#price_cache_write@table-6-d,table 6(d),1.138,AI Credits per one million Tokens
+snowflake:glm-5.4#price_cache_write@table-6-e,table 6(e),0.963,AI Credits per one million Tokens
+snowflake:glm-5.4#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",0.84,AI Credits per one million Tokens
+snowflake:glm-5.4#price_input@table-6-b,table 6(b),0.7,AI Credits per one million Tokens
+snowflake:glm-5.4#price_input@table-6-d,table 6(d),0.91,AI Credits per one million Tokens
+snowflake:glm-5.4#price_input@table-6-e,table 6(e),0.77,AI Credits per one million Tokens
+snowflake:glm-5.4#price_output@ai-complete--table-6-a,"ai_complete, table 6(a)",2.64,AI Credits per one million Tokens
+snowflake:glm-5.4#price_output@table-6-b,table 6(b),2.2,AI Credits per one million Tokens
+snowflake:glm-5.4#price_output@table-6-d,table 6(d),2.86,AI Credits per one million Tokens
+snowflake:glm-5.4#price_output@table-6-e,table 6(e),2.42,AI Credits per one million Tokens
 snowflake:grok-4.20#price_cache_read@ai-complete--table-6-a,"ai_complete, table 6(a)",0.12,AI Credits per one million Tokens
 snowflake:grok-4.20#price_cache_read@table-6-b,table 6(b),0.1,AI Credits per one million Tokens
 snowflake:grok-4.20#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",0.75,AI Credits per one million Tokens
@@ -17044,10 +17135,16 @@ snowflake:openai-gpt-5.4#price_output@table-6-d,table 6(d),9.76,AI Credits per o
 snowflake:openai-gpt-5.4#price_output@table-6-e,table 6(e),8.25,AI Credits per one million Tokens
 snowflake:openai-gpt-5.4-long-context#price_cache_read@ai-complete--table-6-a,"ai_complete, table 6(a)",0.3,AI Credits per one million Tokens
 snowflake:openai-gpt-5.4-long-context#price_cache_read@table-6-b,table 6(b),0.25,AI Credits per one million Tokens
+snowflake:openai-gpt-5.4-long-context#price_cache_read@table-6-d,table 6(d),0.325,AI Credits per one million Tokens
+snowflake:openai-gpt-5.4-long-context#price_cache_read@table-6-e,table 6(e),0.275,AI Credits per one million Tokens
 snowflake:openai-gpt-5.4-long-context#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",3.0,AI Credits per one million Tokens
 snowflake:openai-gpt-5.4-long-context#price_input@table-6-b,table 6(b),2.5,AI Credits per one million Tokens
+snowflake:openai-gpt-5.4-long-context#price_input@table-6-d,table 6(d),3.25,AI Credits per one million Tokens
+snowflake:openai-gpt-5.4-long-context#price_input@table-6-e,table 6(e),2.75,AI Credits per one million Tokens
 snowflake:openai-gpt-5.4-long-context#price_output@ai-complete--table-6-a,"ai_complete, table 6(a)",13.5,AI Credits per one million Tokens
 snowflake:openai-gpt-5.4-long-context#price_output@table-6-b,table 6(b),11.25,AI Credits per one million Tokens
+snowflake:openai-gpt-5.4-long-context#price_output@table-6-d,table 6(d),14.625,AI Credits per one million Tokens
+snowflake:openai-gpt-5.4-long-context#price_output@table-6-e,table 6(e),12.375,AI Credits per one million Tokens
 snowflake:openai-gpt-5.4-mini#price_cache_read@ai-complete--table-6-a,"ai_complete, table 6(a)",0.045,AI Credits per one million Tokens
 snowflake:openai-gpt-5.4-mini#price_cache_read@table-6-b,table 6(b),0.038,AI Credits per one million Tokens
 snowflake:openai-gpt-5.4-mini#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",0.45,AI Credits per one million Tokens
@@ -17430,7 +17527,7 @@ snowflake:snowflake-cortex#pricing_table_title@table-6-f,table 6(f),"Snowflake A
 snowflake:snowflake-cortex#pricing_table_title@table-6-g,table 6(g),"Snowflake AI Features Table, Other",text
 snowflake:snowflake-cortex#pricing_table_title@table-6-h,table 6(h),"Snowflake AI Features Table, Provisioned Throughput",text
 snowflake:snowflake-cortex#pricing_table_title@table-6-i,table 6(i),Cortex Training On Demand,text
-snowflake:snowflake-cortex#source_effective_date,,2026-12-03,date
+snowflake:snowflake-cortex#source_effective_date,,2026-12-10,date
 snowflake:snowflake-decision#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",0.021,AI Credits per one million Tokens
 snowflake:snowflake-decision#price_input@table-6-b,table 6(b),0.021,AI Credits per one million Tokens
 snowflake:summarize#price_tokens@summarize--table-6-a,"summarize, table 6(a)",0.13,AI Credits per one million Tokens
