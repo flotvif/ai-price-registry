@@ -1,7 +1,20 @@
-# Bertrande: dated, sourced AI API prices
+# Bertrande | AI model releases and API prices
 
 This repository holds the published state of the [Bertrande](https://bertrande.com) registry,
 committed once a day.
+
+## Which AI models appeared this week?
+
+Read the [weekly observatory](https://bertrande.com/en/observatory/) or
+[l’observatoire en français](https://bertrande.com/fr/observatoire/). Each event in
+[model-events.json](model-events.json) links to a dated record and both languages.
+A `release` date comes from the publisher. A `listing` date refers to one
+distributor and can be later. Cite the model, event type, provider, date and
+`evidence` link together. [Download the live JSON](https://bertrande.com/data/model-events.json).
+
+    jq -r '.events[] | [.date,.event,.model,.provider,.evidence] | @tsv' model-events.json
+
+## API price history
 
 **The git history of this repository is the price history.** Files are sorted
 by parameter id, never by name, so every commit diff reads line by line as
@@ -10,14 +23,14 @@ by parameter id, never by name, so every commit diff reads line by line as
     git log --oneline values.csv
     git log -p -S "anthropic:claude-sonnet-5#price_output" values.csv
 
-## Four files, and the difference matters
+## Four CSV files and their uses
 
 | File | Contents | What its diff tells you |
 |---|---|---|
-| `values.csv` | 17666 values, no provenance | **exactly the values that changed** |
+| `values.csv` | 17708 values, no provenance | **exactly the values that changed** |
 | `registry.csv` | the same rows, with date, source URL, source level and SHA-256 fingerprint | what was observed again, even at an unchanged value |
-| `measurements.csv` | 2781 continuous measurements: availability, latency, throughput, exchange rates | new readings, every day |
-| `changes.csv` | 1460 confirmed changes, newest first, each with the date, source URL, level and fingerprint of the observation before and after | |
+| `measurements.csv` | 2820 continuous measurements: availability, latency, throughput, exchange rates | new readings, every day |
+| `changes.csv` | 1498 confirmed changes, newest first, each with the date, source URL, level and fingerprint of the observation before and after | |
 
 `values.csv` and `registry.csv` carry the same rows. The first holds state
 only, so re-reading an unchanged price leaves it untouched; the second holds
