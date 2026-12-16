@@ -4,6 +4,30 @@
   "from": "2026-11-09",
   "events": [
     {
+      "model": "Juice 1",
+      "provider": "OpenRouter",
+      "service": "openrouter:juice--juice-1",
+      "date": "2026-12-15",
+      "event": "listing",
+      "observed_at": "2026-12-15T23:14:53Z",
+      "evidence": "https://bertrande.com/r/e13d74e85cd3",
+      "source_page": "https://bertrande.com/en/ai/openrouter/juice--juice-1/",
+      "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--juice--juice-1",
+      "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--juice--juice-1"
+    },
+    {
+      "model": "Qwen3.8 Flash Next",
+      "provider": "OpenRouter",
+      "service": "openrouter:qwen--qwen3.8-flash-next",
+      "date": "2026-12-15",
+      "event": "listing",
+      "observed_at": "2026-12-15T23:14:53Z",
+      "evidence": "https://bertrande.com/r/d24b38847681",
+      "source_page": "https://bertrande.com/en/ai/openrouter/qwen--qwen3.8-flash-next/",
+      "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--qwen--qwen3.8-flash-next",
+      "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--qwen--qwen3.8-flash-next"
+    },
+    {
       "model": "DeepSeek V4.1 Flash 1214",
       "provider": "OpenRouter",
       "service": "openrouter:deepseek--deepseek-v4.1-flash-1214",
@@ -33,8 +57,8 @@
       "service": "openrouter:google--gemini-nano-banana-3",
       "date": "2026-12-08",
       "event": "listing",
-      "observed_at": "2026-12-08T17:09:38Z",
-      "evidence": "https://bertrande.com/r/0aa6e2557435",
+      "observed_at": "2026-12-15T17:15:15Z",
+      "evidence": "https://bertrande.com/r/09283234eb48",
       "source_page": "https://bertrande.com/en/ai/openrouter/google--gemini-nano-banana-3/",
       "fr": "https://bertrande.com/fr/observatoire/model/openrouter--google--gemini-nano-banana-3/",
       "en": "https://bertrande.com/en/observatory/model/openrouter--google--gemini-nano-banana-3/"
@@ -64,7 +88,7 @@
       "en": "https://bertrande.com/en/observatory/model/openrouter--minimax--minimax-m4/"
     },
     {
-      "model": "GLM-5.4",
+      "model": "GLM 5.4",
       "provider": "OpenRouter",
       "service": "openrouter:z-ai--glm-5.4",
       "date": "2026-12-02",
@@ -81,8 +105,8 @@
       "service": "openrouter:amazon--ergo-1.0",
       "date": "2026-12-01",
       "event": "listing",
-      "observed_at": "2026-12-09T05:07:15Z",
-      "evidence": "https://bertrande.com/r/8189c05453e0",
+      "observed_at": "2026-12-16T05:12:14Z",
+      "evidence": "https://bertrande.com/r/68483f49c21f",
       "source_page": "https://bertrande.com/en/ai/openrouter/amazon--ergo-1.0/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-30/#openrouter--amazon--ergo-1.0",
       "en": "https://bertrande.com/en/observatory/2026-11-30/#openrouter--amazon--ergo-1.0"
@@ -117,8 +141,8 @@
       "service": "openrouter:inclusionai--ling-3.2-air",
       "date": "2026-11-25",
       "event": "listing",
-      "observed_at": "2026-12-08T05:08:31Z",
-      "evidence": "https://bertrande.com/r/ffd4e875f34d",
+      "observed_at": "2026-12-15T05:14:17Z",
+      "evidence": "https://bertrande.com/r/e1a4e5b53714",
       "source_page": "https://bertrande.com/en/ai/openrouter/inclusionai--ling-3.2-air/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-23/#openrouter--inclusionai--ling-3.2-air",
       "en": "https://bertrande.com/en/observatory/2026-11-23/#openrouter--inclusionai--ling-3.2-air"
@@ -153,8 +177,8 @@
       "service": "openrouter:xiaomi--mimo-v2.6-flash-mopd",
       "date": "2026-11-23",
       "event": "listing",
-      "observed_at": "2026-12-09T05:07:15Z",
-      "evidence": "https://bertrande.com/r/316a437a4fbc",
+      "observed_at": "2026-12-16T05:12:14Z",
+      "evidence": "https://bertrande.com/r/2d39bae69d8f",
       "source_page": "https://bertrande.com/en/ai/openrouter/xiaomi--mimo-v2.6-flash-mopd/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-23/#openrouter--xiaomi--mimo-v2.6-flash-mopd",
       "en": "https://bertrande.com/en/observatory/2026-11-23/#openrouter--xiaomi--mimo-v2.6-flash-mopd"
@@ -213,8 +237,8 @@
       "service": "openrouter:openai--gpt-6.2-astra",
       "date": "2026-11-17",
       "event": "listing",
-      "observed_at": "2026-12-09T05:07:15Z",
-      "evidence": "https://bertrande.com/r/eb163a8513f5",
+      "observed_at": "2026-12-16T05:12:14Z",
+      "evidence": "https://bertrande.com/r/48826f208c90",
       "source_page": "https://bertrande.com/en/ai/openrouter/openai--gpt-6.2-astra/",
       "fr": "https://bertrande.com/fr/observatoire/model/openrouter--openai--gpt-6.2-astra/",
       "en": "https://bertrande.com/en/observatory/model/openrouter--openai--gpt-6.2-astra/"
@@ -225,8 +249,8 @@
       "service": "openrouter:openai--gpt-6.2-astra-pro",
       "date": "2026-11-17",
       "event": "listing",
-      "observed_at": "2026-12-09T05:07:15Z",
-      "evidence": "https://bertrande.com/r/c59ab4cf03af",
+      "observed_at": "2026-12-16T05:12:14Z",
+      "evidence": "https://bertrande.com/r/0782b9748769",
       "source_page": "https://bertrande.com/en/ai/openrouter/openai--gpt-6.2-astra-pro/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-16/#openrouter--openai--gpt-6.2-astra-pro",
       "en": "https://bertrande.com/en/observatory/2026-11-16/#openrouter--openai--gpt-6.2-astra-pro"
@@ -237,8 +261,8 @@
       "service": "openrouter:openai--gpt-6.2-sol",
       "date": "2026-11-17",
       "event": "listing",
-      "observed_at": "2026-12-09T05:07:15Z",
-      "evidence": "https://bertrande.com/r/b289c5321a9b",
+      "observed_at": "2026-12-16T05:12:14Z",
+      "evidence": "https://bertrande.com/r/f574a18b9ecb",
       "source_page": "https://bertrande.com/en/ai/openrouter/openai--gpt-6.2-sol/",
       "fr": "https://bertrande.com/fr/observatoire/model/openrouter--openai--gpt-6.2-sol/",
       "en": "https://bertrande.com/en/observatory/model/openrouter--openai--gpt-6.2-sol/"
@@ -249,8 +273,8 @@
       "service": "openrouter:openai--gpt-6.2-sol-pro",
       "date": "2026-11-17",
       "event": "listing",
-      "observed_at": "2026-12-09T05:07:15Z",
-      "evidence": "https://bertrande.com/r/b767a6e8e3d4",
+      "observed_at": "2026-12-16T05:12:14Z",
+      "evidence": "https://bertrande.com/r/83beaeaf5e70",
       "source_page": "https://bertrande.com/en/ai/openrouter/openai--gpt-6.2-sol-pro/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-16/#openrouter--openai--gpt-6.2-sol-pro",
       "en": "https://bertrande.com/en/observatory/2026-11-16/#openrouter--openai--gpt-6.2-sol-pro"
@@ -273,8 +297,8 @@
       "service": "openrouter:tencent--hy4-flash",
       "date": "2026-11-16",
       "event": "listing",
-      "observed_at": "2026-12-08T05:08:31Z",
-      "evidence": "https://bertrande.com/r/382e6b6d159a",
+      "observed_at": "2026-12-15T05:14:17Z",
+      "evidence": "https://bertrande.com/r/6eac29ca2225",
       "source_page": "https://bertrande.com/en/ai/openrouter/tencent--hy4-flash/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-16/#openrouter--tencent--hy4-flash",
       "en": "https://bertrande.com/en/observatory/2026-11-16/#openrouter--tencent--hy4-flash"
@@ -333,8 +357,8 @@
       "service": "openrouter:google--gemini-4-carbon",
       "date": "2026-11-10",
       "event": "listing",
-      "observed_at": "2026-12-09T05:07:15Z",
-      "evidence": "https://bertrande.com/r/c278c1e9a1d2",
+      "observed_at": "2026-12-16T05:12:14Z",
+      "evidence": "https://bertrande.com/r/0787f7429b57",
       "source_page": "https://bertrande.com/en/ai/openrouter/google--gemini-4-carbon/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-09/#openrouter--google--gemini-4-carbon",
       "en": "https://bertrande.com/en/observatory/2026-11-09/#openrouter--google--gemini-4-carbon"
@@ -369,8 +393,8 @@
       "service": "openrouter:meta--muse-ember",
       "date": "2026-11-09",
       "event": "listing",
-      "observed_at": "2026-12-08T11:07:51Z",
-      "evidence": "https://bertrande.com/r/d672579d8d08",
+      "observed_at": "2026-12-15T11:15:52Z",
+      "evidence": "https://bertrande.com/r/07681665682a",
       "source_page": "https://bertrande.com/en/ai/openrouter/meta--muse-ember/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-09/#openrouter--meta--muse-ember",
       "en": "https://bertrande.com/en/observatory/2026-11-09/#openrouter--meta--muse-ember"
