@@ -6026,6 +6026,9 @@ baseten:deepseek-v41-flash-1017#price_output,,1.2,USD per 1M tokens
 baseten:deepseek-v41-flash-1017-fast#price_cache_read,,0.014,USD per 1M tokens
 baseten:deepseek-v41-flash-1017-fast#price_input,,0.6,USD per 1M tokens
 baseten:deepseek-v41-flash-1017-fast#price_output,,2.4,USD per 1M tokens
+baseten:deepseek-v41-flash-1214#price_cache_read,,0.005,USD per 1M tokens
+baseten:deepseek-v41-flash-1214#price_input,,0.25,USD per 1M tokens
+baseten:deepseek-v41-flash-1214#price_output,,1.0,USD per 1M tokens
 baseten:deepseek-v41-flash-fast#price_cache_read,,0.014,USD per 1M tokens
 baseten:deepseek-v41-flash-fast#price_input,,0.6,USD per 1M tokens
 baseten:deepseek-v41-flash-fast#price_output,,2.4,USD per 1M tokens
@@ -6098,6 +6101,8 @@ cerebras:gpt-oss-120b#supported_parameters,,"frequency_penalty, logit_bias, max_
 cerebras:inkling-2-small#capabilities,,"function_calling, json_mode, parallel_tool_calls, reasoning, response_format, streaming, structured_outputs, tool_choice, tools, vision",list
 cerebras:inkling-2-small#context_length,,262144.0,tokens
 cerebras:inkling-2-small#max_output_tokens,,40960.0,tokens
+cerebras:inkling-2-small#price_input,,0.19,USD per 1M tokens
+cerebras:inkling-2-small#price_output,,1.5,USD per 1M tokens
 cerebras:inkling-2-small#supported_parameters,,"frequency_penalty, logit_bias, logprobs, max_completion_tokens, presence_penalty, seed, stop, temperature, top_logprobs, top_p",list
 cerebras:moonshotai-kimi-k3#capabilities,,streaming,list
 cerebras:moonshotai-kimi-k3#context_length,,8192.0,tokens
@@ -6829,7 +6834,7 @@ deepinfra:thinkingmachines--inkling-2-small#context_length,,1048576.0,tokens
 deepinfra:thinkingmachines--inkling-2-small#price_input,,0.3,USD per 1M tokens
 deepinfra:thinkingmachines--inkling-2-small#price_output,,1.0,USD per 1M tokens
 deepinfra:thinkingmachines--inkling-2-small#rate_cache_read,,0.1,ratio of the input price
-deepinfra:thinkingmachines--inkling-2-small#rate_discount,,0.2,ratio of the standard price
+deepinfra:thinkingmachines--inkling-2-small#rate_discount,,0.1,ratio of the standard price
 deepinfra:thinkingmachines--inkling-small#context_length,,524288.0,tokens
 deepinfra:thinkingmachines--inkling-small#price_input,,0.45,USD per 1M tokens
 deepinfra:thinkingmachines--inkling-small#price_output,,1.2,USD per 1M tokens
@@ -7022,6 +7027,10 @@ fireworks_ai:minimax-m3p1-flash#context_length,,1048576.0,tokens
 fireworks_ai:minimax-m3p1-flash#price_cache_read,,0.015,USD per 1M tokens
 fireworks_ai:minimax-m3p1-flash#price_input,,0.15,USD per 1M tokens
 fireworks_ai:minimax-m3p1-flash#price_output,,0.6,USD per 1M tokens
+fireworks_ai:minimax-m4#context_length,,1048576.0,tokens
+fireworks_ai:minimax-m4#price_cache_read,,0.05,USD per 1M tokens
+fireworks_ai:minimax-m4#price_input,,0.8,USD per 1M tokens
+fireworks_ai:minimax-m4#price_output,,3.1,USD per 1M tokens
 fireworks_ai:muse-glimmer-30b#context_length,,131072.0,tokens
 fireworks_ai:muse-glimmer-30b#price_cache_read,,0.04,USD per 1M tokens
 fireworks_ai:muse-glimmer-30b#price_input,,0.35,USD per 1M tokens
@@ -7081,8 +7090,12 @@ google:gemini-2-5-flash#price_input@priority-tier--text---image---video,priority
 google:gemini-2-5-flash#price_input@text---image---video,text / image / video,0.3,USD per 1M tokens
 google:gemini-2-5-flash#price_output,,2.5,USD per 1M tokens
 google:gemini-2-5-flash#price_output@batch-tier,batch tier,1.25,USD per 1M tokens
+google:gemini-2-5-flash#price_output@batch-tier--thinking-tokens-included,batch tier; thinking tokens included,1.25,USD per 1M tokens
 google:gemini-2-5-flash#price_output@flex-tier,flex tier,1.25,USD per 1M tokens
+google:gemini-2-5-flash#price_output@flex-tier--thinking-tokens-included,flex tier; thinking tokens included,1.25,USD per 1M tokens
 google:gemini-2-5-flash#price_output@priority-tier,priority tier,4.5,USD per 1M tokens
+google:gemini-2-5-flash#price_output@priority-tier--thinking-tokens-included,priority tier; thinking tokens included,4.5,USD per 1M tokens
+google:gemini-2-5-flash#price_output@thinking-tokens-included,thinking tokens included,2.5,USD per 1M tokens
 google:gemini-2-5-flash-image-nano-banana#price_input@batch-tier--text---image,batch tier; text / image,0.15,USD per 1M tokens
 google:gemini-2-5-flash-image-nano-banana#price_input@flex-tier--text---image,flex tier; text / image,0.15,USD per 1M tokens
 google:gemini-2-5-flash-image-nano-banana#price_input@priority-tier--text---image,priority tier; text / image,0.54,USD per 1M tokens
@@ -7198,13 +7211,10 @@ google:gemini-3-5-flash-lite#price_input@batch-tier--text---image---video---audi
 google:gemini-3-5-flash-lite#price_input@flex-tier--text---image---video---audio,flex tier; text / image / video / audio,0.15,USD per 1M tokens
 google:gemini-3-5-flash-lite#price_input@priority-tier--text---image---video---audio,priority tier; text / image / video / audio,0.54,USD per 1M tokens
 google:gemini-3-5-flash-lite#price_input@text---image---video---audio,text / image / video / audio,0.3,USD per 1M tokens
-google:gemini-3-5-flash-lite#price_input@text---reference-image,text / reference image,1.5,USD per 1M tokens
 google:gemini-3-5-flash-lite#price_output,,2.5,USD per 1M tokens
 google:gemini-3-5-flash-lite#price_output@batch-tier,batch tier,1.25,USD per 1M tokens
 google:gemini-3-5-flash-lite#price_output@flex-tier,flex tier,1.25,USD per 1M tokens
 google:gemini-3-5-flash-lite#price_output@priority-tier,priority tier,4.5,USD per 1M tokens
-google:gemini-3-5-flash-lite#price_output@text,text,9.0,USD per 1M tokens
-google:gemini-3-5-flash-lite#price_output@video--audio-included,"video, audio included",17.5,USD per 1M tokens
 google:gemini-3-6-flash#price_cache_read,,0.075,USD per 1M tokens
 google:gemini-3-6-flash#price_cache_read@announced-from-january-1--2027,"announced from January 1, 2027",0.15,USD per 1M tokens
 google:gemini-3-6-flash#price_cache_read@batch-tier,batch tier,0.0375,USD per 1M tokens
@@ -7380,53 +7390,29 @@ google:gemini-3-pro-image-nano-banana-pro#price_output@priority-tier--images,pri
 google:gemini-3-pro-image-nano-banana-pro#price_output@priority-tier--text-and-thinking,priority tier; text and thinking,21.6,USD per 1M tokens
 google:gemini-3-pro-image-nano-banana-pro#price_output@text-and-thinking,text and thinking,12.0,USD per 1M tokens
 google:gemini-4-argon#price_cache_read@batch-tier--implicit-caching-only,batch tier; implicit caching only,0.1,USD per 1M tokens
-google:gemini-4-argon#price_cache_read@batch-tier--implicit-caching-only--announced-from-december-1,"batch tier; implicit caching only; announced from December 1, 2026",0.1,USD per 1M tokens
 google:gemini-4-argon#price_cache_read@flex-tier--implicit-caching-only,flex tier; implicit caching only,0.1,USD per 1M tokens
-google:gemini-4-argon#price_cache_read@flex-tier--implicit-caching-only--announced-from-december-1-,"flex tier; implicit caching only; announced from December 1, 2026",0.1,USD per 1M tokens
 google:gemini-4-argon#price_cache_read@implicit-caching-only,implicit caching only,0.2,USD per 1M tokens
-google:gemini-4-argon#price_cache_read@implicit-caching-only--announced-from-december-1--2026,"implicit caching only; announced from December 1, 2026",0.2,USD per 1M tokens
 google:gemini-4-argon#price_cache_read@priority-tier--implicit-caching-only,priority tier; implicit caching only,0.36,USD per 1M tokens
-google:gemini-4-argon#price_cache_read@priority-tier--implicit-caching-only--announced-from-decembe,"priority tier; implicit caching only; announced from December 1, 2026",0.36,USD per 1M tokens
 google:gemini-4-argon#price_input,,4.0,USD per 1M tokens
-google:gemini-4-argon#price_input@announced-from-december-1--2026,"announced from December 1, 2026",4.0,USD per 1M tokens
 google:gemini-4-argon#price_input@batch-tier,batch tier,2.0,USD per 1M tokens
-google:gemini-4-argon#price_input@batch-tier--announced-from-december-1--2026,"batch tier; announced from December 1, 2026",2.0,USD per 1M tokens
 google:gemini-4-argon#price_input@flex-tier,flex tier,2.0,USD per 1M tokens
-google:gemini-4-argon#price_input@flex-tier--announced-from-december-1--2026,"flex tier; announced from December 1, 2026",2.0,USD per 1M tokens
 google:gemini-4-argon#price_input@priority-tier,priority tier,7.2,USD per 1M tokens
-google:gemini-4-argon#price_input@priority-tier--announced-from-december-1--2026,"priority tier; announced from December 1, 2026",7.2,USD per 1M tokens
 google:gemini-4-argon#price_output,,20.0,USD per 1M tokens
-google:gemini-4-argon#price_output@announced-from-december-1--2026,"announced from December 1, 2026",20.0,USD per 1M tokens
 google:gemini-4-argon#price_output@batch-tier,batch tier,10.0,USD per 1M tokens
-google:gemini-4-argon#price_output@batch-tier--announced-from-december-1--2026,"batch tier; announced from December 1, 2026",10.0,USD per 1M tokens
 google:gemini-4-argon#price_output@flex-tier,flex tier,10.0,USD per 1M tokens
-google:gemini-4-argon#price_output@flex-tier--announced-from-december-1--2026,"flex tier; announced from December 1, 2026",10.0,USD per 1M tokens
 google:gemini-4-argon#price_output@priority-tier,priority tier,36.0,USD per 1M tokens
-google:gemini-4-argon#price_output@priority-tier--announced-from-december-1--2026,"priority tier; announced from December 1, 2026",36.0,USD per 1M tokens
 google:gemini-4-carbon#price_cache_read@batch-tier--implicit-caching-only,batch tier; implicit caching only,0.1,USD per 1M tokens
-google:gemini-4-carbon#price_cache_read@batch-tier--implicit-caching-only--announced-from-december-1,"batch tier; implicit caching only; announced from December 1, 2026",0.1,USD per 1M tokens
 google:gemini-4-carbon#price_cache_read@flex-tier--implicit-caching-only,flex tier; implicit caching only,0.1,USD per 1M tokens
-google:gemini-4-carbon#price_cache_read@flex-tier--implicit-caching-only--announced-from-december-1-,"flex tier; implicit caching only; announced from December 1, 2026",0.1,USD per 1M tokens
 google:gemini-4-carbon#price_cache_read@implicit-caching-only,implicit caching only,0.2,USD per 1M tokens
-google:gemini-4-carbon#price_cache_read@implicit-caching-only--announced-from-december-1--2026,"implicit caching only; announced from December 1, 2026",0.2,USD per 1M tokens
 google:gemini-4-carbon#price_cache_read@priority-tier--implicit-caching-only,priority tier; implicit caching only,0.36,USD per 1M tokens
-google:gemini-4-carbon#price_cache_read@priority-tier--implicit-caching-only--announced-from-decembe,"priority tier; implicit caching only; announced from December 1, 2026",0.36,USD per 1M tokens
 google:gemini-4-carbon#price_input,,4.0,USD per 1M tokens
-google:gemini-4-carbon#price_input@announced-from-december-1--2026,"announced from December 1, 2026",4.0,USD per 1M tokens
 google:gemini-4-carbon#price_input@batch-tier,batch tier,2.0,USD per 1M tokens
-google:gemini-4-carbon#price_input@batch-tier--announced-from-december-1--2026,"batch tier; announced from December 1, 2026",2.0,USD per 1M tokens
 google:gemini-4-carbon#price_input@flex-tier,flex tier,2.0,USD per 1M tokens
-google:gemini-4-carbon#price_input@flex-tier--announced-from-december-1--2026,"flex tier; announced from December 1, 2026",2.0,USD per 1M tokens
 google:gemini-4-carbon#price_input@priority-tier,priority tier,7.2,USD per 1M tokens
-google:gemini-4-carbon#price_input@priority-tier--announced-from-december-1--2026,"priority tier; announced from December 1, 2026",7.2,USD per 1M tokens
 google:gemini-4-carbon#price_output,,20.0,USD per 1M tokens
-google:gemini-4-carbon#price_output@announced-from-december-1--2026,"announced from December 1, 2026",20.0,USD per 1M tokens
 google:gemini-4-carbon#price_output@batch-tier,batch tier,10.0,USD per 1M tokens
-google:gemini-4-carbon#price_output@batch-tier--announced-from-december-1--2026,"batch tier; announced from December 1, 2026",10.0,USD per 1M tokens
 google:gemini-4-carbon#price_output@flex-tier,flex tier,10.0,USD per 1M tokens
-google:gemini-4-carbon#price_output@flex-tier--announced-from-december-1--2026,"flex tier; announced from December 1, 2026",10.0,USD per 1M tokens
 google:gemini-4-carbon#price_output@priority-tier,priority tier,36.0,USD per 1M tokens
-google:gemini-4-carbon#price_output@priority-tier--announced-from-december-1--2026,"priority tier; announced from December 1, 2026",36.0,USD per 1M tokens
 google:gemini-4-hydrogen#price_cache_read@batch-tier--implicit-caching-only,batch tier; implicit caching only,0.0375,USD per 1M tokens
 google:gemini-4-hydrogen#price_cache_read@flex-tier--implicit-caching-only,flex tier; implicit caching only,0.0375,USD per 1M tokens
 google:gemini-4-hydrogen#price_cache_read@implicit-caching-only,implicit caching only,0.075,USD per 1M tokens
@@ -7455,6 +7441,11 @@ google:gemini-4-neon#price_output@flex-tier,flex tier,7.5,USD per 1M tokens
 google:gemini-4-neon#price_output@priority-tier,priority tier,27.0,USD per 1M tokens
 google:gemini-embedding#price_input,,0.15,USD per 1M tokens
 google:gemini-embedding#price_input@batch-tier,batch tier,0.075,USD per 1M tokens
+google:gemini-live-1#price_cache_read@audio,audio,0.15,USD per 1M tokens
+google:gemini-live-1#price_cache_read@image-video,image/video,0.05,USD per 1M tokens
+google:gemini-live-1#price_cache_read@text,text,0.0375,USD per 1M tokens
+google:gemini-live-1#price_input@text,text,0.75,USD per 1M tokens
+google:gemini-live-1#price_output@text,text,4.5,USD per 1M tokens
 google:gemini-nano-banana-2-1#price_input@batch-tier--text-image-video,batch tier; text/image/video,0.75,USD per 1M tokens
 google:gemini-nano-banana-2-1#price_input@text-image-video,text/image/video,1.5,USD per 1M tokens
 google:gemini-nano-banana-2-1#price_output@batch-tier--images,batch tier; images,15.0,USD per 1M tokens
@@ -7506,6 +7497,9 @@ google:gemini-robotics-er-2-preview#price_output@batch-tier--announced-from-janu
 google:gemini-robotics-er-2-streaming-preview#price_input@text---image---video---audio,text / image / video / audio,1.0,USD per 1M tokens
 google:gemini-robotics-er-2-streaming-preview#price_output,,5.0,USD per 1M tokens
 google:gemini-robotics-er-2-streaming-preview#price_output@announced-from-january-1--2027,"announced from January 1, 2027",10.0,USD per 1M tokens
+google:genie-4#price_input@text---reference-image,text / reference image,1.5,USD per 1M tokens
+google:genie-4#price_output@text,text,9.0,USD per 1M tokens
+google:genie-4#price_output@video--audio-included,"video, audio included",17.5,USD per 1M tokens
 groq:canopylabs--orpheus-arabic-saudi#context_length,,4000.0,tokens
 groq:canopylabs--orpheus-arabic-saudi#max_output_tokens,,50000.0,tokens
 groq:canopylabs--orpheus-arabic-saudi#price_per_1m_characters,,40.0,USD per 1M characters
@@ -9235,6 +9229,13 @@ novita:zai-org--glm-5.3-p#output_modalities,,text,list
 novita:zai-org--glm-5.3-p#price_cache_read,,0.26,USD per 1M tokens
 novita:zai-org--glm-5.3-p#price_input,,1.4,USD per 1M tokens
 novita:zai-org--glm-5.3-p#price_output,,4.4,USD per 1M tokens
+novita:zai-org--glm-5.4#context_length,,1048576.0,tokens
+novita:zai-org--glm-5.4#input_modalities,,"image, text, video",list
+novita:zai-org--glm-5.4#max_output_tokens,,131072.0,tokens
+novita:zai-org--glm-5.4#output_modalities,,text,list
+novita:zai-org--glm-5.4#price_cache_read,,0.26,USD per 1M tokens
+novita:zai-org--glm-5.4#price_input,,1.4,USD per 1M tokens
+novita:zai-org--glm-5.4#price_output,,4.4,USD per 1M tokens
 novita:zai-org--glm-5v-turbo#context_length,,204800.0,tokens
 novita:zai-org--glm-5v-turbo#input_modalities,,"image, text, video",list
 novita:zai-org--glm-5v-turbo#max_output_tokens,,131072.0,tokens
@@ -10805,9 +10806,9 @@ openrouter:deepseek--deepseek-v4-pro#context_length,,1048576.0,tokens
 openrouter:deepseek--deepseek-v4-pro#input_modalities,,text,list
 openrouter:deepseek--deepseek-v4-pro#max_output_tokens,,393216.0,tokens
 openrouter:deepseek--deepseek-v4-pro#output_modalities,,text,list
-openrouter:deepseek--deepseek-v4-pro#price_cache_read,,0.23,USD per 1M tokens
-openrouter:deepseek--deepseek-v4-pro#price_input,,0.50038,USD per 1M tokens
-openrouter:deepseek--deepseek-v4-pro#price_output,,1.5027,USD per 1M tokens
+openrouter:deepseek--deepseek-v4-pro#price_cache_read,,0.2,USD per 1M tokens
+openrouter:deepseek--deepseek-v4-pro#price_input,,0.888188,USD per 1M tokens
+openrouter:deepseek--deepseek-v4-pro#price_output,,1.5082,USD per 1M tokens
 openrouter:deepseek--deepseek-v4-pro#released_at,,2026-04-24,date
 openrouter:deepseek--deepseek-v4-pro#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_completion_tokens, max_tokens, min_p, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:deepseek--deepseek-v4-pro-0813#context_length,,1048576.0,tokens
@@ -10889,21 +10890,21 @@ openrouter:deepseek--deepseek-v4.1-flash-1214#context_length,,1048576.0,tokens
 openrouter:deepseek--deepseek-v4.1-flash-1214#input_modalities,,"image, text",list
 openrouter:deepseek--deepseek-v4.1-flash-1214#max_output_tokens,,393216.0,tokens
 openrouter:deepseek--deepseek-v4.1-flash-1214#output_modalities,,text,list
-openrouter:deepseek--deepseek-v4.1-flash-1214#price_cache_read,,0.003,USD per 1M tokens
+openrouter:deepseek--deepseek-v4.1-flash-1214#price_cache_read,,0.009,USD per 1M tokens
 openrouter:deepseek--deepseek-v4.1-flash-1214#price_cache_read@weekdays-01-00-to-04-00-utc--weekdays-06-00-to-10-00-utc,weekdays 01:00 to 04:00 UTC; weekdays 06:00 to 10:00 UTC,0.006,USD per 1M tokens
-openrouter:deepseek--deepseek-v4.1-flash-1214#price_input,,0.15,USD per 1M tokens
+openrouter:deepseek--deepseek-v4.1-flash-1214#price_input,,0.034,USD per 1M tokens
 openrouter:deepseek--deepseek-v4.1-flash-1214#price_input@weekdays-01-00-to-04-00-utc--weekdays-06-00-to-10-00-utc,weekdays 01:00 to 04:00 UTC; weekdays 06:00 to 10:00 UTC,0.3,USD per 1M tokens
-openrouter:deepseek--deepseek-v4.1-flash-1214#price_output,,0.6,USD per 1M tokens
+openrouter:deepseek--deepseek-v4.1-flash-1214#price_output,,0.46,USD per 1M tokens
 openrouter:deepseek--deepseek-v4.1-flash-1214#price_output@weekdays-01-00-to-04-00-utc--weekdays-06-00-to-10-00-utc,weekdays 01:00 to 04:00 UTC; weekdays 06:00 to 10:00 UTC,1.2,USD per 1M tokens
 openrouter:deepseek--deepseek-v4.1-flash-1214#released_at,,2026-12-14,date
 openrouter:deepseek--deepseek-v4.1-flash-1214#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_completion_tokens, max_tokens, min_p, parallel_tool_calls, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, strict_tool_schemas, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:deepseek--deepseek-v4.1-flash-1214:batch#context_length,,1048576.0,tokens
 openrouter:deepseek--deepseek-v4.1-flash-1214:batch#input_modalities,,"image, text",list
-openrouter:deepseek--deepseek-v4.1-flash-1214:batch#max_output_tokens,,943718.0,tokens
+openrouter:deepseek--deepseek-v4.1-flash-1214:batch#max_output_tokens,,384000.0,tokens
 openrouter:deepseek--deepseek-v4.1-flash-1214:batch#output_modalities,,text,list
-openrouter:deepseek--deepseek-v4.1-flash-1214:batch#price_cache_read,,0.002,USD per 1M tokens
+openrouter:deepseek--deepseek-v4.1-flash-1214:batch#price_cache_read,,0.0,USD per 1M tokens
 openrouter:deepseek--deepseek-v4.1-flash-1214:batch#price_input,,0.05,USD per 1M tokens
-openrouter:deepseek--deepseek-v4.1-flash-1214:batch#price_output,,0.2,USD per 1M tokens
+openrouter:deepseek--deepseek-v4.1-flash-1214:batch#price_output,,0.15,USD per 1M tokens
 openrouter:deepseek--deepseek-v4.1-flash-1214:batch#released_at,,2026-12-14,date
 openrouter:deepseek--deepseek-v4.1-flash-1214:batch#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, max_tokens, min_p, presence_penalty, reasoning, reasoning_effort, repetition_penalty, seed, stop, temperature, top_k, top_p",list
 openrouter:deepseek--deepseek-v4.1-flash:batch#context_length,,1048576.0,tokens
@@ -11548,6 +11549,14 @@ openrouter:google--lyria-3-pro-preview#price_input,,0.0,USD per 1M tokens
 openrouter:google--lyria-3-pro-preview#price_output,,0.0,USD per 1M tokens
 openrouter:google--lyria-3-pro-preview#released_at,,2026-03-30,date
 openrouter:google--lyria-3-pro-preview#supported_parameters,,"max_tokens, response_format, seed, temperature, top_p",list
+openrouter:google--lyria-4#context_length,,1048576.0,tokens
+openrouter:google--lyria-4#input_modalities,,"audio, text",list
+openrouter:google--lyria-4#max_output_tokens,,65536.0,tokens
+openrouter:google--lyria-4#output_modalities,,"audio, text",list
+openrouter:google--lyria-4#price_input,,0.0,USD per 1M tokens
+openrouter:google--lyria-4#price_output,,0.0,USD per 1M tokens
+openrouter:google--lyria-4#released_at,,2026-12-15,date
+openrouter:google--lyria-4#supported_parameters,,"max_tokens, response_format, seed, temperature, top_p",list
 openrouter:gryphe--mythomax-l2-13b#context_length,,4096.0,tokens
 openrouter:gryphe--mythomax-l2-13b#input_modalities,,text,list
 openrouter:gryphe--mythomax-l2-13b#max_output_tokens,,3686.0,tokens
@@ -11754,8 +11763,8 @@ openrouter:juice--juice-1#context_length,,32000.0,tokens
 openrouter:juice--juice-1#input_modalities,,"image, text",list
 openrouter:juice--juice-1#max_output_tokens,,28800.0,tokens
 openrouter:juice--juice-1#output_modalities,,text,list
-openrouter:juice--juice-1#price_input,,4.0,USD per 1M tokens
-openrouter:juice--juice-1#price_output,,22.0,USD per 1M tokens
+openrouter:juice--juice-1#price_input,,3.2,USD per 1M tokens
+openrouter:juice--juice-1#price_output,,17.6,USD per 1M tokens
 openrouter:juice--juice-1#released_at,,2026-12-15,date
 openrouter:kt--midm-k-3.0-pro#context_length,,261795.0,tokens
 openrouter:kt--midm-k-3.0-pro#input_modalities,,text,list
@@ -11864,6 +11873,15 @@ openrouter:meta--muse-ember#price_input,,0.1,USD per 1M tokens
 openrouter:meta--muse-ember#price_output,,0.5,USD per 1M tokens
 openrouter:meta--muse-ember#released_at,,2026-11-09,date
 openrouter:meta--muse-ember#supported_parameters,,"include_reasoning, max_tokens, reasoning, reasoning_effort, repetition_penalty, response_format, seed, structured_outputs, temperature, tool_choice, tools, top_k, top_p",list
+openrouter:meta--muse-ember-1.1#context_length,,1048576.0,tokens
+openrouter:meta--muse-ember-1.1#input_modalities,,"audio, file, image, text, video",list
+openrouter:meta--muse-ember-1.1#max_output_tokens,,943718.0,tokens
+openrouter:meta--muse-ember-1.1#output_modalities,,text,list
+openrouter:meta--muse-ember-1.1#price_cache_read,,0.002,USD per 1M tokens
+openrouter:meta--muse-ember-1.1#price_input,,0.07,USD per 1M tokens
+openrouter:meta--muse-ember-1.1#price_output,,0.35,USD per 1M tokens
+openrouter:meta--muse-ember-1.1#released_at,,2026-12-08,date
+openrouter:meta--muse-ember-1.1#supported_parameters,,"include_reasoning, max_tokens, reasoning, reasoning_effort, repetition_penalty, response_format, seed, structured_outputs, temperature, tool_choice, tools, top_k, top_p",list
 openrouter:meta--muse-ember-1.1:free#context_length,,1048576.0,tokens
 openrouter:meta--muse-ember-1.1:free#input_modalities,,"audio, file, image, text, video",list
 openrouter:meta--muse-ember-1.1:free#max_output_tokens,,524288.0,tokens
@@ -12457,7 +12475,7 @@ openrouter:moonshotai--kimi-k2.5#price_cache_read,,0.15,USD per 1M tokens
 openrouter:moonshotai--kimi-k2.5#price_input,,0.5,USD per 1M tokens
 openrouter:moonshotai--kimi-k2.5#price_output,,2.5,USD per 1M tokens
 openrouter:moonshotai--kimi-k2.5#released_at,,2026-01-27,date
-openrouter:moonshotai--kimi-k2.5#supported_parameters,,"frequency_penalty, include_reasoning, max_tokens, reasoning, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_p",list
+openrouter:moonshotai--kimi-k2.5#supported_parameters,,"frequency_penalty, include_reasoning, max_completion_tokens, max_tokens, reasoning, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_p",list
 openrouter:moonshotai--kimi-k2.6#context_length,,262144.0,tokens
 openrouter:moonshotai--kimi-k2.6#input_modalities,,"image, text",list
 openrouter:moonshotai--kimi-k2.6#max_output_tokens,,235929.0,tokens
@@ -12466,7 +12484,7 @@ openrouter:moonshotai--kimi-k2.6#price_cache_read,,0.15,USD per 1M tokens
 openrouter:moonshotai--kimi-k2.6#price_input,,0.65,USD per 1M tokens
 openrouter:moonshotai--kimi-k2.6#price_output,,3.41,USD per 1M tokens
 openrouter:moonshotai--kimi-k2.6#released_at,,2026-04-20,date
-openrouter:moonshotai--kimi-k2.6#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, parallel_tool_calls, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
+openrouter:moonshotai--kimi-k2.6#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_completion_tokens, max_tokens, min_p, parallel_tool_calls, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:moonshotai--kimi-k2.7-code#context_length,,262144.0,tokens
 openrouter:moonshotai--kimi-k2.7-code#input_modalities,,"image, text",list
 openrouter:moonshotai--kimi-k2.7-code#max_output_tokens,,235929.0,tokens
@@ -12475,7 +12493,7 @@ openrouter:moonshotai--kimi-k2.7-code#price_cache_read,,0.15,USD per 1M tokens
 openrouter:moonshotai--kimi-k2.7-code#price_input,,0.63,USD per 1M tokens
 openrouter:moonshotai--kimi-k2.7-code#price_output,,3.5,USD per 1M tokens
 openrouter:moonshotai--kimi-k2.7-code#released_at,,2026-06-12,date
-openrouter:moonshotai--kimi-k2.7-code#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, parallel_tool_calls, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
+openrouter:moonshotai--kimi-k2.7-code#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_completion_tokens, max_tokens, parallel_tool_calls, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:moonshotai--kimi-k2.7-code:batch#context_length,,262144.0,tokens
 openrouter:moonshotai--kimi-k2.7-code:batch#input_modalities,,"image, text",list
 openrouter:moonshotai--kimi-k2.7-code:batch#max_output_tokens,,235929.0,tokens
@@ -12502,7 +12520,7 @@ openrouter:moonshotai--kimi-k3.1-pro#price_cache_read,,0.18,USD per 1M tokens
 openrouter:moonshotai--kimi-k3.1-pro#price_input,,0.21,USD per 1M tokens
 openrouter:moonshotai--kimi-k3.1-pro#price_output,,8.1,USD per 1M tokens
 openrouter:moonshotai--kimi-k3.1-pro#released_at,,2026-10-23,date
-openrouter:moonshotai--kimi-k3.1-pro#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, parallel_tool_calls, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
+openrouter:moonshotai--kimi-k3.1-pro#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_completion_tokens, max_tokens, min_p, parallel_tool_calls, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:moonshotai--kimi-k3.1-pro:batch#context_length,,1048576.0,tokens
 openrouter:moonshotai--kimi-k3.1-pro:batch#input_modalities,,"image, text, video",list
 openrouter:moonshotai--kimi-k3.1-pro:batch#max_output_tokens,,943718.0,tokens
@@ -12692,11 +12710,11 @@ openrouter:nvidia--nemotron-3-super-120b-a12b:free#released_at,,2026-03-11,date
 openrouter:nvidia--nemotron-3-super-120b-a12b:free#supported_parameters,,"include_reasoning, max_tokens, reasoning, reasoning_effort, response_format, seed, structured_outputs, temperature, tool_choice, tools, top_p",list
 openrouter:nvidia--nemotron-3-ultra-550b-a55b#context_length,,262144.0,tokens
 openrouter:nvidia--nemotron-3-ultra-550b-a55b#input_modalities,,text,list
-openrouter:nvidia--nemotron-3-ultra-550b-a55b#max_output_tokens,,16384.0,tokens
+openrouter:nvidia--nemotron-3-ultra-550b-a55b#max_output_tokens,,235929.0,tokens
 openrouter:nvidia--nemotron-3-ultra-550b-a55b#output_modalities,,text,list
-openrouter:nvidia--nemotron-3-ultra-550b-a55b#price_cache_read,,0.1,USD per 1M tokens
-openrouter:nvidia--nemotron-3-ultra-550b-a55b#price_input,,0.5,USD per 1M tokens
-openrouter:nvidia--nemotron-3-ultra-550b-a55b#price_output,,2.2,USD per 1M tokens
+openrouter:nvidia--nemotron-3-ultra-550b-a55b#price_cache_read,,0.06,USD per 1M tokens
+openrouter:nvidia--nemotron-3-ultra-550b-a55b#price_input,,0.3,USD per 1M tokens
+openrouter:nvidia--nemotron-3-ultra-550b-a55b#price_output,,1.2,USD per 1M tokens
 openrouter:nvidia--nemotron-3-ultra-550b-a55b#released_at,,2026-06-04,date
 openrouter:nvidia--nemotron-3-ultra-550b-a55b#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:nvidia--nemotron-3-ultra-550b-a55b:batch#context_length,,512288.0,tokens
@@ -13890,7 +13908,7 @@ openrouter:openai--gpt-6.3-astra#price_input@prompts-over-272-000-tokens,prompts
 openrouter:openai--gpt-6.3-astra#price_output,,40.0,USD per 1M tokens
 openrouter:openai--gpt-6.3-astra#price_output@prompts-over-272-000-tokens,prompts over 272 000 tokens,60.0,USD per 1M tokens
 openrouter:openai--gpt-6.3-astra#released_at,,2026-12-11,date
-openrouter:openai--gpt-6.3-astra#supported_parameters,,"include_reasoning, max_tokens, reasoning, reasoning_effort, response_format, seed, structured_outputs, tool_choice, tools, verbosity",list
+openrouter:openai--gpt-6.3-astra#supported_parameters,,"include_reasoning, max_completion_tokens, max_tokens, reasoning, reasoning_effort, response_format, seed, structured_outputs, tool_choice, tools, verbosity",list
 openrouter:openai--gpt-6.3-astra:batch#context_length,,1050000.0,tokens
 openrouter:openai--gpt-6.3-astra:batch#input_modalities,,"audio, file, image, text",list
 openrouter:openai--gpt-6.3-astra:batch#max_output_tokens,,128000.0,tokens
@@ -14159,7 +14177,7 @@ openrouter:particle-ai--particle-1#price_cache_read,,0.03,USD per 1M tokens
 openrouter:particle-ai--particle-1#price_input,,0.07,USD per 1M tokens
 openrouter:particle-ai--particle-1#price_output,,0.5,USD per 1M tokens
 openrouter:particle-ai--particle-1#released_at,,2026-10-28,date
-openrouter:particle-ai--particle-1#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
+openrouter:particle-ai--particle-1#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, parallel_tool_calls, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:particle-ai--particle-1:free#context_length,,1048576.0,tokens
 openrouter:particle-ai--particle-1:free#input_modalities,,"image, text",list
 openrouter:particle-ai--particle-1:free#max_output_tokens,,943718.0,tokens
@@ -14506,10 +14524,10 @@ openrouter:qwen--qwen3-max-thinking#released_at,,2026-02-09,date
 openrouter:qwen--qwen3-max-thinking#supported_parameters,,"frequency_penalty, include_reasoning, logprobs, max_tokens, presence_penalty, reasoning, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:qwen--qwen3-next-80b-a3b-instruct#context_length,,262144.0,tokens
 openrouter:qwen--qwen3-next-80b-a3b-instruct#input_modalities,,text,list
-openrouter:qwen--qwen3-next-80b-a3b-instruct#max_output_tokens,,16384.0,tokens
+openrouter:qwen--qwen3-next-80b-a3b-instruct#max_output_tokens,,235929.0,tokens
 openrouter:qwen--qwen3-next-80b-a3b-instruct#output_modalities,,text,list
 openrouter:qwen--qwen3-next-80b-a3b-instruct#price_cache_read,,0.07,USD per 1M tokens
-openrouter:qwen--qwen3-next-80b-a3b-instruct#price_input,,0.09,USD per 1M tokens
+openrouter:qwen--qwen3-next-80b-a3b-instruct#price_input,,0.1,USD per 1M tokens
 openrouter:qwen--qwen3-next-80b-a3b-instruct#price_output,,1.1,USD per 1M tokens
 openrouter:qwen--qwen3-next-80b-a3b-instruct#released_at,,2025-09-11,date
 openrouter:qwen--qwen3-next-80b-a3b-instruct#supported_parameters,,"frequency_penalty, logit_bias, logprobs, max_tokens, min_p, presence_penalty, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
@@ -14523,11 +14541,11 @@ openrouter:qwen--qwen3-next-80b-a3b-thinking#released_at,,2025-09-11,date
 openrouter:qwen--qwen3-next-80b-a3b-thinking#supported_parameters,,"frequency_penalty, include_reasoning, logprobs, max_tokens, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:qwen--qwen3-vl-235b-a22b-instruct#context_length,,262144.0,tokens
 openrouter:qwen--qwen3-vl-235b-a22b-instruct#input_modalities,,"image, text",list
-openrouter:qwen--qwen3-vl-235b-a22b-instruct#max_output_tokens,,16384.0,tokens
+openrouter:qwen--qwen3-vl-235b-a22b-instruct#max_output_tokens,,32768.0,tokens
 openrouter:qwen--qwen3-vl-235b-a22b-instruct#output_modalities,,text,list
-openrouter:qwen--qwen3-vl-235b-a22b-instruct#price_cache_read,,0.11,USD per 1M tokens
-openrouter:qwen--qwen3-vl-235b-a22b-instruct#price_input,,0.2,USD per 1M tokens
-openrouter:qwen--qwen3-vl-235b-a22b-instruct#price_output,,0.88,USD per 1M tokens
+openrouter:qwen--qwen3-vl-235b-a22b-instruct#price_cache_read,,0.1,USD per 1M tokens
+openrouter:qwen--qwen3-vl-235b-a22b-instruct#price_input,,0.21,USD per 1M tokens
+openrouter:qwen--qwen3-vl-235b-a22b-instruct#price_output,,1.9,USD per 1M tokens
 openrouter:qwen--qwen3-vl-235b-a22b-instruct#released_at,,2025-09-23,date
 openrouter:qwen--qwen3-vl-235b-a22b-instruct#supported_parameters,,"frequency_penalty, logit_bias, logprobs, max_tokens, min_p, presence_penalty, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:qwen--qwen3-vl-235b-a22b-thinking#context_length,,131072.0,tokens
@@ -14607,20 +14625,20 @@ openrouter:qwen--qwen3.5-27b:tee#released_at,,2026-02-25,date
 openrouter:qwen--qwen3.5-27b:tee#supported_parameters,,"frequency_penalty, include_reasoning, logprobs, max_tokens, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:qwen--qwen3.5-35b-a3b#context_length,,262144.0,tokens
 openrouter:qwen--qwen3.5-35b-a3b#input_modalities,,"image, text, video",list
-openrouter:qwen--qwen3.5-35b-a3b#max_output_tokens,,235929.0,tokens
+openrouter:qwen--qwen3.5-35b-a3b#max_output_tokens,,131072.0,tokens
 openrouter:qwen--qwen3.5-35b-a3b#output_modalities,,text,list
-openrouter:qwen--qwen3.5-35b-a3b#price_cache_read,,0.05,USD per 1M tokens
-openrouter:qwen--qwen3.5-35b-a3b#price_input,,0.15,USD per 1M tokens
-openrouter:qwen--qwen3.5-35b-a3b#price_output,,1.0,USD per 1M tokens
+openrouter:qwen--qwen3.5-35b-a3b#price_cache_read,,0.0325,USD per 1M tokens
+openrouter:qwen--qwen3.5-35b-a3b#price_input,,0.065,USD per 1M tokens
+openrouter:qwen--qwen3.5-35b-a3b#price_output,,0.75,USD per 1M tokens
 openrouter:qwen--qwen3.5-35b-a3b#released_at,,2026-02-25,date
 openrouter:qwen--qwen3.5-35b-a3b#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:qwen--qwen3.5-397b-a17b#context_length,,262144.0,tokens
 openrouter:qwen--qwen3.5-397b-a17b#input_modalities,,"image, text, video",list
-openrouter:qwen--qwen3.5-397b-a17b#max_output_tokens,,64000.0,tokens
+openrouter:qwen--qwen3.5-397b-a17b#max_output_tokens,,81920.0,tokens
 openrouter:qwen--qwen3.5-397b-a17b#output_modalities,,text,list
-openrouter:qwen--qwen3.5-397b-a17b#price_cache_read,,0.12,USD per 1M tokens
-openrouter:qwen--qwen3.5-397b-a17b#price_input,,0.6,USD per 1M tokens
-openrouter:qwen--qwen3.5-397b-a17b#price_output,,3.6,USD per 1M tokens
+openrouter:qwen--qwen3.5-397b-a17b#price_cache_read,,0.22,USD per 1M tokens
+openrouter:qwen--qwen3.5-397b-a17b#price_input,,0.45,USD per 1M tokens
+openrouter:qwen--qwen3.5-397b-a17b#price_output,,3.0,USD per 1M tokens
 openrouter:qwen--qwen3.5-397b-a17b#released_at,,2026-02-16,date
 openrouter:qwen--qwen3.5-397b-a17b#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:qwen--qwen3.5-9b#context_length,,262144.0,tokens
@@ -14692,9 +14710,9 @@ openrouter:qwen--qwen3.6-35b-a3b#context_length,,262144.0,tokens
 openrouter:qwen--qwen3.6-35b-a3b#input_modalities,,"image, text, video",list
 openrouter:qwen--qwen3.6-35b-a3b#max_output_tokens,,65536.0,tokens
 openrouter:qwen--qwen3.6-35b-a3b#output_modalities,,text,list
-openrouter:qwen--qwen3.6-35b-a3b#price_cache_read,,0.105,USD per 1M tokens
-openrouter:qwen--qwen3.6-35b-a3b#price_input,,0.117,USD per 1M tokens
-openrouter:qwen--qwen3.6-35b-a3b#price_output,,0.878,USD per 1M tokens
+openrouter:qwen--qwen3.6-35b-a3b#price_cache_read,,0.108,USD per 1M tokens
+openrouter:qwen--qwen3.6-35b-a3b#price_input,,0.12,USD per 1M tokens
+openrouter:qwen--qwen3.6-35b-a3b#price_output,,0.9,USD per 1M tokens
 openrouter:qwen--qwen3.6-35b-a3b#released_at,,2026-04-27,date
 openrouter:qwen--qwen3.6-35b-a3b#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_completion_tokens, max_tokens, min_p, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:qwen--qwen3.6-flash#context_length,,1000000.0,tokens
@@ -14960,7 +14978,7 @@ openrouter:reflection--beam-1.0-501b-a23b#input_modalities,,text,list
 openrouter:reflection--beam-1.0-501b-a23b#max_output_tokens,,943718.0,tokens
 openrouter:reflection--beam-1.0-501b-a23b#output_modalities,,text,list
 openrouter:reflection--beam-1.0-501b-a23b#price_cache_read,,0.04,USD per 1M tokens
-openrouter:reflection--beam-1.0-501b-a23b#price_input,,0.3,USD per 1M tokens
+openrouter:reflection--beam-1.0-501b-a23b#price_input,,0.26,USD per 1M tokens
 openrouter:reflection--beam-1.0-501b-a23b#price_output,,1.0,USD per 1M tokens
 openrouter:reflection--beam-1.0-501b-a23b#released_at,,2026-10-16,date
 openrouter:reflection--beam-1.0-501b-a23b#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
@@ -15307,7 +15325,7 @@ openrouter:thinkingmachines--inkling#price_cache_read,,0.27,USD per 1M tokens
 openrouter:thinkingmachines--inkling#price_input,,1.2,USD per 1M tokens
 openrouter:thinkingmachines--inkling#price_output,,5.0,USD per 1M tokens
 openrouter:thinkingmachines--inkling#released_at,,2026-07-17,date
-openrouter:thinkingmachines--inkling#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, presence_penalty, reasoning, reasoning_effort, repetition_penalty, stop, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
+openrouter:thinkingmachines--inkling#supported_parameters,,"include_reasoning, max_tokens, reasoning, reasoning_effort, stop, temperature, tool_choice, tools, top_p",list
 openrouter:thinkingmachines--inkling-2-mini#context_length,,1048576.0,tokens
 openrouter:thinkingmachines--inkling-2-mini#input_modalities,,"image, text",list
 openrouter:thinkingmachines--inkling-2-mini#max_output_tokens,,943718.0,tokens
@@ -15766,9 +15784,9 @@ openrouter:z-ai--glm-5.1#context_length,,204800.0,tokens
 openrouter:z-ai--glm-5.1#input_modalities,,text,list
 openrouter:z-ai--glm-5.1#max_output_tokens,,131072.0,tokens
 openrouter:z-ai--glm-5.1#output_modalities,,text,list
-openrouter:z-ai--glm-5.1#price_cache_read,,0.17446,USD per 1M tokens
-openrouter:z-ai--glm-5.1#price_input,,0.9394,USD per 1M tokens
-openrouter:z-ai--glm-5.1#price_output,,2.9524,USD per 1M tokens
+openrouter:z-ai--glm-5.1#price_cache_read,,0.26,USD per 1M tokens
+openrouter:z-ai--glm-5.1#price_input,,1.4,USD per 1M tokens
+openrouter:z-ai--glm-5.1#price_output,,4.4,USD per 1M tokens
 openrouter:z-ai--glm-5.1#released_at,,2026-04-07,date
 openrouter:z-ai--glm-5.1#supported_parameters,,"frequency_penalty, include_reasoning, logprobs, max_tokens, presence_penalty, reasoning, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:z-ai--glm-5.1:tee#context_length,,202752.0,tokens
@@ -15961,13 +15979,13 @@ openrouter:~deepseek--deepseek-flash-latest#context_length,,1048576.0,tokens
 openrouter:~deepseek--deepseek-flash-latest#input_modalities,,"image, text",list
 openrouter:~deepseek--deepseek-flash-latest#max_output_tokens,,393216.0,tokens
 openrouter:~deepseek--deepseek-flash-latest#output_modalities,,text,list
-openrouter:~deepseek--deepseek-flash-latest#price_cache_read,,0.003,USD per 1M tokens
+openrouter:~deepseek--deepseek-flash-latest#price_cache_read,,0.009,USD per 1M tokens
 openrouter:~deepseek--deepseek-flash-latest#price_cache_read@00-00-to-14-00-utc, 00:00 to 14:00 UTC,0.03,USD per 1M tokens
 openrouter:~deepseek--deepseek-flash-latest#price_cache_read@weekdays-01-00-to-04-00-utc--weekdays-06-00-to-10-00-utc,weekdays 01:00 to 04:00 UTC; weekdays 06:00 to 10:00 UTC,0.006,USD per 1M tokens
-openrouter:~deepseek--deepseek-flash-latest#price_input,,0.15,USD per 1M tokens
+openrouter:~deepseek--deepseek-flash-latest#price_input,,0.034,USD per 1M tokens
 openrouter:~deepseek--deepseek-flash-latest#price_input@00-00-to-14-00-utc, 00:00 to 14:00 UTC,0.3,USD per 1M tokens
 openrouter:~deepseek--deepseek-flash-latest#price_input@weekdays-01-00-to-04-00-utc--weekdays-06-00-to-10-00-utc,weekdays 01:00 to 04:00 UTC; weekdays 06:00 to 10:00 UTC,0.3,USD per 1M tokens
-openrouter:~deepseek--deepseek-flash-latest#price_output,,0.6,USD per 1M tokens
+openrouter:~deepseek--deepseek-flash-latest#price_output,,0.46,USD per 1M tokens
 openrouter:~deepseek--deepseek-flash-latest#price_output@00-00-to-14-00-utc, 00:00 to 14:00 UTC,1.2,USD per 1M tokens
 openrouter:~deepseek--deepseek-flash-latest#price_output@weekdays-01-00-to-04-00-utc--weekdays-06-00-to-10-00-utc,weekdays 01:00 to 04:00 UTC; weekdays 06:00 to 10:00 UTC,1.2,USD per 1M tokens
 openrouter:~deepseek--deepseek-flash-latest#released_at,,2026-09-14,date
@@ -16080,7 +16098,7 @@ openrouter:~moonshotai--kimi-pro-latest#price_cache_read,,0.18,USD per 1M tokens
 openrouter:~moonshotai--kimi-pro-latest#price_input,,0.21,USD per 1M tokens
 openrouter:~moonshotai--kimi-pro-latest#price_output,,8.1,USD per 1M tokens
 openrouter:~moonshotai--kimi-pro-latest#released_at,,2026-11-30,date
-openrouter:~moonshotai--kimi-pro-latest#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_tokens, min_p, parallel_tool_calls, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
+openrouter:~moonshotai--kimi-pro-latest#supported_parameters,,"frequency_penalty, include_reasoning, logit_bias, logprobs, max_completion_tokens, max_tokens, min_p, parallel_tool_calls, presence_penalty, reasoning, reasoning_effort, repetition_penalty, response_format, seed, stop, structured_outputs, temperature, tool_choice, tools, top_k, top_logprobs, top_p",list
 openrouter:~openai--gpt-astra-latest#context_length,,1050000.0,tokens
 openrouter:~openai--gpt-astra-latest#input_modalities,,"audio, file, image, text",list
 openrouter:~openai--gpt-astra-latest#max_output_tokens,,128000.0,tokens
@@ -16094,7 +16112,7 @@ openrouter:~openai--gpt-astra-latest#price_input@prompts-over-272-000-tokens,pro
 openrouter:~openai--gpt-astra-latest#price_output,,40.0,USD per 1M tokens
 openrouter:~openai--gpt-astra-latest#price_output@prompts-over-272-000-tokens,prompts over 272 000 tokens,60.0,USD per 1M tokens
 openrouter:~openai--gpt-astra-latest#released_at,,2026-09-11,date
-openrouter:~openai--gpt-astra-latest#supported_parameters,,"include_reasoning, max_tokens, reasoning, reasoning_effort, response_format, seed, structured_outputs, tool_choice, tools, verbosity",list
+openrouter:~openai--gpt-astra-latest#supported_parameters,,"include_reasoning, max_completion_tokens, max_tokens, reasoning, reasoning_effort, response_format, seed, structured_outputs, tool_choice, tools, verbosity",list
 openrouter:~openai--gpt-latest#context_length,,1050000.0,tokens
 openrouter:~openai--gpt-latest#input_modalities,,"file, image, text",list
 openrouter:~openai--gpt-latest#max_output_tokens,,128000.0,tokens
@@ -16544,6 +16562,30 @@ replicate:pixverse--pixverse-v7#price_per_second_of_output_video@target-resoluti
 replicate:pixverse--pixverse-v7#price_per_second_of_output_video@target-resolution-480p,target resolution 480p,0.03556,per second of output video
 replicate:pixverse--pixverse-v7#price_per_second_of_output_video@target-resolution-720p,target resolution 720p,0.07112,per second of output video
 replicate:prunaai--p-image#price_per_thousand_output_images,,5.0,per thousand output images
+replicate:prunaai--p-image-2#price_per_output_image@model-variant-cost--target-resolution-8mp,"model variant cost, target resolution 8MP",0.011,per output image
+replicate:prunaai--p-image-2#price_per_output_image@model-variant-max--target-resolution-0-25mp,"model variant max, target resolution 0.25MP",0.015,per output image
+replicate:prunaai--p-image-2#price_per_output_image@model-variant-max--target-resolution-0-5mp,"model variant max, target resolution 0.5MP",0.015,per output image
+replicate:prunaai--p-image-2#price_per_output_image@model-variant-max--target-resolution-1mp,"model variant max, target resolution 1MP",0.015,per output image
+replicate:prunaai--p-image-2#price_per_output_image@model-variant-max--target-resolution-2mp,"model variant max, target resolution 2MP",0.0225,per output image
+replicate:prunaai--p-image-2#price_per_output_image@model-variant-max--target-resolution-4mp,"model variant max, target resolution 4MP",0.03,per output image
+replicate:prunaai--p-image-2#price_per_output_image@model-variant-max--target-resolution-8mp,"model variant max, target resolution 8MP",0.035,per output image
+replicate:prunaai--p-image-2#price_per_output_image@model-variant-quality--target-resolution-4mp,"model variant quality, target resolution 4MP",0.0125,per output image
+replicate:prunaai--p-image-2#price_per_output_image@model-variant-quality--target-resolution-8mp,"model variant quality, target resolution 8MP",0.0175,per output image
+replicate:prunaai--p-image-2#price_per_output_image@model-variant-speed--target-resolution-8mp,"model variant speed, target resolution 8MP",0.0125,per output image
+replicate:prunaai--p-image-2#price_per_thousand_output_images@model-variant-cost--target-resolution-0-25mp,"model variant cost, target resolution 0.25MP",0.5,per thousand output images
+replicate:prunaai--p-image-2#price_per_thousand_output_images@model-variant-cost--target-resolution-0-5mp,"model variant cost, target resolution 0.5MP",0.8,per thousand output images
+replicate:prunaai--p-image-2#price_per_thousand_output_images@model-variant-cost--target-resolution-1mp,"model variant cost, target resolution 1MP",1.5,per thousand output images
+replicate:prunaai--p-image-2#price_per_thousand_output_images@model-variant-cost--target-resolution-2mp,"model variant cost, target resolution 2MP",3.0,per thousand output images
+replicate:prunaai--p-image-2#price_per_thousand_output_images@model-variant-cost--target-resolution-4mp,"model variant cost, target resolution 4MP",6.0,per thousand output images
+replicate:prunaai--p-image-2#price_per_thousand_output_images@model-variant-quality--target-resolution-0-25mp,"model variant quality, target resolution 0.25MP",2.5,per thousand output images
+replicate:prunaai--p-image-2#price_per_thousand_output_images@model-variant-quality--target-resolution-0-5mp,"model variant quality, target resolution 0.5MP",3.3,per thousand output images
+replicate:prunaai--p-image-2#price_per_thousand_output_images@model-variant-quality--target-resolution-1mp,"model variant quality, target resolution 1MP",4.0,per thousand output images
+replicate:prunaai--p-image-2#price_per_thousand_output_images@model-variant-quality--target-resolution-2mp,"model variant quality, target resolution 2MP",7.0,per thousand output images
+replicate:prunaai--p-image-2#price_per_thousand_output_images@model-variant-speed--target-resolution-0-25mp,"model variant speed, target resolution 0.25MP",1.5,per thousand output images
+replicate:prunaai--p-image-2#price_per_thousand_output_images@model-variant-speed--target-resolution-0-5mp,"model variant speed, target resolution 0.5MP",2.3,per thousand output images
+replicate:prunaai--p-image-2#price_per_thousand_output_images@model-variant-speed--target-resolution-1mp,"model variant speed, target resolution 1MP",3.0,per thousand output images
+replicate:prunaai--p-image-2#price_per_thousand_output_images@model-variant-speed--target-resolution-2mp,"model variant speed, target resolution 2MP",4.5,per thousand output images
+replicate:prunaai--p-image-2#price_per_thousand_output_images@model-variant-speed--target-resolution-4mp,"model variant speed, target resolution 4MP",7.5,per thousand output images
 replicate:prunaai--p-image-edit#price_per_output_image,,0.01,per output image
 replicate:prunaai--p-image-ideogram#billing_note,,p-image-ideogram pricing by thinking level and output size.,text
 replicate:prunaai--p-image-ideogram#price_per_output_image@model-variant-high--target-resolution-1k,"model variant high, target resolution 1K",0.015,per output image
@@ -17572,6 +17614,36 @@ snowflake:openai-gpt-6.2-sol-long-context#price_output@ai-complete--table-6-a,"a
 snowflake:openai-gpt-6.2-sol-long-context#price_output@table-6-b,table 6(b),7.5,AI Credits per one million Tokens
 snowflake:openai-gpt-6.2-sol-long-context#price_output@table-6-d,table 6(d),9.75,AI Credits per one million Tokens
 snowflake:openai-gpt-6.2-sol-long-context#price_output@table-6-e,table 6(e),8.25,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra#price_cache_read@ai-complete--table-6-a,"ai_complete, table 6(a)",0.24,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra#price_cache_read@table-6-b,table 6(b),0.2,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra#price_cache_read@table-6-d,table 6(d),0.26,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra#price_cache_read@table-6-e,table 6(e),0.22,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra#price_cache_write@table-6-b,table 6(b),5.0,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra#price_cache_write@table-6-d,table 6(d),6.5,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra#price_cache_write@table-6-e,table 6(e),5.5,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",4.8,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra#price_input@table-6-b,table 6(b),4.0,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra#price_input@table-6-d,table 6(d),5.2,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra#price_input@table-6-e,table 6(e),4.4,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra#price_output@ai-complete--table-6-a,"ai_complete, table 6(a)",24.0,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra#price_output@table-6-b,table 6(b),20.0,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra#price_output@table-6-d,table 6(d),26.0,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra#price_output@table-6-e,table 6(e),22.0,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra-long-context#price_cache_read@ai-complete--table-6-a,"ai_complete, table 6(a)",0.48,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra-long-context#price_cache_read@table-6-b,table 6(b),0.4,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra-long-context#price_cache_read@table-6-d,table 6(d),0.52,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra-long-context#price_cache_read@table-6-e,table 6(e),0.44,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra-long-context#price_cache_write@table-6-b,table 6(b),10.0,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra-long-context#price_cache_write@table-6-d,table 6(d),13.0,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra-long-context#price_cache_write@table-6-e,table 6(e),11.0,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra-long-context#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",9.6,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra-long-context#price_input@table-6-b,table 6(b),8.0,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra-long-context#price_input@table-6-d,table 6(d),10.4,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra-long-context#price_input@table-6-e,table 6(e),8.8,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra-long-context#price_output@ai-complete--table-6-a,"ai_complete, table 6(a)",36.0,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra-long-context#price_output@table-6-b,table 6(b),30.0,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra-long-context#price_output@table-6-d,table 6(d),39.0,AI Credits per one million Tokens
+snowflake:openai-gpt-6.3-astra-long-context#price_output@table-6-e,table 6(e),33.0,AI Credits per one million Tokens
 snowflake:pixtral-large#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",1.2,AI Credits per one million Tokens
 snowflake:pixtral-large#price_output@ai-complete--table-6-a,"ai_complete, table 6(a)",3.6,AI Credits per one million Tokens
 snowflake:qwen3-235b-a22b-2507#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",0.132,AI Credits per one million Tokens
@@ -17618,7 +17690,7 @@ snowflake:snowflake-cortex#pricing_table_title@table-6-f,table 6(f),"Snowflake A
 snowflake:snowflake-cortex#pricing_table_title@table-6-g,table 6(g),"Snowflake AI Features Table, Other",text
 snowflake:snowflake-cortex#pricing_table_title@table-6-h,table 6(h),"Snowflake AI Features Table, Provisioned Throughput",text
 snowflake:snowflake-cortex#pricing_table_title@table-6-i,table 6(i),Cortex Training On Demand,text
-snowflake:snowflake-cortex#source_effective_date,,2026-12-10,date
+snowflake:snowflake-cortex#source_effective_date,,2026-12-16,date
 snowflake:snowflake-decision#price_input@ai-complete--table-6-a,"ai_complete, table 6(a)",0.021,AI Credits per one million Tokens
 snowflake:snowflake-decision#price_input@table-6-b,table 6(b),0.021,AI Credits per one million Tokens
 snowflake:summarize#price_tokens@summarize--table-6-a,"summarize, table 6(a)",0.13,AI Credits per one million Tokens

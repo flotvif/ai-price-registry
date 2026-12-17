@@ -4,6 +4,18 @@
   "from": "2026-11-09",
   "events": [
     {
+      "model": "Lyria 4",
+      "provider": "OpenRouter",
+      "service": "openrouter:google--lyria-4",
+      "date": "2026-12-15",
+      "event": "listing",
+      "observed_at": "2026-12-16T05:12:14Z",
+      "evidence": "https://bertrande.com/r/918b667b1182",
+      "source_page": "https://bertrande.com/en/ai/openrouter/google--lyria-4/",
+      "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--google--lyria-4",
+      "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--google--lyria-4"
+    },
+    {
       "model": "Juice 1",
       "provider": "OpenRouter",
       "service": "openrouter:juice--juice-1",
@@ -64,6 +76,18 @@
       "en": "https://bertrande.com/en/observatory/model/openrouter--google--gemini-nano-banana-3/"
     },
     {
+      "model": "Muse Ember 1.1",
+      "provider": "OpenRouter",
+      "service": "openrouter:meta--muse-ember-1.1",
+      "date": "2026-12-08",
+      "event": "listing",
+      "observed_at": "2026-12-16T11:13:49Z",
+      "evidence": "https://bertrande.com/r/d655c5a2dc82",
+      "source_page": "https://bertrande.com/en/ai/openrouter/meta--muse-ember-1.1/",
+      "fr": "https://bertrande.com/fr/observatoire/2026-12-07/#openrouter--meta--muse-ember-1.1",
+      "en": "https://bertrande.com/en/observatory/2026-12-07/#openrouter--meta--muse-ember-1.1"
+    },
+    {
       "model": "Qwen4-35B-A3B",
       "provider": "OpenRouter",
       "service": "openrouter:qwen--qwen4-35b-a3b",
@@ -93,8 +117,8 @@
       "service": "openrouter:z-ai--glm-5.4",
       "date": "2026-12-02",
       "event": "listing",
-      "observed_at": "2026-12-09T11:10:04Z",
-      "evidence": "https://bertrande.com/r/5b1d3f93344c",
+      "observed_at": "2026-12-16T11:13:49Z",
+      "evidence": "https://bertrande.com/r/afba98ad02ee",
       "source_page": "https://bertrande.com/en/ai/openrouter/z-ai--glm-5.4/",
       "fr": "https://bertrande.com/fr/observatoire/model/openrouter--z-ai--glm-5.4/",
       "en": "https://bertrande.com/en/observatory/model/openrouter--z-ai--glm-5.4/"
@@ -153,8 +177,8 @@
       "service": "openrouter:upstage--solar-mini-4-5",
       "date": "2026-11-24",
       "event": "listing",
-      "observed_at": "2026-12-09T11:10:04Z",
-      "evidence": "https://bertrande.com/r/ef8a3a62b3e9",
+      "observed_at": "2026-12-16T11:13:49Z",
+      "evidence": "https://bertrande.com/r/e929c88891b8",
       "source_page": "https://bertrande.com/en/ai/openrouter/upstage--solar-mini-4-5/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-23/#openrouter--upstage--solar-mini-4-5",
       "en": "https://bertrande.com/en/observatory/2026-11-23/#openrouter--upstage--solar-mini-4-5"
@@ -165,8 +189,8 @@
       "service": "openrouter:upstage--solar-pro-4-contributor",
       "date": "2026-11-24",
       "event": "listing",
-      "observed_at": "2026-12-09T11:10:04Z",
-      "evidence": "https://bertrande.com/r/b25a2c692999",
+      "observed_at": "2026-12-16T11:13:49Z",
+      "evidence": "https://bertrande.com/r/b1aa5c397818",
       "source_page": "https://bertrande.com/en/ai/openrouter/upstage--solar-pro-4-contributor/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-23/#openrouter--upstage--solar-pro-4-contributor",
       "en": "https://bertrande.com/en/observatory/2026-11-23/#openrouter--upstage--solar-pro-4-contributor"
@@ -345,8 +369,8 @@
       "service": "openrouter:baidu--ernie-light-dt-1.0-intl",
       "date": "2026-11-10",
       "event": "listing",
-      "observed_at": "2026-12-09T11:10:04Z",
-      "evidence": "https://bertrande.com/r/684976bfd45f",
+      "observed_at": "2026-12-16T11:13:49Z",
+      "evidence": "https://bertrande.com/r/4eaf60b22802",
       "source_page": "https://bertrande.com/en/ai/openrouter/baidu--ernie-light-dt-1.0-intl/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-09/#openrouter--baidu--ernie-light-dt-1.0-intl",
       "en": "https://bertrande.com/en/observatory/2026-11-09/#openrouter--baidu--ernie-light-dt-1.0-intl"
