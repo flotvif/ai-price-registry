@@ -4,6 +4,30 @@
   "from": "2026-11-09",
   "events": [
     {
+      "model": "Mistral 5 Flash",
+      "provider": "OpenRouter",
+      "service": "openrouter:mistralai--mistral-5-flash",
+      "date": "2026-12-17",
+      "event": "listing",
+      "observed_at": "2026-12-17T17:14:59Z",
+      "evidence": "https://bertrande.com/r/80c9e93da436",
+      "source_page": "https://bertrande.com/en/ai/openrouter/mistralai--mistral-5-flash/",
+      "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--mistralai--mistral-5-flash",
+      "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--mistralai--mistral-5-flash"
+    },
+    {
+      "model": "Mistral 5 Nano",
+      "provider": "OpenRouter",
+      "service": "openrouter:mistralai--mistral-5-nano",
+      "date": "2026-12-17",
+      "event": "listing",
+      "observed_at": "2026-12-17T17:14:59Z",
+      "evidence": "https://bertrande.com/r/7169731adc0f",
+      "source_page": "https://bertrande.com/en/ai/openrouter/mistralai--mistral-5-nano/",
+      "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--mistralai--mistral-5-nano",
+      "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--mistralai--mistral-5-nano"
+    },
+    {
       "model": "Lyria 4",
       "provider": "OpenRouter",
       "service": "openrouter:google--lyria-4",
@@ -26,18 +50,6 @@
       "source_page": "https://bertrande.com/en/ai/openrouter/juice--juice-1/",
       "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--juice--juice-1",
       "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--juice--juice-1"
-    },
-    {
-      "model": "Qwen3.8 Flash Next",
-      "provider": "OpenRouter",
-      "service": "openrouter:qwen--qwen3.8-flash-next",
-      "date": "2026-12-15",
-      "event": "listing",
-      "observed_at": "2026-12-15T23:14:53Z",
-      "evidence": "https://bertrande.com/r/d24b38847681",
-      "source_page": "https://bertrande.com/en/ai/openrouter/qwen--qwen3.8-flash-next/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--qwen--qwen3.8-flash-next",
-      "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--qwen--qwen3.8-flash-next"
     },
     {
       "model": "DeepSeek V4.1 Flash 1214",
@@ -105,14 +117,14 @@
       "service": "openrouter:minimax--minimax-m4",
       "date": "2026-12-03",
       "event": "listing",
-      "observed_at": "2026-12-10T17:16:21Z",
-      "evidence": "https://bertrande.com/r/9535ee8448ef",
+      "observed_at": "2026-12-17T23:14:59Z",
+      "evidence": "https://bertrande.com/r/6543bba04390",
       "source_page": "https://bertrande.com/en/ai/openrouter/minimax--minimax-m4/",
       "fr": "https://bertrande.com/fr/observatoire/model/openrouter--minimax--minimax-m4/",
       "en": "https://bertrande.com/en/observatory/model/openrouter--minimax--minimax-m4/"
     },
     {
-      "model": "GLM 5.4",
+      "model": "GLM-5.4",
       "provider": "OpenRouter",
       "service": "openrouter:z-ai--glm-5.4",
       "date": "2026-12-02",
@@ -153,8 +165,8 @@
       "service": "openrouter:inclusionai--lingsante-3.1-air-vl",
       "date": "2026-11-26",
       "event": "listing",
-      "observed_at": "2026-12-10T23:13:58Z",
-      "evidence": "https://bertrande.com/r/4ddf1c73cbd3",
+      "observed_at": "2026-12-17T23:14:59Z",
+      "evidence": "https://bertrande.com/r/1fc3affd5582",
       "source_page": "https://bertrande.com/en/ai/openrouter/inclusionai--lingsante-3.1-air-vl/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-23/#openrouter--inclusionai--lingsante-3.1-air-vl",
       "en": "https://bertrande.com/en/observatory/2026-11-23/#openrouter--inclusionai--lingsante-3.1-air-vl"
@@ -249,8 +261,8 @@
       "service": "openrouter:google--gemini-4-neon",
       "date": "2026-11-18",
       "event": "listing",
-      "observed_at": "2026-12-10T05:15:21Z",
-      "evidence": "https://bertrande.com/r/a08bae9431b7",
+      "observed_at": "2026-12-17T11:15:00Z",
+      "evidence": "https://bertrande.com/r/2f4b6210aadd",
       "source_page": "https://bertrande.com/en/ai/openrouter/google--gemini-4-neon/",
       "fr": "https://bertrande.com/fr/observatoire/model/openrouter--google--gemini-4-neon/",
       "en": "https://bertrande.com/en/observatory/model/openrouter--google--gemini-4-neon/"
@@ -393,8 +405,8 @@
       "service": "anthropic:claude-fable-5-2",
       "date": "2026-11-09",
       "event": "release",
-      "observed_at": "2026-12-10T02:14:40Z",
-      "evidence": "https://bertrande.com/r/b3df67082fd6",
+      "observed_at": "2026-12-18T02:13:24Z",
+      "evidence": "https://bertrande.com/r/236889208d14",
       "source_page": "https://bertrande.com/en/ai/anthropic/claude-fable-5-2/",
       "fr": "https://bertrande.com/fr/observatoire/model/anthropic--claude-fable-5-2/",
       "en": "https://bertrande.com/en/observatory/model/anthropic--claude-fable-5-2/"
