@@ -4,6 +4,18 @@
   "from": "2026-11-09",
   "events": [
     {
+      "model": "Gemini Helium",
+      "provider": "OpenRouter",
+      "service": "openrouter:google--gemini-helium",
+      "date": "2026-12-18",
+      "event": "listing",
+      "observed_at": "2026-12-18T17:14:17Z",
+      "evidence": "https://bertrande.com/r/4b8a0d22999a",
+      "source_page": "https://bertrande.com/en/ai/openrouter/google--gemini-helium/",
+      "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--google--gemini-helium",
+      "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--google--gemini-helium"
+    },
+    {
       "model": "Mistral 5 Flash",
       "provider": "OpenRouter",
       "service": "openrouter:mistralai--mistral-5-flash",
@@ -26,6 +38,18 @@
       "source_page": "https://bertrande.com/en/ai/openrouter/mistralai--mistral-5-nano/",
       "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--mistralai--mistral-5-nano",
       "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--mistralai--mistral-5-nano"
+    },
+    {
+      "model": "Nex-IC",
+      "provider": "OpenRouter",
+      "service": "openrouter:nex-agi--nex-ic",
+      "date": "2026-12-17",
+      "event": "listing",
+      "observed_at": "2026-12-18T23:14:17Z",
+      "evidence": "https://bertrande.com/r/bb11aaa342dc",
+      "source_page": "https://bertrande.com/en/ai/openrouter/nex-agi--nex-ic/",
+      "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--nex-agi--nex-ic",
+      "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--nex-agi--nex-ic"
     },
     {
       "model": "Lyria 4",
@@ -69,8 +93,8 @@
       "service": "openrouter:openai--gpt-6.3-astra",
       "date": "2026-12-11",
       "event": "listing",
-      "observed_at": "2026-12-11T23:12:02Z",
-      "evidence": "https://bertrande.com/r/d18886c3f899",
+      "observed_at": "2026-12-18T23:14:17Z",
+      "evidence": "https://bertrande.com/r/46549b84815a",
       "source_page": "https://bertrande.com/en/ai/openrouter/openai--gpt-6.3-astra/",
       "fr": "https://bertrande.com/fr/observatoire/model/openrouter--openai--gpt-6.3-astra/",
       "en": "https://bertrande.com/en/observatory/model/openrouter--openai--gpt-6.3-astra/"
@@ -105,8 +129,8 @@
       "service": "openrouter:qwen--qwen4-35b-a3b",
       "date": "2026-12-04",
       "event": "listing",
-      "observed_at": "2026-12-11T23:12:02Z",
-      "evidence": "https://bertrande.com/r/bd28daf6b336",
+      "observed_at": "2026-12-18T23:14:17Z",
+      "evidence": "https://bertrande.com/r/e8c430e453d4",
       "source_page": "https://bertrande.com/en/ai/openrouter/qwen--qwen4-35b-a3b/",
       "fr": "https://bertrande.com/fr/observatoire/model/openrouter--qwen--qwen4-35b-a3b/",
       "en": "https://bertrande.com/en/observatory/model/openrouter--qwen--qwen4-35b-a3b/"
@@ -124,7 +148,7 @@
       "en": "https://bertrande.com/en/observatory/model/openrouter--minimax--minimax-m4/"
     },
     {
-      "model": "GLM-5.4",
+      "model": "GLM 5.4",
       "provider": "OpenRouter",
       "service": "openrouter:z-ai--glm-5.4",
       "date": "2026-12-02",
@@ -249,8 +273,8 @@
       "service": "openrouter:mistralai--pixtral-large-2502",
       "date": "2026-11-20",
       "event": "listing",
-      "observed_at": "2026-12-11T17:13:34Z",
-      "evidence": "https://bertrande.com/r/ab59b64c4e24",
+      "observed_at": "2026-12-18T17:14:17Z",
+      "evidence": "https://bertrande.com/r/41d40e5b9dac",
       "source_page": "https://bertrande.com/en/ai/openrouter/mistralai--pixtral-large-2502/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-16/#openrouter--mistralai--pixtral-large-2502",
       "en": "https://bertrande.com/en/observatory/2026-11-16/#openrouter--mistralai--pixtral-large-2502"
@@ -357,8 +381,8 @@
       "service": "openrouter:google--gemini-4-hydrogen",
       "date": "2026-11-12",
       "event": "listing",
-      "observed_at": "2026-12-11T11:15:23Z",
-      "evidence": "https://bertrande.com/r/20bcfafe2f99",
+      "observed_at": "2026-12-18T17:14:17Z",
+      "evidence": "https://bertrande.com/r/cf155f068b14",
       "source_page": "https://bertrande.com/en/ai/openrouter/google--gemini-4-hydrogen/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-09/#openrouter--google--gemini-4-hydrogen",
       "en": "https://bertrande.com/en/observatory/2026-11-09/#openrouter--google--gemini-4-hydrogen"
@@ -417,8 +441,8 @@
       "service": "openrouter:anthropic--claude-mythos-5.2",
       "date": "2026-11-09",
       "event": "listing",
-      "observed_at": "2026-12-12T05:11:16Z",
-      "evidence": "https://bertrande.com/r/83e3ba68860c",
+      "observed_at": "2026-12-19T05:12:34Z",
+      "evidence": "https://bertrande.com/r/b553fe91c98d",
       "source_page": "https://bertrande.com/en/ai/openrouter/anthropic--claude-mythos-5.2/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-09/#openrouter--anthropic--claude-mythos-5.2",
       "en": "https://bertrande.com/en/observatory/2026-11-09/#openrouter--anthropic--claude-mythos-5.2"
@@ -441,8 +465,8 @@
       "service": "openrouter:thinkingmachines--inkling-2-small",
       "date": "2026-11-09",
       "event": "listing",
-      "observed_at": "2026-12-11T11:15:23Z",
-      "evidence": "https://bertrande.com/r/d0c3944b0a8f",
+      "observed_at": "2026-12-18T17:14:17Z",
+      "evidence": "https://bertrande.com/r/a73c336b4bb2",
       "source_page": "https://bertrande.com/en/ai/openrouter/thinkingmachines--inkling-2-small/",
       "fr": "https://bertrande.com/fr/observatoire/model/openrouter--thinkingmachines--inkling-2-small/",
       "en": "https://bertrande.com/en/observatory/model/openrouter--thinkingmachines--inkling-2-small/"
