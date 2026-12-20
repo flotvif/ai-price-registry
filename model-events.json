@@ -4,6 +4,18 @@
   "from": "2026-11-09",
   "events": [
     {
+      "model": "INTELLECT-4",
+      "provider": "OpenRouter",
+      "service": "openrouter:prime-intellect--intellect-4",
+      "date": "2026-12-19",
+      "event": "listing",
+      "observed_at": "2026-12-19T05:12:34Z",
+      "evidence": "https://bertrande.com/r/822079c3ce77",
+      "source_page": "https://bertrande.com/en/ai/openrouter/prime-intellect--intellect-4/",
+      "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--prime-intellect--intellect-4",
+      "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--prime-intellect--intellect-4"
+    },
+    {
       "model": "Gemini Helium",
       "provider": "OpenRouter",
       "service": "openrouter:google--gemini-helium",
@@ -14,6 +26,18 @@
       "source_page": "https://bertrande.com/en/ai/openrouter/google--gemini-helium/",
       "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--google--gemini-helium",
       "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--google--gemini-helium"
+    },
+    {
+      "model": "Muse Glimmer 1.5",
+      "provider": "OpenRouter",
+      "service": "openrouter:meta--muse-glimmer-1.5",
+      "date": "2026-12-18",
+      "event": "listing",
+      "observed_at": "2026-12-19T11:15:02Z",
+      "evidence": "https://bertrande.com/r/96e7ac38613e",
+      "source_page": "https://bertrande.com/en/ai/openrouter/meta--muse-glimmer-1.5/",
+      "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--meta--muse-glimmer-1.5",
+      "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--meta--muse-glimmer-1.5"
     },
     {
       "model": "Mistral 5 Flash",
@@ -249,8 +273,8 @@
       "service": "openrouter:radixark--daisyrose-27b",
       "date": "2026-11-21",
       "event": "listing",
-      "observed_at": "2026-12-12T23:12:24Z",
-      "evidence": "https://bertrande.com/r/ff4fd240d006",
+      "observed_at": "2026-12-20T05:07:07Z",
+      "evidence": "https://bertrande.com/r/0600ff447b88",
       "source_page": "https://bertrande.com/en/ai/openrouter/radixark--daisyrose-27b/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-16/#openrouter--radixark--daisyrose-27b",
       "en": "https://bertrande.com/en/observatory/2026-11-16/#openrouter--radixark--daisyrose-27b"
@@ -261,8 +285,8 @@
       "service": "openrouter:thinkingmachines--inkling-2-mini",
       "date": "2026-11-21",
       "event": "listing",
-      "observed_at": "2026-12-12T23:12:24Z",
-      "evidence": "https://bertrande.com/r/86a21cfe6909",
+      "observed_at": "2026-12-20T05:07:07Z",
+      "evidence": "https://bertrande.com/r/28c91a037bb8",
       "source_page": "https://bertrande.com/en/ai/openrouter/thinkingmachines--inkling-2-mini/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-16/#openrouter--thinkingmachines--inkling-2-mini",
       "en": "https://bertrande.com/en/observatory/2026-11-16/#openrouter--thinkingmachines--inkling-2-mini"
