@@ -172,7 +172,7 @@
       "en": "https://bertrande.com/en/observatory/model/openrouter--minimax--minimax-m4/"
     },
     {
-      "model": "GLM 5.4",
+      "model": "GLM-5.4",
       "provider": "OpenRouter",
       "service": "openrouter:z-ai--glm-5.4",
       "date": "2026-12-02",
