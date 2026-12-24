@@ -36,8 +36,8 @@
       "observed_at": "2026-12-21T23:16:47Z",
       "evidence": "https://bertrande.com/r/a10cb561e671",
       "source_page": "https://bertrande.com/en/ai/openrouter/anthropic--claude-opus-5.6/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-12-21/#openrouter--anthropic--claude-opus-5.6",
-      "en": "https://bertrande.com/en/observatory/2026-12-21/#openrouter--anthropic--claude-opus-5.6"
+      "fr": "https://bertrande.com/fr/observatoire/model/openrouter--anthropic--claude-opus-5.6/",
+      "en": "https://bertrande.com/en/observatory/model/openrouter--anthropic--claude-opus-5.6/"
     },
     {
       "model": "Claude Sonnet 5.6",
@@ -48,8 +48,8 @@
       "observed_at": "2026-12-21T23:16:47Z",
       "evidence": "https://bertrande.com/r/3d7691a30c73",
       "source_page": "https://bertrande.com/en/ai/openrouter/anthropic--claude-sonnet-5.6/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-12-21/#openrouter--anthropic--claude-sonnet-5.6",
-      "en": "https://bertrande.com/en/observatory/2026-12-21/#openrouter--anthropic--claude-sonnet-5.6"
+      "fr": "https://bertrande.com/fr/observatoire/model/openrouter--anthropic--claude-sonnet-5.6/",
+      "en": "https://bertrande.com/en/observatory/model/openrouter--anthropic--claude-sonnet-5.6/"
     },
     {
       "model": "GPT-6.2 Cyber",
@@ -172,6 +172,18 @@
       "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--juice--juice-1"
     },
     {
+      "model": "Toolcall Fast",
+      "provider": "OpenRouter",
+      "service": "openrouter:scaledown--toolcall-fast",
+      "date": "2026-12-15",
+      "event": "listing",
+      "observed_at": "2026-12-22T23:11:49Z",
+      "evidence": "https://bertrande.com/r/2c33a8787d15",
+      "source_page": "https://bertrande.com/en/ai/openrouter/scaledown--toolcall-fast/",
+      "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--scaledown--toolcall-fast",
+      "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--scaledown--toolcall-fast"
+    },
+    {
       "model": "DeepSeek V4.1 Flash 1214",
       "provider": "OpenRouter",
       "service": "openrouter:deepseek--deepseek-v4.1-flash-1214",
@@ -213,8 +225,8 @@
       "service": "openrouter:meta--muse-ember-1.1",
       "date": "2026-12-08",
       "event": "listing",
-      "observed_at": "2026-12-16T11:13:49Z",
-      "evidence": "https://bertrande.com/r/d655c5a2dc82",
+      "observed_at": "2026-12-23T11:15:29Z",
+      "evidence": "https://bertrande.com/r/2b74311e87f3",
       "source_page": "https://bertrande.com/en/ai/openrouter/meta--muse-ember-1.1/",
       "fr": "https://bertrande.com/fr/observatoire/2026-12-07/#openrouter--meta--muse-ember-1.1",
       "en": "https://bertrande.com/en/observatory/2026-12-07/#openrouter--meta--muse-ember-1.1"
@@ -249,8 +261,8 @@
       "service": "openrouter:z-ai--glm-5.4",
       "date": "2026-12-02",
       "event": "listing",
-      "observed_at": "2026-12-16T11:13:49Z",
-      "evidence": "https://bertrande.com/r/afba98ad02ee",
+      "observed_at": "2026-12-23T11:15:29Z",
+      "evidence": "https://bertrande.com/r/537d4edd2814",
       "source_page": "https://bertrande.com/en/ai/openrouter/z-ai--glm-5.4/",
       "fr": "https://bertrande.com/fr/observatoire/model/openrouter--z-ai--glm-5.4/",
       "en": "https://bertrande.com/en/observatory/model/openrouter--z-ai--glm-5.4/"
@@ -309,8 +321,8 @@
       "service": "openrouter:upstage--solar-mini-4-5",
       "date": "2026-11-24",
       "event": "listing",
-      "observed_at": "2026-12-16T11:13:49Z",
-      "evidence": "https://bertrande.com/r/e929c88891b8",
+      "observed_at": "2026-12-23T11:15:29Z",
+      "evidence": "https://bertrande.com/r/c25609989144",
       "source_page": "https://bertrande.com/en/ai/openrouter/upstage--solar-mini-4-5/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-23/#openrouter--upstage--solar-mini-4-5",
       "en": "https://bertrande.com/en/observatory/2026-11-23/#openrouter--upstage--solar-mini-4-5"
@@ -321,8 +333,8 @@
       "service": "openrouter:upstage--solar-pro-4-contributor",
       "date": "2026-11-24",
       "event": "listing",
-      "observed_at": "2026-12-16T11:13:49Z",
-      "evidence": "https://bertrande.com/r/b1aa5c397818",
+      "observed_at": "2026-12-23T11:15:29Z",
+      "evidence": "https://bertrande.com/r/d10e0716eb7d",
       "source_page": "https://bertrande.com/en/ai/openrouter/upstage--solar-pro-4-contributor/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-23/#openrouter--upstage--solar-pro-4-contributor",
       "en": "https://bertrande.com/en/observatory/2026-11-23/#openrouter--upstage--solar-pro-4-contributor"
@@ -501,8 +513,8 @@
       "service": "openrouter:baidu--ernie-light-dt-1.0-intl",
       "date": "2026-11-10",
       "event": "listing",
-      "observed_at": "2026-12-16T11:13:49Z",
-      "evidence": "https://bertrande.com/r/4eaf60b22802",
+      "observed_at": "2026-12-23T11:15:29Z",
+      "evidence": "https://bertrande.com/r/86d56e4b22a7",
       "source_page": "https://bertrande.com/en/ai/openrouter/baidu--ernie-light-dt-1.0-intl/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-09/#openrouter--baidu--ernie-light-dt-1.0-intl",
       "en": "https://bertrande.com/en/observatory/2026-11-09/#openrouter--baidu--ernie-light-dt-1.0-intl"
