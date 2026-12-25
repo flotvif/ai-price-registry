@@ -4,6 +4,18 @@
   "from": "2026-11-09",
   "events": [
     {
+      "model": "Hy4.1 flash",
+      "provider": "OpenRouter",
+      "service": "openrouter:tencent--hy4.1-flash",
+      "date": "2026-12-24",
+      "event": "listing",
+      "observed_at": "2026-12-24T05:08:33Z",
+      "evidence": "https://bertrande.com/r/c4d0f0db92cb",
+      "source_page": "https://bertrande.com/en/ai/openrouter/tencent--hy4.1-flash/",
+      "fr": "https://bertrande.com/fr/modeles/hy4-1-flash/",
+      "en": "https://bertrande.com/en/models/hy4-1-flash/"
+    },
+    {
       "model": "Claude Opus 5.6",
       "provider": "Anthropic",
       "service": "anthropic:claude-opus-5-6",
@@ -12,8 +24,8 @@
       "observed_at": "2026-12-22T02:10:14Z",
       "evidence": "https://bertrande.com/r/061325392643",
       "source_page": "https://bertrande.com/en/ai/anthropic/claude-opus-5-6/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-12-21/#anthropic--claude-opus-5-6",
-      "en": "https://bertrande.com/en/observatory/2026-12-21/#anthropic--claude-opus-5-6"
+      "fr": "https://bertrande.com/fr/modeles/claude-opus-5-6/",
+      "en": "https://bertrande.com/en/models/claude-opus-5-6/"
     },
     {
       "model": "Claude Sonnet 5.6",
@@ -24,32 +36,8 @@
       "observed_at": "2026-12-22T02:10:14Z",
       "evidence": "https://bertrande.com/r/b3aa77379382",
       "source_page": "https://bertrande.com/en/ai/anthropic/claude-sonnet-5-6/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-12-21/#anthropic--claude-sonnet-5-6",
-      "en": "https://bertrande.com/en/observatory/2026-12-21/#anthropic--claude-sonnet-5-6"
-    },
-    {
-      "model": "Claude Opus 5.6",
-      "provider": "OpenRouter",
-      "service": "openrouter:anthropic--claude-opus-5.6",
-      "date": "2026-12-21",
-      "event": "listing",
-      "observed_at": "2026-12-21T23:16:47Z",
-      "evidence": "https://bertrande.com/r/a10cb561e671",
-      "source_page": "https://bertrande.com/en/ai/openrouter/anthropic--claude-opus-5.6/",
-      "fr": "https://bertrande.com/fr/observatoire/model/openrouter--anthropic--claude-opus-5.6/",
-      "en": "https://bertrande.com/en/observatory/model/openrouter--anthropic--claude-opus-5.6/"
-    },
-    {
-      "model": "Claude Sonnet 5.6",
-      "provider": "OpenRouter",
-      "service": "openrouter:anthropic--claude-sonnet-5.6",
-      "date": "2026-12-21",
-      "event": "listing",
-      "observed_at": "2026-12-21T23:16:47Z",
-      "evidence": "https://bertrande.com/r/3d7691a30c73",
-      "source_page": "https://bertrande.com/en/ai/openrouter/anthropic--claude-sonnet-5.6/",
-      "fr": "https://bertrande.com/fr/observatoire/model/openrouter--anthropic--claude-sonnet-5.6/",
-      "en": "https://bertrande.com/en/observatory/model/openrouter--anthropic--claude-sonnet-5.6/"
+      "fr": "https://bertrande.com/fr/modeles/claude-sonnet-5-6/",
+      "en": "https://bertrande.com/en/models/claude-sonnet-5-6/"
     },
     {
       "model": "GPT-6.2 Cyber",
@@ -60,8 +48,8 @@
       "observed_at": "2026-12-21T23:16:47Z",
       "evidence": "https://bertrande.com/r/d933b68e6870",
       "source_page": "https://bertrande.com/en/ai/openrouter/openai--gpt-6.2-cyber/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-12-21/#openrouter--openai--gpt-6.2-cyber",
-      "en": "https://bertrande.com/en/observatory/2026-12-21/#openrouter--openai--gpt-6.2-cyber"
+      "fr": "https://bertrande.com/fr/modeles/gpt-6-2-cyber/",
+      "en": "https://bertrande.com/en/models/gpt-6-2-cyber/"
     },
     {
       "model": "SubQ Savant 1.5",
@@ -96,8 +84,8 @@
       "observed_at": "2026-12-18T17:14:17Z",
       "evidence": "https://bertrande.com/r/4b8a0d22999a",
       "source_page": "https://bertrande.com/en/ai/openrouter/google--gemini-helium/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--google--gemini-helium",
-      "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--google--gemini-helium"
+      "fr": "https://bertrande.com/fr/modeles/gemini-helium/",
+      "en": "https://bertrande.com/en/models/gemini-helium/"
     },
     {
       "model": "Muse Glimmer 1.5",
@@ -108,8 +96,8 @@
       "observed_at": "2026-12-19T11:15:02Z",
       "evidence": "https://bertrande.com/r/96e7ac38613e",
       "source_page": "https://bertrande.com/en/ai/openrouter/meta--muse-glimmer-1.5/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--meta--muse-glimmer-1.5",
-      "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--meta--muse-glimmer-1.5"
+      "fr": "https://bertrande.com/fr/modeles/muse-glimmer-1-5/",
+      "en": "https://bertrande.com/en/models/muse-glimmer-1-5/"
     },
     {
       "model": "Mistral 5 Flash",
@@ -117,11 +105,11 @@
       "service": "openrouter:mistralai--mistral-5-flash",
       "date": "2026-12-17",
       "event": "listing",
-      "observed_at": "2026-12-17T17:14:59Z",
-      "evidence": "https://bertrande.com/r/80c9e93da436",
+      "observed_at": "2026-12-24T23:07:48Z",
+      "evidence": "https://bertrande.com/r/5e40b210fa28",
       "source_page": "https://bertrande.com/en/ai/openrouter/mistralai--mistral-5-flash/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--mistralai--mistral-5-flash",
-      "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--mistralai--mistral-5-flash"
+      "fr": "https://bertrande.com/fr/modeles/mistral-5-flash/",
+      "en": "https://bertrande.com/en/models/mistral-5-flash/"
     },
     {
       "model": "Mistral 5 Nano",
@@ -129,11 +117,11 @@
       "service": "openrouter:mistralai--mistral-5-nano",
       "date": "2026-12-17",
       "event": "listing",
-      "observed_at": "2026-12-17T17:14:59Z",
-      "evidence": "https://bertrande.com/r/7169731adc0f",
+      "observed_at": "2026-12-24T23:07:48Z",
+      "evidence": "https://bertrande.com/r/42fe3aabf39c",
       "source_page": "https://bertrande.com/en/ai/openrouter/mistralai--mistral-5-nano/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--mistralai--mistral-5-nano",
-      "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--mistralai--mistral-5-nano"
+      "fr": "https://bertrande.com/fr/modeles/mistral-5-nano/",
+      "en": "https://bertrande.com/en/models/mistral-5-nano/"
     },
     {
       "model": "Nex-IC",
@@ -156,8 +144,8 @@
       "observed_at": "2026-12-23T05:17:01Z",
       "evidence": "https://bertrande.com/r/60f749e9469a",
       "source_page": "https://bertrande.com/en/ai/openrouter/google--lyria-4/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--google--lyria-4",
-      "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--google--lyria-4"
+      "fr": "https://bertrande.com/fr/modeles/lyria-4/",
+      "en": "https://bertrande.com/en/models/lyria-4/"
     },
     {
       "model": "Juice 1",
@@ -192,8 +180,8 @@
       "observed_at": "2026-12-21T17:16:21Z",
       "evidence": "https://bertrande.com/r/fb7a54ab8d16",
       "source_page": "https://bertrande.com/en/ai/openrouter/deepseek--deepseek-v4.1-flash-1214/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--deepseek--deepseek-v4.1-flash-1214",
-      "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--deepseek--deepseek-v4.1-flash-1214"
+      "fr": "https://bertrande.com/fr/modeles/deepseek-v4-1-flash-1214/",
+      "en": "https://bertrande.com/en/models/deepseek-v4-1-flash-1214/"
     },
     {
       "model": "GPT-6.3 Astra",
@@ -204,8 +192,8 @@
       "observed_at": "2026-12-18T23:14:17Z",
       "evidence": "https://bertrande.com/r/46549b84815a",
       "source_page": "https://bertrande.com/en/ai/openrouter/openai--gpt-6.3-astra/",
-      "fr": "https://bertrande.com/fr/observatoire/model/openrouter--openai--gpt-6.3-astra/",
-      "en": "https://bertrande.com/en/observatory/model/openrouter--openai--gpt-6.3-astra/"
+      "fr": "https://bertrande.com/fr/modeles/gpt-6-3-astra/",
+      "en": "https://bertrande.com/en/models/gpt-6-3-astra/"
     },
     {
       "model": "Nano Banana 3",
@@ -216,8 +204,8 @@
       "observed_at": "2026-12-22T23:11:49Z",
       "evidence": "https://bertrande.com/r/a4eaa5312271",
       "source_page": "https://bertrande.com/en/ai/openrouter/google--gemini-nano-banana-3/",
-      "fr": "https://bertrande.com/fr/observatoire/model/openrouter--google--gemini-nano-banana-3/",
-      "en": "https://bertrande.com/en/observatory/model/openrouter--google--gemini-nano-banana-3/"
+      "fr": "https://bertrande.com/fr/modeles/nano-banana-3/",
+      "en": "https://bertrande.com/en/models/nano-banana-3/"
     },
     {
       "model": "Muse Ember 1.1",
@@ -228,8 +216,8 @@
       "observed_at": "2026-12-23T11:15:29Z",
       "evidence": "https://bertrande.com/r/2b74311e87f3",
       "source_page": "https://bertrande.com/en/ai/openrouter/meta--muse-ember-1.1/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-12-07/#openrouter--meta--muse-ember-1.1",
-      "en": "https://bertrande.com/en/observatory/2026-12-07/#openrouter--meta--muse-ember-1.1"
+      "fr": "https://bertrande.com/fr/modeles/muse-ember-1-1/",
+      "en": "https://bertrande.com/en/models/muse-ember-1-1/"
     },
     {
       "model": "Qwen4-35B-A3B",
@@ -240,8 +228,8 @@
       "observed_at": "2026-12-18T23:14:17Z",
       "evidence": "https://bertrande.com/r/e8c430e453d4",
       "source_page": "https://bertrande.com/en/ai/openrouter/qwen--qwen4-35b-a3b/",
-      "fr": "https://bertrande.com/fr/observatoire/model/openrouter--qwen--qwen4-35b-a3b/",
-      "en": "https://bertrande.com/en/observatory/model/openrouter--qwen--qwen4-35b-a3b/"
+      "fr": "https://bertrande.com/fr/modeles/qwen4-35b-a3b/",
+      "en": "https://bertrande.com/en/models/qwen4-35b-a3b/"
     },
     {
       "model": "MiniMax M4",
@@ -252,11 +240,11 @@
       "observed_at": "2026-12-17T23:14:59Z",
       "evidence": "https://bertrande.com/r/6543bba04390",
       "source_page": "https://bertrande.com/en/ai/openrouter/minimax--minimax-m4/",
-      "fr": "https://bertrande.com/fr/observatoire/model/openrouter--minimax--minimax-m4/",
-      "en": "https://bertrande.com/en/observatory/model/openrouter--minimax--minimax-m4/"
+      "fr": "https://bertrande.com/fr/modeles/minimax-m4/",
+      "en": "https://bertrande.com/en/models/minimax-m4/"
     },
     {
-      "model": "GLM 5.4",
+      "model": "GLM-5.4",
       "provider": "OpenRouter",
       "service": "openrouter:z-ai--glm-5.4",
       "date": "2026-12-02",
@@ -264,8 +252,8 @@
       "observed_at": "2026-12-23T11:15:29Z",
       "evidence": "https://bertrande.com/r/537d4edd2814",
       "source_page": "https://bertrande.com/en/ai/openrouter/z-ai--glm-5.4/",
-      "fr": "https://bertrande.com/fr/observatoire/model/openrouter--z-ai--glm-5.4/",
-      "en": "https://bertrande.com/en/observatory/model/openrouter--z-ai--glm-5.4/"
+      "fr": "https://bertrande.com/fr/modeles/glm-5-4/",
+      "en": "https://bertrande.com/en/models/glm-5-4/"
     },
     {
       "model": "Amazon Ergo",
@@ -276,8 +264,8 @@
       "observed_at": "2026-12-23T05:17:01Z",
       "evidence": "https://bertrande.com/r/8bb3dcf0e0d8",
       "source_page": "https://bertrande.com/en/ai/openrouter/amazon--ergo-1.0/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-11-30/#openrouter--amazon--ergo-1.0",
-      "en": "https://bertrande.com/en/observatory/2026-11-30/#openrouter--amazon--ergo-1.0"
+      "fr": "https://bertrande.com/fr/modeles/amazon-ergo-1-0/",
+      "en": "https://bertrande.com/en/models/amazon-ergo-1-0/"
     },
     {
       "model": "Step 5",
@@ -372,8 +360,8 @@
       "observed_at": "2026-12-20T05:07:07Z",
       "evidence": "https://bertrande.com/r/28c91a037bb8",
       "source_page": "https://bertrande.com/en/ai/openrouter/thinkingmachines--inkling-2-mini/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-11-16/#openrouter--thinkingmachines--inkling-2-mini",
-      "en": "https://bertrande.com/en/observatory/2026-11-16/#openrouter--thinkingmachines--inkling-2-mini"
+      "fr": "https://bertrande.com/fr/modeles/inkling-2-mini/",
+      "en": "https://bertrande.com/en/models/inkling-2-mini/"
     },
     {
       "model": "Pixtral Large 2502",
@@ -384,8 +372,8 @@
       "observed_at": "2026-12-18T17:14:17Z",
       "evidence": "https://bertrande.com/r/41d40e5b9dac",
       "source_page": "https://bertrande.com/en/ai/openrouter/mistralai--pixtral-large-2502/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-11-16/#openrouter--mistralai--pixtral-large-2502",
-      "en": "https://bertrande.com/en/observatory/2026-11-16/#openrouter--mistralai--pixtral-large-2502"
+      "fr": "https://bertrande.com/fr/modeles/pixtral-large-2502/",
+      "en": "https://bertrande.com/en/models/pixtral-large-2502/"
     },
     {
       "model": "Gemini 4 Neon",
@@ -393,11 +381,11 @@
       "service": "openrouter:google--gemini-4-neon",
       "date": "2026-11-18",
       "event": "listing",
-      "observed_at": "2026-12-17T11:15:00Z",
-      "evidence": "https://bertrande.com/r/2f4b6210aadd",
+      "observed_at": "2026-12-24T11:16:45Z",
+      "evidence": "https://bertrande.com/r/84d687b61d94",
       "source_page": "https://bertrande.com/en/ai/openrouter/google--gemini-4-neon/",
-      "fr": "https://bertrande.com/fr/observatoire/model/openrouter--google--gemini-4-neon/",
-      "en": "https://bertrande.com/en/observatory/model/openrouter--google--gemini-4-neon/"
+      "fr": "https://bertrande.com/fr/modeles/gemini-4-neon/",
+      "en": "https://bertrande.com/en/models/gemini-4-neon/"
     },
     {
       "model": "GPT-6.2 Astra",
@@ -408,8 +396,8 @@
       "observed_at": "2026-12-23T05:17:01Z",
       "evidence": "https://bertrande.com/r/bbffd7fb2294",
       "source_page": "https://bertrande.com/en/ai/openrouter/openai--gpt-6.2-astra/",
-      "fr": "https://bertrande.com/fr/observatoire/model/openrouter--openai--gpt-6.2-astra/",
-      "en": "https://bertrande.com/en/observatory/model/openrouter--openai--gpt-6.2-astra/"
+      "fr": "https://bertrande.com/fr/modeles/gpt-6-2-astra/",
+      "en": "https://bertrande.com/en/models/gpt-6-2-astra/"
     },
     {
       "model": "GPT-6.2 Astra Pro",
@@ -420,8 +408,8 @@
       "observed_at": "2026-12-23T05:17:01Z",
       "evidence": "https://bertrande.com/r/2a604a80fb19",
       "source_page": "https://bertrande.com/en/ai/openrouter/openai--gpt-6.2-astra-pro/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-11-16/#openrouter--openai--gpt-6.2-astra-pro",
-      "en": "https://bertrande.com/en/observatory/2026-11-16/#openrouter--openai--gpt-6.2-astra-pro"
+      "fr": "https://bertrande.com/fr/modeles/gpt-6-2-astra-pro/",
+      "en": "https://bertrande.com/en/models/gpt-6-2-astra-pro/"
     },
     {
       "model": "GPT-6.2 Sol",
@@ -432,8 +420,8 @@
       "observed_at": "2026-12-23T05:17:01Z",
       "evidence": "https://bertrande.com/r/fa374fd8a12b",
       "source_page": "https://bertrande.com/en/ai/openrouter/openai--gpt-6.2-sol/",
-      "fr": "https://bertrande.com/fr/observatoire/model/openrouter--openai--gpt-6.2-sol/",
-      "en": "https://bertrande.com/en/observatory/model/openrouter--openai--gpt-6.2-sol/"
+      "fr": "https://bertrande.com/fr/modeles/gpt-6-2-sol/",
+      "en": "https://bertrande.com/en/models/gpt-6-2-sol/"
     },
     {
       "model": "GPT-6.2 Sol Pro",
@@ -444,8 +432,8 @@
       "observed_at": "2026-12-23T05:17:01Z",
       "evidence": "https://bertrande.com/r/cbe21f6b15b9",
       "source_page": "https://bertrande.com/en/ai/openrouter/openai--gpt-6.2-sol-pro/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-11-16/#openrouter--openai--gpt-6.2-sol-pro",
-      "en": "https://bertrande.com/en/observatory/2026-11-16/#openrouter--openai--gpt-6.2-sol-pro"
+      "fr": "https://bertrande.com/fr/modeles/gpt-6-2-sol-pro/",
+      "en": "https://bertrande.com/en/models/gpt-6-2-sol-pro/"
     },
     {
       "model": "Qwen4-Max",
@@ -456,8 +444,8 @@
       "observed_at": "2026-12-21T17:16:21Z",
       "evidence": "https://bertrande.com/r/075be2fbff74",
       "source_page": "https://bertrande.com/en/ai/openrouter/qwen--qwen4-max/",
-      "fr": "https://bertrande.com/fr/observatoire/model/openrouter--qwen--qwen4-max/",
-      "en": "https://bertrande.com/en/observatory/model/openrouter--qwen--qwen4-max/"
+      "fr": "https://bertrande.com/fr/modeles/qwen4-max/",
+      "en": "https://bertrande.com/en/models/qwen4-max/"
     },
     {
       "model": "Hy4 flash",
@@ -468,8 +456,8 @@
       "observed_at": "2026-12-22T05:16:46Z",
       "evidence": "https://bertrande.com/r/3e5efbd10b1b",
       "source_page": "https://bertrande.com/en/ai/openrouter/tencent--hy4-flash/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-11-16/#openrouter--tencent--hy4-flash",
-      "en": "https://bertrande.com/en/observatory/2026-11-16/#openrouter--tencent--hy4-flash"
+      "fr": "https://bertrande.com/fr/modeles/hy4-flash/",
+      "en": "https://bertrande.com/en/models/hy4-flash/"
     },
     {
       "model": "Ling 3.2 Flash",
@@ -492,8 +480,8 @@
       "observed_at": "2026-12-18T17:14:17Z",
       "evidence": "https://bertrande.com/r/cf155f068b14",
       "source_page": "https://bertrande.com/en/ai/openrouter/google--gemini-4-hydrogen/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-11-09/#openrouter--google--gemini-4-hydrogen",
-      "en": "https://bertrande.com/en/observatory/2026-11-09/#openrouter--google--gemini-4-hydrogen"
+      "fr": "https://bertrande.com/fr/modeles/gemini-4-hydrogen/",
+      "en": "https://bertrande.com/en/models/gemini-4-hydrogen/"
     },
     {
       "model": "ERNIE-5.5-Flash-Preview",
@@ -528,8 +516,8 @@
       "observed_at": "2026-12-23T05:17:01Z",
       "evidence": "https://bertrande.com/r/4dba7bb72763",
       "source_page": "https://bertrande.com/en/ai/openrouter/google--gemini-4-carbon/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-11-09/#openrouter--google--gemini-4-carbon",
-      "en": "https://bertrande.com/en/observatory/2026-11-09/#openrouter--google--gemini-4-carbon"
+      "fr": "https://bertrande.com/fr/modeles/gemini-4-carbon/",
+      "en": "https://bertrande.com/en/models/gemini-4-carbon/"
     },
     {
       "model": "Claude Fable 5.2",
@@ -540,8 +528,8 @@
       "observed_at": "2026-12-18T02:13:24Z",
       "evidence": "https://bertrande.com/r/236889208d14",
       "source_page": "https://bertrande.com/en/ai/anthropic/claude-fable-5-2/",
-      "fr": "https://bertrande.com/fr/observatoire/model/anthropic--claude-fable-5-2/",
-      "en": "https://bertrande.com/en/observatory/model/anthropic--claude-fable-5-2/"
+      "fr": "https://bertrande.com/fr/modeles/claude-fable-5-2/",
+      "en": "https://bertrande.com/en/models/claude-fable-5-2/"
     },
     {
       "model": "Claude Mythos 5.2",
@@ -552,8 +540,8 @@
       "observed_at": "2026-12-19T05:12:34Z",
       "evidence": "https://bertrande.com/r/b553fe91c98d",
       "source_page": "https://bertrande.com/en/ai/openrouter/anthropic--claude-mythos-5.2/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-11-09/#openrouter--anthropic--claude-mythos-5.2",
-      "en": "https://bertrande.com/en/observatory/2026-11-09/#openrouter--anthropic--claude-mythos-5.2"
+      "fr": "https://bertrande.com/fr/modeles/claude-mythos-5-2/",
+      "en": "https://bertrande.com/en/models/claude-mythos-5-2/"
     },
     {
       "model": "Muse Ember",
@@ -564,8 +552,8 @@
       "observed_at": "2026-12-22T17:08:43Z",
       "evidence": "https://bertrande.com/r/ae6536154d78",
       "source_page": "https://bertrande.com/en/ai/openrouter/meta--muse-ember/",
-      "fr": "https://bertrande.com/fr/observatoire/2026-11-09/#openrouter--meta--muse-ember",
-      "en": "https://bertrande.com/en/observatory/2026-11-09/#openrouter--meta--muse-ember"
+      "fr": "https://bertrande.com/fr/modeles/muse-ember/",
+      "en": "https://bertrande.com/en/models/muse-ember/"
     },
     {
       "model": "Inkling 2 Small",
@@ -576,8 +564,8 @@
       "observed_at": "2026-12-18T17:14:17Z",
       "evidence": "https://bertrande.com/r/a73c336b4bb2",
       "source_page": "https://bertrande.com/en/ai/openrouter/thinkingmachines--inkling-2-small/",
-      "fr": "https://bertrande.com/fr/observatoire/model/openrouter--thinkingmachines--inkling-2-small/",
-      "en": "https://bertrande.com/en/observatory/model/openrouter--thinkingmachines--inkling-2-small/"
+      "fr": "https://bertrande.com/fr/modeles/inkling-2-small/",
+      "en": "https://bertrande.com/en/models/inkling-2-small/"
     }
   ]
 }
