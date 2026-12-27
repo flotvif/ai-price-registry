@@ -81,8 +81,8 @@
       "service": "openrouter:prime-intellect--intellect-4",
       "date": "2026-12-19",
       "event": "listing",
-      "observed_at": "2026-12-19T05:12:34Z",
-      "evidence": "https://bertrande.com/r/822079c3ce77",
+      "observed_at": "2026-12-26T05:14:32Z",
+      "evidence": "https://bertrande.com/r/1dde3daa08e3",
       "source_page": "https://bertrande.com/en/ai/openrouter/prime-intellect--intellect-4/",
       "fr": "https://bertrande.com/fr/observatoire/2026-12-14/#openrouter--prime-intellect--intellect-4",
       "en": "https://bertrande.com/en/observatory/2026-12-14/#openrouter--prime-intellect--intellect-4"
@@ -105,8 +105,8 @@
       "service": "openrouter:meta--muse-glimmer-1.5",
       "date": "2026-12-18",
       "event": "listing",
-      "observed_at": "2026-12-19T11:15:02Z",
-      "evidence": "https://bertrande.com/r/96e7ac38613e",
+      "observed_at": "2026-12-26T17:08:13Z",
+      "evidence": "https://bertrande.com/r/d35d2935ceed",
       "source_page": "https://bertrande.com/en/ai/openrouter/meta--muse-glimmer-1.5/",
       "fr": "https://bertrande.com/fr/modeles/muse-glimmer-1-5/",
       "en": "https://bertrande.com/en/models/muse-glimmer-1-5/"
@@ -549,8 +549,8 @@
       "service": "openrouter:anthropic--claude-mythos-5.2",
       "date": "2026-11-09",
       "event": "listing",
-      "observed_at": "2026-12-19T05:12:34Z",
-      "evidence": "https://bertrande.com/r/b553fe91c98d",
+      "observed_at": "2026-12-26T05:14:32Z",
+      "evidence": "https://bertrande.com/r/f2c37282ccde",
       "source_page": "https://bertrande.com/en/ai/openrouter/anthropic--claude-mythos-5.2/",
       "fr": "https://bertrande.com/fr/modeles/claude-mythos-5-2/",
       "en": "https://bertrande.com/en/models/claude-mythos-5-2/"
