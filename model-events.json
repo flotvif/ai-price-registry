@@ -357,8 +357,8 @@
       "service": "openrouter:radixark--daisyrose-27b",
       "date": "2026-11-21",
       "event": "listing",
-      "observed_at": "2026-12-20T05:07:07Z",
-      "evidence": "https://bertrande.com/r/0600ff447b88",
+      "observed_at": "2026-12-27T05:16:32Z",
+      "evidence": "https://bertrande.com/r/b45bed0ef84d",
       "source_page": "https://bertrande.com/en/ai/openrouter/radixark--daisyrose-27b/",
       "fr": "https://bertrande.com/fr/observatoire/2026-11-16/#openrouter--radixark--daisyrose-27b",
       "en": "https://bertrande.com/en/observatory/2026-11-16/#openrouter--radixark--daisyrose-27b"
@@ -369,8 +369,8 @@
       "service": "openrouter:thinkingmachines--inkling-2-mini",
       "date": "2026-11-21",
       "event": "listing",
-      "observed_at": "2026-12-20T05:07:07Z",
-      "evidence": "https://bertrande.com/r/28c91a037bb8",
+      "observed_at": "2026-12-27T05:16:32Z",
+      "evidence": "https://bertrande.com/r/1a296d256c92",
       "source_page": "https://bertrande.com/en/ai/openrouter/thinkingmachines--inkling-2-mini/",
       "fr": "https://bertrande.com/fr/modeles/inkling-2-mini/",
       "en": "https://bertrande.com/en/models/inkling-2-mini/"
