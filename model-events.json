@@ -21,8 +21,8 @@
       "service": "openrouter:tencent--hy4.1-flash",
       "date": "2026-12-24",
       "event": "listing",
-      "observed_at": "2026-12-24T05:08:33Z",
-      "evidence": "https://bertrande.com/r/c4d0f0db92cb",
+      "observed_at": "2026-12-31T05:13:23Z",
+      "evidence": "https://bertrande.com/r/26e6f47b4419",
       "source_page": "https://bertrande.com/en/ai/openrouter/tencent--hy4.1-flash/",
       "fr": "https://bertrande.com/fr/modeles/hy4-1-flash/",
       "en": "https://bertrande.com/en/models/hy4-1-flash/"
@@ -117,8 +117,8 @@
       "service": "openrouter:mistralai--mistral-5-flash",
       "date": "2026-12-17",
       "event": "listing",
-      "observed_at": "2026-12-24T23:07:48Z",
-      "evidence": "https://bertrande.com/r/5e40b210fa28",
+      "observed_at": "2026-12-31T23:14:07Z",
+      "evidence": "https://bertrande.com/r/04d6a0ea854f",
       "source_page": "https://bertrande.com/en/ai/openrouter/mistralai--mistral-5-flash/",
       "fr": "https://bertrande.com/fr/modeles/mistral-5-flash/",
       "en": "https://bertrande.com/en/models/mistral-5-flash/"
@@ -129,8 +129,8 @@
       "service": "openrouter:mistralai--mistral-5-nano",
       "date": "2026-12-17",
       "event": "listing",
-      "observed_at": "2026-12-24T23:07:48Z",
-      "evidence": "https://bertrande.com/r/42fe3aabf39c",
+      "observed_at": "2026-12-31T23:14:07Z",
+      "evidence": "https://bertrande.com/r/f5903c6941f4",
       "source_page": "https://bertrande.com/en/ai/openrouter/mistralai--mistral-5-nano/",
       "fr": "https://bertrande.com/fr/modeles/mistral-5-nano/",
       "en": "https://bertrande.com/en/models/mistral-5-nano/"
@@ -393,8 +393,8 @@
       "service": "openrouter:google--gemini-4-neon",
       "date": "2026-11-18",
       "event": "listing",
-      "observed_at": "2026-12-24T11:16:45Z",
-      "evidence": "https://bertrande.com/r/84d687b61d94",
+      "observed_at": "2026-12-31T17:12:41Z",
+      "evidence": "https://bertrande.com/r/0422333c17ba",
       "source_page": "https://bertrande.com/en/ai/openrouter/google--gemini-4-neon/",
       "fr": "https://bertrande.com/fr/modeles/gemini-4-neon/",
       "en": "https://bertrande.com/en/models/gemini-4-neon/"
